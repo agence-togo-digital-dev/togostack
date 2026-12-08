@@ -1,0 +1,83 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+
+site:
+  title: TogoStack
+  structure:
+    - type: section
+      key: section-technical-specifications
+      title: Technical Specifications
+      path: technical-specifications
+      default: true
+      children:
+        - type: space
+          key: space-technical-specifications-building-blocks
+          title: Building Blocks
+          path: building-blocks
+          default: true
+          content:
+            directory: ./technical-specifications
+
+    - type: section
+      key: section-digital-sovereignty-cloud-infrastructure
+      title: Digital Sovereignty - Cloud Infrastructure
+      path: digital-sovereignty-cloud-infrastructure
+      children:
+        - type: space
+          key: space-digital-sovereignty-cloud-infrastructure
+          title: Digital Sovereignty - Cloud Infrastructure
+          path: digital-sovereignty-cloud-infrastructure
+          default: true
+          content:
+            directory: ./digital-sovereignty-cloud-infrastructure
+
+    - type: section
+      key: section-building-blocks
+      title: Building Blocks
+      path: building-blocks
+      children:
+        - type: space
+          key: space-messaging
+          title: Messaging
+          path: messaging
+          default: true
+          content:
+            directory: ./building-blocks/messaging
+
+    - type: section
+      key: section-togostack-ui-ux-guidelines
+      title: TogoStack UI/UX Guidelines
+      path: togostack-ui-ux-guidelines
+      children:
+        - type: space
+          key: space-service-design-good-practice-guidelines
+          title: Service Design Good Practice Guidelines
+          path: service-design-good-practice-guidelines
+          default: true
+          content:
+            directory: ./togostack-ui-ux-guidelines/service-design-good-practice-guidelines
+        - type: space
+          key: space-service-design-standards
+          title: Service Design Standards
+          path: service-design-standards
+          content:
+            directory: ./togostack-ui-ux-guidelines/service-design-standards
+        - type: space
+          key: space-service-patterns
+          title: Service Patterns
+          path: service-patterns
+          content:
+            directory: ./togostack-ui-ux-guidelines/service-patterns
+
+    - type: section
+      key: section-release-notes
+      title: Release Notes
+      path: release-notes
+      children:
+        - type: space
+          key: space-release-notes
+          title: Release Notes
+          path: release-notes
+          default: true
+          content:
+            directory: ./release-notes
