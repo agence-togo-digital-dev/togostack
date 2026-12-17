@@ -1,4 +1,4 @@
-# Profils de déploiement et architecture embarquée (B7, B12)
+# Profils de déploiement et architecture embarquée
 
 `togostack-b7` / `togostack-b12` · Références transversales `DEP-01` à `DEP-08`
 
@@ -8,7 +8,7 @@ Une brique TOGOSTACK expose les mêmes interfaces dans les quatre profils de dé
 
 ## Les quatre profils de déploiement
 
-| Profil | Pour qui | Organisation et exécution (B1 § 5 & Présentation) | Exigence associée | Essai de réception proposé (B1 § 5) |
+| Profil | Pour qui | Organisation et exécution | Exigence associée | Essai de réception proposé |
 |---|---|---|---|---|
 | **Hébergé** | Petites administrations, communes | Instances partagées nationales où données, droits et espaces de travail sont cloisonnés ; rien à exploiter sur place | `DEP-03` | Tenter de lire le dossier d'une autre commune avec un compte valide : aucune divulgation |
 | **Standard** | Administrations dotées d'une équipe informatique | L'administration exploite sa propre pile locale raccordée aux briques nationales par interfaces explicites | `QUA-05` | Couper la liaison centrale : la consultation locale autorisée reste possible, les échanges distants passent en attente |

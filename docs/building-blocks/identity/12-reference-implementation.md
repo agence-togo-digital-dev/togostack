@@ -32,7 +32,7 @@ Les exigences FR-14 et FR-15, qui sont le cœur du « natif IA », dépendent d'
 
 Le cadre v0.1 disait que Keycloak « documente la délégation d'identité pour les agents ». C'est exact, mais cette documentation porte sur une fonction expérimentale.
 
-La version de Keycloak déployée au Togo est à relever dans l'état des lieux de l'existant (A8).
+La version de Keycloak déployée au Togo est à relever dans l'état des lieux de l'existant.
 
 La spécification ne dépend pas de ce calendrier : elle décrit le comportement attendu, et tout produit qui respecte la RFC 8693 peut la satisfaire.
 

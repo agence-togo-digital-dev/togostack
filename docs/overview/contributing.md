@@ -1,4 +1,4 @@
-# Guide de contribution (A4)
+# Guide de contribution
 
 `togostack-contribuer` · Version 0.1.0 · Statut : Projet
 
@@ -6,7 +6,7 @@
 
 Toute personne peut contribuer à la TOGOSTACK : commenter une spécification, signaler une erreur, déposer une demande de modification ou proposer une nouvelle spécification. Une contribution recevable respecte trois règles : un seul changement par demande, la référence exacte de ce qu'elle modifie et l'effet attendu sur la version.
 
-Ce guide applique les règles du [Cadre de spécification (B4)](../architecture/specification-framework.md), de la [Charte de gouvernance (A2)](governance.md) et du [Processus de spécification (A3)](specification-process.md).
+Ce guide applique les règles du [Cadre de spécification](../architecture/specification-framework.md), de la [Charte de gouvernance](governance.md) et du [Processus de spécification](specification-process.md).
 
 ## Qui peut contribuer et sous quelles formes (`CTB-01` à `CTB-03`)
 
@@ -34,7 +34,7 @@ Les éditeurs, intégrateurs et prestataires peuvent être membres d'un groupe d
 4. **Instruire** par le groupe de travail (impact sur la version et les tests).
 5. **Relire** selon [A3](specification-process.md) (consultation publique pour majeure/mineure, testabilité par la cellule de conformité, avis ANCy/ANID/IPDCP si concernées).
 6. **Décider** par l'instance compétente (`Accepté`, `Accepté en partie`, `Refusé`, `Reporté`, `Hors champ`).
-7. **Intégrer** dans une nouvelle version, les notes de version et, le cas échéant, le [Registre des décisions (A7)](architecture-decisions.md).
+7. **Intégrer** dans une nouvelle version, les notes de version et, le cas échéant, le [Registre des décisions](architecture-decisions.md).
 
 > **Faille de sécurité :** ne rien publier dans un espace public (`CTB-07`). Saisir confidentiellement le secrétariat de la TOGOSTACK et l'ANCy.
 
@@ -93,7 +93,7 @@ Les éditeurs, intégrateurs et prestataires peuvent être membres d'un groupe d
 
 - Identifiants en minuscules sans accent avec tirets, désignant une fonction et jamais un produit (`togostack-bb-identite`, jamais `togostack-bb-keycloak`).
 - Aucun produit hors de la section 12 informative d'une brique ; aucun doublon avec `togostack-cfr` ; valeurs non fixées laissées nommément en blanc avec mention de l'instance compétente ; normes citées par référence publique (`RFC 9700`, `OpenAPI 3`, `ISO 8601`).
-- Une phrase de conclusion en tête de section, style français direct, tableaux pour rôles/étapes/options, termes renvoyés au [Glossaire (A5)](terminology-glossary.md), sigle développé à sa première apparition (`GLO-04`), jamais « agent » seul (`agent public` ou `agent IA`, `GLO-05`).
+- Une phrase de conclusion en tête de section, style français direct, tableaux pour rôles/étapes/options, termes renvoyés au [Glossaire](terminology-glossary.md), sigle développé à sa première apparition (`GLO-04`), jamais « agent » seul (`agent public` ou `agent IA`, `GLO-05`).
 
 | Réf. | Niveau | Exigence | Vérification | Origine |
 |---|---|---|---|---|

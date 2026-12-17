@@ -10,7 +10,7 @@ Le contrat métier du fournisseur reste le contrat de référence. Le préfixe l
 
 Exemple fictif, sans données réelles :
 
-GET /r1/TG/GOV/administration-b/registre/references/v1/records/DEMO-001 HTTP/1.1    
+GET /r1/TG/GOV/administration-b/registre/references/v1/records/DEMO-001 HTTP/1.1
     Host: echange-consommateur.example
 
 L'identifiant technique du consommateur est établi selon le profil de transport ; aucun simple en-tête fourni par le client ne constitue à lui seul une preuve d'identité. Les valeurs TG et GOV sont illustratives, à confirmer dans la nomenclature nationale. L'URL réelle, les en-têtes et les modalités de certificat sont définis dans le profil d'intégration. Le chemin métier et sa version proviennent du contrat publié.

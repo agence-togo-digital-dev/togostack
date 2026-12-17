@@ -1,4 +1,4 @@
-# Architecture de référence (B1)
+# Architecture de référence
 
 Version 0.1 · Statut : Projet
 

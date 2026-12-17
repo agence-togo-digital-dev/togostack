@@ -1,4 +1,4 @@
-# Cadre de spécification (B4)
+# Cadre de spécification
 
 `togostack-cadre` · Version 0.1.0 · Statut : Projet
 
@@ -59,7 +59,7 @@ Un système nouveau respecte toutes les exigences `Doit` dès sa mise en service
 
 ## 3. Versions et cycle de vie
 
-Numérotation sémantique `Majeur.Mineur.Correctif` reprise de GovStack (une exigence n'a pas de version propre ; si elle change, tout le document change de version) et six états détaillés dans le [Processus de spécification (A3)](../overview/specification-process.md) (`Proposition`, `Projet`, `Candidate`, `Publiée`, `Dépréciée`, `Retirée`).
+Numérotation sémantique `Majeur.Mineur.Correctif` reprise de GovStack (une exigence n'a pas de version propre ; si elle change, tout le document change de version) et six états détaillés dans le [Processus de spécification](../overview/specification-process.md) (`Proposition`, `Projet`, `Candidate`, `Publiée`, `Dépréciée`, `Retirée`).
 
 ## 4. Gabarit d'une spécification de brique (13 sections)
 

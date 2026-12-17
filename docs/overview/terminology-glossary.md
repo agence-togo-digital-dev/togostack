@@ -1,4 +1,4 @@
-# Terminologie, conventions, glossaire et acronymes (A5)
+# Terminologie, conventions, glossaire et acronymes
 
 `togostack-glossaire` · Version 0.1.0 · Statut : Projet
 

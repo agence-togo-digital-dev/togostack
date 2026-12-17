@@ -1,10 +1,10 @@
-# Processus de spécification (A3)
+# Processus de spécification
 
 `togostack-processus` · Version 0.1.0 · Statut : Projet
 
 ## En bref
 
-Le processus de spécification décrit comment une spécification de la TOGOSTACK naît, est rédigée, relue, éprouvée, publiée, dépréciée et retirée. Il complète le chapitre versionnement du [Cadre de spécification (B4)](../architecture/specification-framework.md) et s'articule avec le [Guide de contribution (A4)](contributing.md) et la [Charte de gouvernance (A2)](governance.md).
+Le processus de spécification décrit comment une spécification de la TOGOSTACK naît, est rédigée, relue, éprouvée, publiée, dépréciée et retirée. Il complète le chapitre versionnement du [Cadre de spécification](../architecture/specification-framework.md) et s'articule avec le [Guide de contribution](contributing.md) et la [Charte de gouvernance](governance.md).
 
 Une spécification passe par **six états**. Seul l'état **`Publiée`** rend une version opposable aux projets et aux marchés publics, par l'acte de publication signé par le régulateur (`H2`). Trois garanties s'appliquent partout : une version publiée n'est jamais modifiée (`PRO-02`), aucun texte ne devient opposable sans revue ni épreuve réelle (`PRO-08`), et toute version majeure dépréciée reste servie au moins douze mois (`PRO-17`).
 
@@ -81,7 +81,7 @@ flowchart LR
 
 | Réf. | Niveau | Règle | Vérification | Origine |
 |---|---|---|---|---|
-| `PRO-04` | Doit | Chaque passage d'un état à un autre est décidé par l'instance que désigne la charte de gouvernance et inscrit au registre des décisions (A7) | Revue | Charte |
+| `PRO-04` | Doit | Chaque passage d'un état à un autre est décidé par l'instance que désigne la charte de gouvernance et inscrit au registre des décisions | Revue | Charte |
 | `PRO-05` | Doit | Une proposition complète est examinée par le comité au plus tard à la deuxième séance qui suit son dépôt | Revue | Nouveau |
 | `PRO-06` | Doit | Une proposition refusée ou un projet abandonné est classé sans suite par une décision motivée | Revue | Nouveau |
 | `PRO-07` | Doit | Le comité ne déclare un texte Candidate qu'une fois chaque commentaire des revues inscrit au registre avec sa réponse | Revue | Charte |
@@ -147,7 +147,7 @@ Numérotation sémantique `majeur.mineur.correctif` (alignée sur [B4 § 1.3](..
 
 > **Note d'exploitation :** cette section décrit l'architecture cible attendue pour le dépôt de référence `G1`. La chaîne automatisée de publication depuis les étiquettes signées vers le portail officiel fait l'objet d'une vérification technique préalable avant mise en service.
 
-- **Source unique en Markdown** : chaque changement passe par une demande de modification relue avant intégration (`PRO-27`), selon les modèles du [Guide de contribution (A4)](contributing.md).
+- **Source unique en Markdown** : chaque changement passe par une demande de modification relue avant intégration (`PRO-27`), selon les modèles du [Guide de contribution](contributing.md).
 - **Étiquetage des versions** : chaque version est marquée par un tag `<identifiant>-<version>`, par exemple `togostack-bb-identite-1.0.0` (`PRO-28`).
 - **Séparation éditoriale / canal officiel** : la branche de travail (prévisualisation éditoriale) est distincte du canal officiel ; le portail officiel est produit de manière reproductible à partir des étiquettes des versions publiées après signature de l'acte `H2`, avec accès permanent aux archives y compris les versions retirées (`PRO-29`, `PRO-30`). Si Git Sync suit une branche de publication, celle-ci doit être générée exclusivement depuis les tags autorisés.
 

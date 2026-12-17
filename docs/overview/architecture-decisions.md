@@ -1,4 +1,4 @@
-# Registre des décisions d'architecture (A7)
+# Registre des décisions d'architecture
 
 `togostack-decisions` · Version 0.1.0 · Statut : Projet
 

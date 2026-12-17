@@ -1,4 +1,4 @@
-# Résilience et exploitation (B9)
+# Résilience et exploitation
 
 Références transversales `QUA-01` à `QUA-14`
 

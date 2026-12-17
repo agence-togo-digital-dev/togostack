@@ -1,4 +1,4 @@
-# Charte de gouvernance (A2)
+# Charte de gouvernance
 
 `togostack-gouvernance` · Version 0.1.0 · Statut : Projet
 
@@ -11,14 +11,14 @@ La charte de gouvernance fixe qui propose, rédige, valide, publie et contrôle 
 1. **Une décision, une autorité** : chaque décision a une seule instance responsable.
 2. **La règle, la réalisation et le contrôle séparés** : rédaction, implémentation de référence et conformité relèvent d'équipes distinctes.
 3. **Une revue indépendante du porteur** : aucun porteur ne juge sa propre conformité.
-4. **Des décisions écrites et motivées** : inscription au [Registre des décisions (A7)](architecture-decisions.md).
+4. **Des décisions écrites et motivées** : inscription au [Registre des décisions](architecture-decisions.md).
 5. **Une participation ouverte, des intérêts déclarés** : déclaration d'intérêts et déport obligatoires.
 6. **Décider au plus près** : résolution en groupe de travail avant remontée au comité d'architecture ou au régulateur.
 
 | Réf. | Niveau | Règle | Vérification | Origine |
 |---|---|---|---|---|
 | `GOV-01` | Doit | Chaque décision prévue par la charte a une seule instance qui en répond | Revue | Nouveau |
-| `GOV-02` | Doit | Toute décision d'une instance est inscrite au registre des décisions (A7), avec sa date, ses motifs et les options écartées | Revue | Catalogue |
+| `GOV-02` | Doit | Toute décision d'une instance est inscrite au registre des décisions, avec sa date, ses motifs et les options écartées | Revue | Catalogue |
 
 ## Acteurs et instances
 
@@ -79,7 +79,7 @@ La charte de gouvernance fixe qui propose, rédige, valide, publie et contrôle 
 | `GOV-09` | Doit | Une version ne devient opposable que par l'acte de publication signé par le régulateur | Revue | Cadre de spécification |
 | `GOV-10` | Doit | Le comité ne déclare une spécification « Candidate » qu'après un test sur la GovTech Sandbox ou sur un pilote | Revue | Cadre de spécification |
 | `GOV-11` | Doit | Une spécification qui touche à la sécurité, à l'identité fondamentale ou aux données personnelles est soumise pour avis à l'ANCy, à l'ANID ou à l'IPDCP avant sa publication | Revue | Nouveau |
-| `GOV-12` | Doit | L'implémentation de référence d'une brique est désignée sur la base de mesures publiées, issues des bancs d'essai (G7) | Revue | Catalogue |
+| `GOV-12` | Doit | L'implémentation de référence d'une brique est désignée sur la base de mesures publiées, issues des bancs d'essai | Revue | Catalogue |
 | `GOV-13` | Doit | Un correctif de sécurité publié en urgence est confirmé par le comité à sa séance suivante | Revue | Nouveau |
 
 ## Indépendance de la revue, arbitrage et révision (`GOV-14` à `GOV-24`)
@@ -100,6 +100,6 @@ La charte de gouvernance fixe qui propose, rédige, valide, publie et contrôle 
 
 ## Liens associés
 
-- [Processus de spécification (A3)](specification-process.md)
-- [Guide de contribution (A4)](contributing.md)
-- [Registre des décisions d'architecture (A7)](architecture-decisions.md)
+- [Processus de spécification](specification-process.md)
+- [Guide de contribution](contributing.md)
+- [Registre des décisions d'architecture](architecture-decisions.md)

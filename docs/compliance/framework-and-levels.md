@@ -1,4 +1,4 @@
-# Cadre et niveaux de conformité (F1)
+# Cadre et niveaux de conformité
 
 ## Niveaux et catégories proposés
 

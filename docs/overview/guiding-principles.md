@@ -1,10 +1,10 @@
-# Principes directeurs (B2)
+# Principes directeurs
 
 Version 0.1 · Statut : Projet
 
 ## En bref
 
-Les huit principes directeurs guident les choix d'architecture de la TOGOSTACK. Pour chaque principe, la fiche précise le risque à éviter, les attentes en conception et une vérification réalisable avant le pilote. Le document [Architecture de référence (B1)](../architecture/reference-architecture.md) situe ces contrôles dans le système.
+Les huit principes directeurs guident les choix d'architecture de la TOGOSTACK. Pour chaque principe, la fiche précise le risque à éviter, les attentes en conception et une vérification réalisable avant le pilote. Le document [Architecture de référence](../architecture/reference-architecture.md) situe ces contrôles dans le système.
 
 > **Note sur les huit principes :** les thèmes `P1` à `P5`, `P7` et `P8` s'appuient sur les renvois du cadre de référence. Le sujet d'origine de **`P6`** reste à confirmer ; la fiche `P6` ci-dessous propose la traçabilité des actions, sans qu'aucun écart de conformité ne puisse être attribué au numéro `P6` sur cette base.
 

@@ -1,4 +1,4 @@
-# Conformité des profils (F3)
+# Conformité des profils
 
 ## En bref
 

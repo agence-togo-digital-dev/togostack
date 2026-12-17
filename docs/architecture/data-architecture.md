@@ -1,4 +1,4 @@
-# Architecture des données (B10, B13)
+# Architecture des données
 
 Références transversales `DAT-01` à `DAT-16`
 

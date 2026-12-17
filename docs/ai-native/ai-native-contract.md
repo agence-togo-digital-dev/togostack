@@ -1,4 +1,4 @@
-# Contrat natif IA (B6)
+# Contrat natif IA
 
 `togostack-cfr-ia` · Version 0.1.0 · Statut : Projet
 
@@ -6,7 +6,7 @@
 
 Le contrat natif IA fixe les **27 exigences** qui distinguent une administration simplement dématérialisée d'une administration native IA : **13 exigences** applicables à toute brique (`IA-01` à `IA-13`) et **14 exigences** applicables à tout agent IA (`AGT-01` à `AGT-14`).
 
-Conformément au [Cadre de spécification (B4)](../architecture/specification-framework.md) et à `DA-13`, les exigences `Doit` de cette partie sont **intangibles** par défaut : aucune brique ni extension sectorielle ne peut les affaiblir. En régime d'application sur l'existant, elles relèvent de la vague **`V0`** (dès la publication).
+Conformément au [Cadre de spécification](../architecture/specification-framework.md) et à `DA-13`, les exigences `Doit` de cette partie sont **intangibles** par défaut : aucune brique ni extension sectorielle ne peut les affaiblir. En régime d'application sur l'existant, elles relèvent de la vague **`V0`** (dès la publication).
 
 ## 1. Ce que toute brique offre à un agent IA (`IA-01` à `IA-13`)
 

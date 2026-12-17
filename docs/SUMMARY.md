@@ -5,26 +5,26 @@
 ## 01. Vue d'ensemble
 
 * [Présentation, objet et périmètre](overview/README.md)
-* [Principes directeurs (B2)](overview/guiding-principles.md)
+* [Principes directeurs](overview/guiding-principles.md)
 * [Organisation et mode de lecture](overview/reading-guide.md)
-* [État des lieux de l'existant (A8)](overview/existing-landscape.md)
-* [Charte de gouvernance (A2)](overview/governance.md)
-* [Terminologie, conventions, glossaire et acronymes (A5)](overview/terminology-glossary.md)
-* [Processus de spécification (A3)](overview/specification-process.md)
-* [Guide de contribution (A4)](overview/contributing.md)
-* [Registre des décisions d'architecture (A7)](overview/architecture-decisions.md)
+* [État des lieux de l'existant](overview/existing-landscape.md)
+* [Charte de gouvernance](overview/governance.md)
+* [Terminologie, conventions, glossaire et acronymes](overview/terminology-glossary.md)
+* [Processus de spécification](overview/specification-process.md)
+* [Guide de contribution](overview/contributing.md)
+* [Registre des décisions d'architecture](overview/architecture-decisions.md)
 * [Historique des versions nationales](overview/version-history.md)
 
 ## 02. Architecture
 
 * [Architecture — Introduction](architecture/README.md)
-* [Architecture de référence (B1)](architecture/reference-architecture.md)
-* [Architecture d'interopérabilité (B3)](architecture/interoperability.md)
-* [Cadre de spécification (B4)](architecture/specification-framework.md)
-* [Exigences transversales (B5)](architecture/cross-cutting-requirements.md)
-* [Profils de déploiement et architecture embarquée (B7, B12)](architecture/deployment-profiles.md)
-* [Architecture des données (B10, B13)](architecture/data-architecture.md)
-* [Résilience et exploitation (B9)](architecture/resilience-and-operations.md)
+* [Architecture de référence](architecture/reference-architecture.md)
+* [Architecture d'interopérabilité](architecture/interoperability.md)
+* [Cadre de spécification](architecture/specification-framework.md)
+* [Exigences transversales](architecture/cross-cutting-requirements.md)
+* [Profils de déploiement et architecture embarquée](architecture/deployment-profiles.md)
+* [Architecture des données](architecture/data-architecture.md)
+* [Résilience et exploitation](architecture/resilience-and-operations.md)
 * [Références externes GovStack et Cloud souverain](architecture/govstack-references.md)
 
 ## 03. Briques
@@ -88,15 +88,15 @@
 ## 04. IA native
 
 * [IA native — Principes](ai-native/README.md)
-* [Contrat natif IA (B6)](ai-native/ai-native-contract.md)
+* [Contrat natif IA](ai-native/ai-native-contract.md)
 * [Protocoles MCP et A2A](ai-native/protocols-mcp-a2a.md)
 * [Gestion du contexte, délégation et contrôle des actions](ai-native/context-and-delegation.md)
-* [Supervision humaine, sécurité et sûreté de l'IA (B8)](ai-native/human-oversight-and-safety.md)
+* [Supervision humaine, sécurité et sûreté de l'IA](ai-native/human-oversight-and-safety.md)
 * [Observabilité, traçabilité et évaluation](ai-native/observability-and-evaluation.md)
 
 ## 05. Patrons de services
 
-* [Patrons de services (B11)](service-patterns/README.md)
+* [Patrons de services](service-patterns/README.md)
 * [Principes de conception, accessibilité et inclusion](service-patterns/design-principles.md)
 * [Parcours types de l'usager](service-patterns/user-journeys.md)
 * [Interfaces conversationnelles](service-patterns/conversational-interfaces.md)
@@ -105,20 +105,20 @@
 ## 06. Cas d'usage
 
 * [Cas d'usage de référence](use-cases/README.md)
-* [Méthode et gabarit des cas d'usage (D1)](use-cases/method-and-template.md)
-* [Courrier administratif assisté (D2)](use-cases/assisted-administrative-mail.md)
-* [Démarche d'un citoyen au guichet (D3)](use-cases/citizen-desk-request.md)
-* [Assistant réglementaire interne (D4)](use-cases/internal-regulatory-assistant.md)
-* [Service communal en profil Hébergé (D5)](use-cases/municipal-hosted-service.md)
-* [Accueil vocal en langue nationale sur un site isolé (D6)](use-cases/offline-national-language-voice.md)
-* [Dossier de santé partagé (D7)](use-cases/shared-health-record.md)
+* [Méthode et gabarit des cas d'usage](use-cases/method-and-template.md)
+* [Courrier administratif assisté](use-cases/assisted-administrative-mail.md)
+* [Démarche d'un citoyen au guichet](use-cases/citizen-desk-request.md)
+* [Assistant réglementaire interne](use-cases/internal-regulatory-assistant.md)
+* [Service communal en profil Hébergé](use-cases/municipal-hosted-service.md)
+* [Accueil vocal en langue nationale sur un site isolé](use-cases/offline-national-language-voice.md)
+* [Dossier de santé partagé](use-cases/shared-health-record.md)
 
 ## 07. Implémentations sectorielles
 
 * [Implémentations sectorielles](sectoral-implementations/README.md)
 * [Principes d'extension sectorielle](sectoral-implementations/extension-principles.md)
-* [Cadre des espaces sectoriels (B13)](sectoral-implementations/framework.md)
-* [Gabarit d'extension sectorielle (J1)](sectoral-implementations/template.md)
+* [Cadre des espaces sectoriels](sectoral-implementations/framework.md)
+* [Gabarit d'extension sectorielle](sectoral-implementations/template.md)
 * [Interopérabilité intersectorielle](sectoral-implementations/cross-sectoral-interoperability.md)
 * [Santé](sectoral-implementations/health/README.md)
   * [Architecture sectorielle](sectoral-implementations/health/sectoral-architecture.md)
@@ -148,11 +148,11 @@
 ## 08. Conformité
 
 * [Conformité — Présentation](compliance/README.md)
-* [Cadre et niveaux de conformité (F1)](compliance/framework-and-levels.md)
-* [Conformité des briques (F2)](compliance/building-blocks-compliance.md)
-* [Conformité des profils (F3)](compliance/profiles-compliance.md)
+* [Cadre et niveaux de conformité](compliance/framework-and-levels.md)
+* [Conformité des briques](compliance/building-blocks-compliance.md)
+* [Conformité des profils](compliance/profiles-compliance.md)
 * [Conformité des agents IA](compliance/ai-agents-compliance.md)
-* [Conformité des extensions sectorielles (F10)](compliance/sectoral-compliance.md)
+* [Conformité des extensions sectorielles](compliance/sectoral-compliance.md)
 * [Spécifications des tests](compliance/test-specifications.md)
 * [Tests d'interopérabilité](compliance/interoperability-testing.md)
 * [Matrices de traçabilité](compliance/traceability-matrices.md)

@@ -16,7 +16,7 @@ Le futur groupe de travail sectoriel (sous la conduite du ministère chargé de 
 - traçabilité des productions ;
 - services de conseil agricole.
 
-Les systèmes d'information agricoles déjà en usage sont à inventorier au préalable dans l'[État des lieux de l'existant (A8)](../../overview/existing-landscape.md).
+Les systèmes d'information agricoles déjà en usage sont à inventorier au préalable dans l'[État des lieux de l'existant](../../overview/existing-landscape.md).
 
 ## Sommaire de l'extension Agriculture
 

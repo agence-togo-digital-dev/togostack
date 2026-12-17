@@ -8,4 +8,4 @@ Les spécifications des tests d'interopérabilité de bout en bout sur la **GovT
 
 ## Scénario de référence déjà proposé (`B1 § 4`)
 
-Le document [Architecture de référence (B1)](../architecture/reference-architecture.md) propose un parcours de référence sur dossiers fictifs impliquant deux administrations (`A` et `B`), le médiateur d'échange, l'identité déléguée et deux variantes obligatoires de reprise (réponse tardive de `B`, retrait du mandat de l'agent IA pendant la démarche). Par ailleurs, `PRO-08` impose un rapport de test sur la GovTech Sandbox ou un pilote avant tout passage à l'état `Candidate`.
+Le document [Architecture de référence](../architecture/reference-architecture.md) propose un parcours de référence sur dossiers fictifs impliquant deux administrations (`A` et `B`), le médiateur d'échange, l'identité déléguée et deux variantes obligatoires de reprise (réponse tardive de `B`, retrait du mandat de l'agent IA pendant la démarche). Par ailleurs, `PRO-08` impose un rapport de test sur la GovTech Sandbox ou un pilote avant tout passage à l'état `Candidate`.

@@ -1,4 +1,4 @@
-# Exigences transversales (B5)
+# Exigences transversales
 
 `togostack-cfr` · Version 0.1.0 · Statut : Projet
 

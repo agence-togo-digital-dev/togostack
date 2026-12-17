@@ -2,8 +2,8 @@
 
 * [Implémentations sectorielles](README.md)
 * [Principes d'extension sectorielle](extension-principles.md)
-* [Cadre des espaces sectoriels (B13)](framework.md)
-* [Gabarit d'extension sectorielle (J1)](template.md)
+* [Cadre des espaces sectoriels](framework.md)
+* [Gabarit d'extension sectorielle](template.md)
 * [Interopérabilité intersectorielle](cross-sectoral-interoperability.md)
 * [Santé](health/README.md)
   * [Architecture sectorielle](health/sectoral-architecture.md)

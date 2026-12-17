@@ -1,4 +1,4 @@
-# Supervision humaine, sécurité et sûreté de l'IA (B8)
+# Supervision humaine, sécurité et sûreté de l'IA
 
 Exigences associées : `IA-04`, `AGT-05`, `AGT-09`, `AGT-10`, `AGT-12`, `AGT-13`, `AGT-14`
 

@@ -7,7 +7,7 @@
 Identifiant : togostack-bb-mediateur
 Version : 0.1.0 — Projet soumis à revue
 Date : 12 décembre 2026
-Référentiels hérités : togostack-cfr 
+Référentiels hérités : togostack-cfr
 Classe de service proposée : Critique, à confirmer.
 
 Cette spécification décrit une capacité fonctionnelle et ses interfaces, indépendamment du logiciel qui la réalise. Elle constitue la première pièce du dossier de brique de la famille C. Les contrats exécutables, schémas, suites automatisées, guide et configuration de référence sont des pièces distinctes. Les exigences ci-dessous sont des propositions, non des obligations réglementaires déjà opposables.

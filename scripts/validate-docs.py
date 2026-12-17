@@ -312,6 +312,15 @@ def main() -> int:
         for forb in forbidden_refs:
             if forb in raw:
                 errors.append(f"Référence interdite '{forb}' dans {md.relative_to(ROOT)}")
+        # Check no parenthetical deliverable codes (A1..J13) in SUMMARY.md, headings, or link labels
+        code_paren = re.compile(r"\([A-J]\d{1,2}(?:[\s,–/&+-]+[A-J]?\d{1,2})*(?:\s*§[^)]*)?\)")
+        for ln_no, ln in enumerate(strip_code_blocks(raw), 1):
+            if md.name == "SUMMARY.md" or ln.lstrip().startswith("#"):
+                if code_paren.search(ln):
+                    errors.append(f"Code livrable entre parenthèses dans titre/sommaire ({md.relative_to(ROOT)}:{ln_no})")
+            for _is_img, lbl, _href in link_re.findall(ln):
+                if code_paren.search(lbl):
+                    errors.append(f"Code livrable entre parenthèses dans libellé de lien ({md.relative_to(ROOT)}:{ln_no})")
 
         # Mermaid fence check
         fences = re.findall(r"```mermaid\s*\n(.*?)```", raw, flags=re.DOTALL)

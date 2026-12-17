@@ -33,4 +33,4 @@
 
 ## 3. Traçabilité vers les systèmes en production (`A8`)
 
-Voir la matrice des écarts sur les plateformes du socle (`e-ID`, `RSIA`, `GNDAD`, `GouvCheck`, `Keycloak`, `GED`) dans [État des lieux de l'existant (A8)](../overview/existing-landscape.md#matrice-des-ecarts-sur-les-plateformes-du-socle).
+Voir la matrice des écarts sur les plateformes du socle (`e-ID`, `RSIA`, `GNDAD`, `GouvCheck`, `Keycloak`, `GED`) dans [État des lieux de l'existant](../overview/existing-landscape.md#matrice-des-ecarts-sur-les-plateformes-du-socle).

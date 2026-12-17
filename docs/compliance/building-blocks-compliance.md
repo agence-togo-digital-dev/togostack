@@ -1,4 +1,4 @@
-# Conformité des briques (F2)
+# Conformité des briques
 
 ## En bref
 

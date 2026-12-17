@@ -1,4 +1,4 @@
-# État des lieux de l'existant (A8)
+# État des lieux de l'existant
 
 `togostack-existant` · Version 0.1.0 · Statut : Projet (photographie au 14 décembre 2026)
 
