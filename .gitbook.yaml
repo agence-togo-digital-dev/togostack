@@ -1,5 +1,18 @@
-root: ./
+root: ./docs/
 
 structure:
   readme: README.md
   summary: SUMMARY.md
+
+redirects:
+  technical-specifications/building-blocks.md: building-blocks/README.md
+  contributing.md: overview/contributing.md
+  release-notes/README.md: overview/version-history.md
+  release-notes/23q4.md: overview/version-history.md
+  digital-sovereignty-cloud-infrastructure/README.md: architecture/govstack-references.md
+  digital-sovereignty-cloud-infrastructure/abstract.md: architecture/govstack-references.md
+  digital-sovereignty-cloud-infrastructure/architectural-graphics.md: architecture/govstack-references.md
+  digital-sovereignty-cloud-infrastructure/digital-sovereign-cloud-technology.md: architecture/govstack-references.md
+  digital-sovereignty-cloud-infrastructure/digital-sovereignty-considerations.md: architecture/govstack-references.md
+  building-blocks/messaging/README.md: building-blocks/messaging/README.md
+  building-blocks/messaging/project-overview.md: building-blocks/messaging/README.md

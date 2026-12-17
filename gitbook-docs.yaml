@@ -2,82 +2,117 @@ $schema: https://api.gitbook.com/gitbook-docs.yaml
 version: 1
 
 site:
-  title: TogoStack
+  title: TOGOSTACK Specifications
   structure:
     - type: section
-      key: section-technical-specifications
-      title: Technical Specifications
-      path: technical-specifications
+      key: section-overview
+      title: Vue d'ensemble
+      path: overview
       default: true
       children:
         - type: space
-          key: space-technical-specifications-building-blocks
-          title: Building Blocks
-          path: building-blocks
+          key: space-overview
+          title: Vue d'ensemble
+          path: overview
           default: true
           content:
-            directory: ./technical-specifications
+            directory: ./docs/overview
+            language: fr
 
     - type: section
-      key: section-digital-sovereignty-cloud-infrastructure
-      title: Digital Sovereignty - Cloud Infrastructure
-      path: digital-sovereignty-cloud-infrastructure
+      key: section-architecture
+      title: Architecture
+      path: architecture
       children:
         - type: space
-          key: space-digital-sovereignty-cloud-infrastructure
-          title: Digital Sovereignty - Cloud Infrastructure
-          path: digital-sovereignty-cloud-infrastructure
+          key: space-architecture
+          title: Architecture
+          path: architecture
           default: true
           content:
-            directory: ./digital-sovereignty-cloud-infrastructure
+            directory: ./docs/architecture
+            language: fr
 
     - type: section
       key: section-building-blocks
-      title: Building Blocks
+      title: Briques
       path: building-blocks
       children:
         - type: space
-          key: space-messaging
-          title: Messaging
-          path: messaging
+          key: space-building-blocks
+          title: Briques
+          path: building-blocks
           default: true
           content:
-            directory: ./building-blocks/messaging
+            directory: ./docs/building-blocks
+            language: fr
 
     - type: section
-      key: section-togostack-ui-ux-guidelines
-      title: TogoStack UI/UX Guidelines
-      path: togostack-ui-ux-guidelines
+      key: section-ai-native
+      title: IA native
+      path: ai-native
       children:
         - type: space
-          key: space-service-design-good-practice-guidelines
-          title: Service Design Good Practice Guidelines
-          path: service-design-good-practice-guidelines
+          key: space-ai-native
+          title: IA native
+          path: ai-native
           default: true
           content:
-            directory: ./togostack-ui-ux-guidelines/service-design-good-practice-guidelines
-        - type: space
-          key: space-service-design-standards
-          title: Service Design Standards
-          path: service-design-standards
-          content:
-            directory: ./togostack-ui-ux-guidelines/service-design-standards
+            directory: ./docs/ai-native
+            language: fr
+
+    - type: section
+      key: section-service-patterns
+      title: Patrons de services
+      path: service-patterns
+      children:
         - type: space
           key: space-service-patterns
-          title: Service Patterns
+          title: Patrons de services
           path: service-patterns
-          content:
-            directory: ./togostack-ui-ux-guidelines/service-patterns
-
-    - type: section
-      key: section-release-notes
-      title: Release Notes
-      path: release-notes
-      children:
-        - type: space
-          key: space-release-notes
-          title: Release Notes
-          path: release-notes
           default: true
           content:
-            directory: ./release-notes
+            directory: ./docs/service-patterns
+            language: fr
+
+    - type: section
+      key: section-use-cases
+      title: Cas d'usage
+      path: use-cases
+      children:
+        - type: space
+          key: space-use-cases
+          title: Cas d'usage
+          path: use-cases
+          default: true
+          content:
+            directory: ./docs/use-cases
+            language: fr
+
+    - type: section
+      key: section-sectoral-implementations
+      title: Implémentations sectorielles
+      path: sectoral-implementations
+      children:
+        - type: space
+          key: space-sectoral-implementations
+          title: Implémentations sectorielles
+          path: sectoral-implementations
+          default: true
+          content:
+            directory: ./docs/sectoral-implementations
+            language: fr
+
+    - type: section
+      key: section-compliance
+      title: Conformité
+      path: compliance
+      children:
+        - type: space
+          key: space-compliance
+          title: Conformité
+          path: compliance
+          default: true
+          content:
+            directory: ./docs/compliance
+            language: fr

@@ -1,8 +1,20 @@
-# Introduction
+# TOGOSTACK Specifications — Dépôt de référence
 
-The TogoStack initiative aims to build a common understanding and technical practice on fundamental reusable and interoperable digital components, which we collectively refer to as Building Blocks. Our effort is expert-driven and community-based, and includes the participation of multiple stakeholders to bring together expertise for strengthening a government's cross-agency architecture view.
+Ce dépôt contient les spécifications fonctionnelles, techniques et normatives du référentiel national d'architecture numérique **TOGOSTACK** de l'Agence Togo Digital (ATD).
 
-Our focus is to enable countries to kickstart their digital transformation journey by adopting, deploying, and scaling digital government services. Through the digital "building blocks" approach, governments can easily create or modify their digital platforms, services, and applications by also simplifying cost, time, and resource requirements.
+## Racine documentaire publiée
 
-![TogoStack layered architecture over a map of Togo: adaptive shared citizen-centric e-government services, mediation middleware, common application blocks, foundational blocks, hosting](.gitbook/assets/introduction-togostack.jpg)
+La documentation destinée à GitBook est isolée sous [`docs/`](docs/README.md) (voir [`.gitbook.yaml`](.gitbook.yaml) et [`gitbook-docs.yaml`](gitbook-docs.yaml)) :
 
+- [Accueil TOGOSTACK Specifications](docs/README.md)
+- [Sommaire complet](docs/SUMMARY.md)
+- [Guide de contribution (A4)](docs/overview/contributing.md)
+
+## Organisation du dépôt
+
+- `docs/` : contenu publié (8 rubriques, 23 briques)
+- `_templates/` : modèles Markdown hors publication
+- `_reference/govstack/` : originaux GovStack archivés hors publication
+- `scripts/` : outillage de génération et de validation (`validate-docs.py`)
+- `reports/` : rapports d'audit, inventaire et demande de modification
+- [LICENSE.txt](LICENSE.txt) : licence Apache 2.0

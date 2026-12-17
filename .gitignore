@@ -1,0 +1,11 @@
+# Local working sources and migration prompt (never tracked or published)
+_sources/
+PROMPT_TOGOSTACK_GitBook.md
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
