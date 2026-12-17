@@ -1,16 +1,14 @@
-# Méthode et gabarit des cas d'usage (D1)
+# Méthode et gabarit des cas d'usage
 
 ![Spécification en préparation](assets/coming-soon.svg)
 
-> **Livrable :** `D1` du catalogue · **État A3 :** `Non renseigné` · **Disponibilité :** `À venir`
-
 ## À venir
 
-La méthode complète de description des cas d'usage de référence (**D1**) sera disponible sur cette page.
+La méthode complète de description des cas d'usage de référence sera disponible sur cette page.
 
 ## Structure du gabarit en douze parties
 
-Conformément au cadrage éditorial, chaque cas d'usage de référence documenté suit un gabarit commun en douze sections (conservé hors navigation dans les modèles du dépôt) :
+Chaque cas d'usage de référence documenté suit un plan commun en douze sections :
 
 1. Description
 2. Contexte

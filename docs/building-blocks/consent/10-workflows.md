@@ -1,10 +1,10 @@
 <!-- GENERATED:TEMPLATE -->
 # 10. Enchaînements — Consentement
 
-> **Identifiant :** `togostack-bb-consentement` · **Disponibilité :** `À venir` · **État A3 :** `Non renseigné`
+`togostack-bb-consentement`
 
 ## À venir
 
-Le chapitre **10. Enchaînements** de la brique **Consentement** (`togostack-bb-consentement`) est en attente de rédaction conformément au gabarit B4.
+Le chapitre **10. Enchaînements** de la brique **Consentement** (`togostack-bb-consentement`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
 
 [Retour à l'accueil de la brique](README.md)

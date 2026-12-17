@@ -1,25 +1,15 @@
 # [Titre du document d'architecture]
 
-> **Identifiant :** `togostack-[identifiant]` · **Livrable :** `[B-xx]` · **Version :** `[0.1.0]` · **État A3 :** `[Projet | Non renseigné]` · **Disponibilité :** `[Documentée | Partielle | À venir]`
+`togostack-[identifiant]` · Version `[0.1.0]` · Statut : `[Projet | Candidate | Publiée]`
 
 ## En bref
 
 [Phrase de conclusion résumant l'objet et la portée du document d'architecture.]
 
-## Objet et statut
+## Contenu normatif
 
-| Rubrique | Valeur |
-|---|---|
-| Identifiant | `togostack-[identifiant]` |
-| Livrable | `[B-xx]` |
-| Version source | `[version]` |
-| État selon A3 | `[Proposition | Projet | Candidate | Publiée | Dépréciée | Retirée | Non renseigné]` |
-| Disponibilité de la page | `[Documentée | Partielle | À venir]` |
+[Règles, principes et exigences techniques.]
 
-## Contenu normatif national
+## Références
 
-[Séparer clairement les règles et exigences nationales des références externes.]
-
-## Références externes
-
-[Citer les sources GovStack ou normes publiques avec version et lien vérifié.]
+[Normes publiques et spécifications associées.]

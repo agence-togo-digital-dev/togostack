@@ -1,6 +1,6 @@
 # 2. Historique des versions — Identité et délégation
 
-> **Identifiant :** `togostack-bb-identite` · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` · **Disponibilité :** `Documentée`
+`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
 
 | Version | Contributeurs | Commentaire |
 |---|---|---|

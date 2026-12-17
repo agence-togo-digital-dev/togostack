@@ -1,7 +1,5 @@
 # Matrices de traçabilité
 
-> **Sources :** `A1 v0.3`, `B2 v0.1`, `B4`/`B5`/`B6 v0.1`, `A8 v0.1` · **Disponibilité :** `Documentée` (état de travail `Projet`, à compléter au fil des spécifications de briques)
-
 ## 1. Traçabilité Doctrine (`A1`) et Principes (`B2`) → Exigences (`B5`, `B6`)
 
 | Source | Engagement / Principe | Exigences associées |

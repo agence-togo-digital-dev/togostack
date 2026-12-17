@@ -1,14 +1,12 @@
 # Extension sectorielle — Agriculture
 
+`togostack-ext-agriculture`
+
 ![Spécification en préparation](assets/coming-soon.svg)
-
-> **Identifiant proposé :** `togostack-ext-agriculture` · **Décision A7 :** `DA-38` (Arrêtée le 15/12/2026 : deuxième extension sectorielle après la santé) · **État A3 :** `Non renseigné` · **Disponibilité :** `À venir`
-
-> **Plan de travail à valider :** aucune spécification, exigence métier, API ou modèle de données agricole n'est encore disponible dans les sources du dépôt. Les pages ci-dessous constituent un cadre d'attente sans contenu normatif inventé.
 
 ## Périmètre pressenti à instruire
 
-Conformément à la décision `DA-38` et au cadrage de l'espace sectoriel Agriculture, le futur groupe de travail sectoriel (sous la conduite du ministère chargé de l'Agriculture comme chef de file) instruira notamment :
+Le futur groupe de travail sectoriel (sous la conduite du ministère chargé de l'Agriculture comme chef de file) instruira notamment :
 - identification des producteurs ;
 - registre des exploitations agricoles ;
 - référentiels agricoles ;

@@ -1,8 +1,6 @@
 # Extension sectorielle — Santé
 
-> **Identifiant proposé :** `togostack-ext-sante` · **Livrable :** `J2` du catalogue (`v0.2`) · **Décisions A7 :** `DA-01` (FHIR arrêté), `DA-21` (1er secteur), `DA-31` (version FHIR ouverte) · **État A3 :** `Non renseigné` · **Disponibilité :** `Partielle`
-
-> **Plan de travail à valider :** cette rubrique rassemble les orientations déjà consignées dans le Catalogue des livrables (`v0.2`), l'État des lieux (`A8`) et les Principes directeurs (`B2`). Les chapitres sans source nationale restent marqués « À venir ».
+`togostack-ext-sante` · Standard d'échange arrêté : `FHIR` (`DA-01`)
 
 ## Périmètre et schéma retenu
 
@@ -15,7 +13,7 @@ Sujets prioritaires du périmètre :
 
 ## Sommaire de l'extension Santé
 
-| Page | Sujet | Disponibilité |
+| Page | Sujet | Statut |
 |---|---|---|
 | [Architecture sectorielle](sectoral-architecture.md) | Composants du dépôt central, soins et analyse | `Partielle` |
 | [Gouvernance des données](data-governance.md) | Responsabilité d'auteur et régimes d'accès | `Partielle` |

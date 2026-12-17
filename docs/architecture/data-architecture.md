@@ -1,6 +1,6 @@
 # Architecture des données (B10, B13)
 
-> **Livrables :** `B10` (Modèle commun de données et de connaissance) et `B13` (Espaces de données sectoriels) · **Version source :** `Non renseignée` · **État A3 :** `Non renseigné` · **Disponibilité :** `Partielle` (principes et exigences attestés dans A1, B1, B5 et Catalogue ; spécifications détaillées B10 et B13 à venir)
+Références transversales `DAT-01` à `DAT-16`
 
 ## En bref
 
@@ -8,7 +8,7 @@ Chaque donnée de la TOGOSTACK a un propriétaire désigné (`DAT-01`), un seul 
 
 ## Quatre briques et une base de connaissance pour les données
 
-D'après le Catalogue des livrables (`v0.2`) :
+La gestion des données structurées et des connaissances s'appuie sur cinq briques complémentaires :
 - [Catalogue et gouvernance des données](../building-blocks/data-catalog/README.md) (`togostack-bb-catalogue`) : inventorie les données existantes, leurs propriétaires et leur classement.
 - [Lac et produits de données](../building-blocks/data-platform/README.md) (`togostack-bb-donnees`) : collecte les données des domaines et publie les produits de données (`DAT-05`).
 - [Registres et référentiels](../building-blocks/digital-registries/README.md) (`togostack-bb-referentiels`) : expose les données de référence faisant autorité (personnes, entreprises, territoires, nomenclatures ; `DAT-07`, `DAT-16`).

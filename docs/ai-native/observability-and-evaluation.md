@@ -1,6 +1,6 @@
 # Observabilité, traçabilité et évaluation
 
-> **Exigences et livrables associés :** `IA-05`, `IA-06`, `AGT-07`, `AGT-11`, `G8`, `DA-28` · **Disponibilité :** `Partielle` (règles `B6` et projet Voix du Togo documentés ; banc d'évaluation `G8` et brique sûreté à venir)
+Exigences associées : `IA-05`, `IA-06`, `AGT-07`, `AGT-11`
 
 ## En bref
 

@@ -1,6 +1,6 @@
 # [Nom du cas d'usage]
 
-> **Identifiant :** `togostack-uc-[nom]` · **Livrable :** `[D-xx]` · **Version :** `[Non renseignée]` · **État A3 :** `[Non renseigné]` · **Disponibilité :** `[Documentée | Partielle | À venir]`
+`togostack-uc-[nom]`
 
 ## 1. Description
 

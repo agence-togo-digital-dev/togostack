@@ -1,6 +1,6 @@
 # Terminologie, conventions, glossaire et acronymes (A5)
 
-> **Identifiant :** `togostack-glossaire` · **Livrable :** A5 du catalogue · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` (rédigé le 14 décembre 2026 ; non validé) · **Disponibilité :** `Documentée`
+`togostack-glossaire` · Version 0.1.0 · Statut : Projet
 
 ## En bref
 

@@ -1,6 +1,6 @@
 # Cadre de spécification (B4)
 
-> **Identifiant :** `togostack-cadre` · **Livrable :** B4 du catalogue · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` (rédigé le 26 novembre 2026 ; non validé) · **Disponibilité :** `Documentée`
+`togostack-cadre` · Version 0.1.0 · Statut : Projet
 
 ## En bref
 

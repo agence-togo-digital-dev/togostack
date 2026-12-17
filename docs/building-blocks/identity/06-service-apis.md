@@ -1,6 +1,6 @@
 # 6. Interfaces de service — Identité et délégation
 
-> **Identifiant :** `togostack-bb-identite` · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` · **Disponibilité :** `Documentée`
+`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
 
 La brique n'invente aucune interface : elle expose les points d'accès des normes ouvertes d'identité, ce qui permet de changer de produit sans toucher aux autres briques.
 

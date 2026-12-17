@@ -1,6 +1,6 @@
 # État des lieux de l'existant (A8)
 
-> **Identifiant :** `togostack-existant` · **Livrable :** A8 du catalogue · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` (non validé) · **Disponibilité :** `Documentée`
+`togostack-existant` · Version 0.1.0 · Statut : Projet (photographie au 14 décembre 2026)
 
 ## En bref
 

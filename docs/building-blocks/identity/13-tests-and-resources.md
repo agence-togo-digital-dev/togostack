@@ -1,6 +1,6 @@
 # 13. Tests et ressources — Identité et délégation
 
-> **Identifiant :** `togostack-bb-identite` · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` · **Disponibilité :** `Documentée`
+`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
 
 Une installation est conforme quand toutes les familles de tests passent ; chaque exigence « doit » vérifiée par test appartient à au moins une famille.
 

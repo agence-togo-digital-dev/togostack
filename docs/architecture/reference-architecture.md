@@ -1,12 +1,12 @@
 # Architecture de référence (B1)
 
-> **Livrable :** B1 du catalogue · **Version source :** `v0.1` (`0.1`) · **État A3 :** `Projet` (soumis à la revue d'architecture le 17 décembre 2026 ; non validé) · **Disponibilité :** `Documentée`
+Version 0.1 · Statut : Projet
 
 ## En bref
 
 Une administration garde la maîtrise de ses dossiers et de ses décisions. Elle utilise les services communs pour identifier les personnes, vérifier les droits et échanger avec les autres administrations. Ce document situe les fonctions entre la pile mutualisée, la pile par administration et la couche d'interfaces.
 
-> **Note sur le décompte des briques :** B1 v0.1 reprend le décompte de `DA-19` (**21 briques**, en fusionnant lac de données/décisionnel et en rattachant le logiciel métier au périmètre propre de l'administration). Le catalogue publié en rubrique [Briques](../building-blocks/README.md) conserve les **23 briques** distinctes dans l'attente de l'arbitrage final de `DA-19`.
+
 
 ## 1. Vue d'ensemble et frontières de responsabilité
 

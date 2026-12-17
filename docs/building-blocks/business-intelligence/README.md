@@ -11,9 +11,6 @@ La spécification de la brique **Décisionnel et tableaux de bord** (`togostack-
 |---|---|
 | Identifiant | `togostack-bb-decisionnel` |
 | Groupe fonctionnel | Données et décisionnel |
-| Disponibilité de la page | À venir |
-| État selon A3 | Non renseigné |
-| Version source | Non renseignée |
 | Équivalent GovStack | Aucun |
 
 [Consulter le catalogue des briques](../README.md)

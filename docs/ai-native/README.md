@@ -1,6 +1,6 @@
 # IA native
 
-> **Identifiant du contrat :** `togostack-cfr-ia` · **Livrables :** `A1 v0.3`, `B6 v0.1`, `B8` (À venir) · **État A3 :** `Projet` (non validé) · **Disponibilité :** `Partielle` (contrat B6 documenté ; spécifications détaillées B8 et briques IA à venir)
+`togostack-cfr-ia` · Version 0.1.0 · Statut : Projet
 
 ## En bref
 
@@ -14,19 +14,17 @@ Le principe directeur est simple : **le contrôle est dans le système, pas dans
 2. **Exécution encadrée des agents IA (`AGT-01` à `AGT-14`)** : tout agent est inscrit au registre avant sa mise en service, passe par la passerelle nationale de modèles, respecte des plafonds stricts et cite ses sources validées.
 3. **Décision réservée à l'humain (`P5`, `IA-04`, `AGT-12`)** : l'IA prépare ; un agent public décide, motive et peut corriger ou refuser. Toute démarche reste réalisable sans IA (`QUA-04`, `IA-08`).
 
-## Navigation dans la rubrique IA native
+## Sommaire de la rubrique
 
-| Page | Contenu principal | Disponibilité |
-|---|---|---|
-| [Contrat natif IA (B6)](ai-native-contract.md) | Les 27 exigences intangibles `IA-01..13` (briques) et `AGT-01..14` (agents) | `Documentée` |
-| [Protocoles MCP et A2A](protocols-mcp-a2a.md) | Connecteurs MCP, cartes d'agents A2A, métadonnées de ressource et versionnement | `Documentée` (détails B3 à venir) |
-| [Gestion du contexte, délégation et contrôle des actions](context-and-delegation.md) | Identité déléguée, chaîne de délégation, séparation données/consignes, plafonds | `Documentée` |
-| [Supervision humaine, sécurité et sûreté de l'IA (B8)](human-oversight-and-safety.md) | Garde-fous, validation humaine, contestation, souveraineté des modèles (`B8` à venir) | `Partielle` |
-| [Observabilité, traçabilité et évaluation](observability-and-evaluation.md) | Traces communes, coûts, jeux d'essai et évaluation en langues nationales (`G8`) | `Partielle` |
+- [Contrat natif IA](ai-native-contract.md) — les 27 exigences applicables aux briques (`IA-01` à `IA-13`) et aux agents IA (`AGT-01` à `AGT-14`)
+- [Protocoles MCP et A2A](protocols-mcp-a2a.md) — connecteurs MCP, cartes d'agents A2A et découverte des ressources
+- [Gestion du contexte, délégation et contrôle des actions](context-and-delegation.md) — identité déléguée, chaîne de délégation, séparation données/consignes et plafonds
+- [Supervision humaine, sécurité et sûreté de l'IA](human-oversight-and-safety.md) — garde-fous, validation humaine, contestation et souveraineté des données
+- [Observabilité, traçabilité et évaluation](observability-and-evaluation.md) — traces communes, coûts, jeux d'essai et évaluation en langues nationales
 
-## Briques d'intelligence artificielle (comportements fonctionnels propres)
+## Briques d'intelligence artificielle
 
-Les comportements fonctionnels, contrats d'interface et exigences `FR` propres à chaque brique IA relèvent de la rubrique [Briques](../building-blocks/README.md) :
+Les spécifications fonctionnelles propres à chaque brique IA relèvent de la rubrique [Briques](../building-blocks/README.md) :
 
 - [Base de connaissance fédérée](../building-blocks/knowledge-base/README.md) (`togostack-bb-connaissance`)
 - [Passerelle de modèles et d'outils](../building-blocks/ai-gateway/README.md) (`togostack-bb-passerelle`)

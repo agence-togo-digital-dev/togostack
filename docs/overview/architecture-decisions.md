@@ -1,6 +1,6 @@
 # Registre des décisions d'architecture (A7)
 
-> **Identifiant :** `togostack-decisions` · **Livrable :** A7 du catalogue · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` (rédigé le 14 décembre 2026 ; non validé) · **Disponibilité :** `Documentée`
+`togostack-decisions` · Version 0.1.0 · Statut : Projet
 
 ## En bref
 

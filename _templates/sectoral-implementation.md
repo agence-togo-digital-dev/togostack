@@ -1,6 +1,6 @@
 # Extension sectorielle — [Nom du secteur]
 
-> **Identifiant :** `togostack-ext-[secteur]` · **Livrable :** `[J-xx]` · **Version :** `[Non renseignée]` · **État A3 :** `[Non renseigné]` · **Disponibilité :** `[À venir | Partielle | Documentée]`
+`togostack-ext-[secteur]`
 
 ## 1. Périmètre et gouvernance
 

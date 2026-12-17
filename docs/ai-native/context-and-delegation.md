@@ -1,6 +1,6 @@
 # Gestion du contexte, délégation et contrôle des actions
 
-> **Exigences associées :** `togostack-cfr-ia#IA-03`, `IA-04`, `IA-06`, `IA-07`, `IA-11`, `IA-12`, `AGT-03`, `AGT-04`, `AGT-08` · **Disponibilité :** `Documentée`
+Exigences associées : `togostack-cfr-ia#IA-03`, `IA-04`, `IA-06`, `IA-07`, `IA-11`, `IA-12`, `AGT-03`, `AGT-04`, `AGT-08`
 
 ## En bref
 
@@ -16,7 +16,7 @@ Les mécanismes normatifs sont définis conjointement par le [Contrat natif IA](
 - **Tâches planifiées sans usager (`FR-19`)** : un agent travaillant sans usager agit sous sa propre identité technique, jamais sous celle d'une personne.
 - **Tâches longues (`FR-28`)** : délégation explicite, indépendante de la session, bornée dans le temps et révocable.
 
-> **Point de vigilance technique (`Identité § 12` & `A8`) :** la prise en charge du champ `act` et de l'assertion MCP dans Keycloak est encore en préversion/expérimentale ; la traversée du jeton délégué dans le `RSIA` reste à tester avant ouverture au public.
+> **Point d'attention technique :** la prise en charge du champ `act` et de l'assertion MCP dans Keycloak est encore en préversion ou expérimentale ; la traversée du jeton délégué dans le `RSIA` reste à tester avant ouverture au public.
 
 ## Maîtrise du contexte et protection contre l'injection de consignes
 

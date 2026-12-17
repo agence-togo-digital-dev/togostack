@@ -1,10 +1,10 @@
 <!-- GENERATED:TEMPLATE -->
 # 3. Terminologie — Messagerie et notifications
 
-> **Identifiant :** `togostack-bb-messagerie` · **Disponibilité :** `À venir` · **État A3 :** `Non renseigné`
+`togostack-bb-messagerie`
 
 ## À venir
 
-Le chapitre **3. Terminologie** de la brique **Messagerie et notifications** (`togostack-bb-messagerie`) est en attente de rédaction conformément au gabarit B4.
+Le chapitre **3. Terminologie** de la brique **Messagerie et notifications** (`togostack-bb-messagerie`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
 
 [Retour à l'accueil de la brique](README.md)

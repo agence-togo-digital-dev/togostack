@@ -1,6 +1,6 @@
 # 9. Structures de données — Identité et délégation
 
-> **Identifiant :** `togostack-bb-identite` · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` · **Disponibilité :** `Documentée`
+`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
 
 Sept objets suffisent à décrire ce que la brique connaît ; elle ne stocke aucune donnée métier.
 

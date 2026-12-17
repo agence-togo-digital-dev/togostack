@@ -11,9 +11,6 @@ La spécification de la brique **Consentement** (`togostack-bb-consentement`) se
 |---|---|
 | Identifiant | `togostack-bb-consentement` |
 | Groupe fonctionnel | Identité et confiance |
-| Disponibilité de la page | À venir |
-| État selon A3 | Non renseigné |
-| Version source | Non renseignée |
 | Équivalent GovStack | [Consent](https://specs.govstack.global/consent) |
 
 [Consulter le catalogue des briques](../README.md)

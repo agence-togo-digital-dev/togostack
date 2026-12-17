@@ -1,7 +1,5 @@
 # Spécifications des tests
 
-> **Livrables :** `F2`, `F3`, `F4` (Application de test et tableau des résultats) · **Exigence :** `QUA-08` · **Disponibilité :** `Partielle` (plans de tests documentés pour Identité et Médiateur ; outil `F4` et suites exécutables à venir)
-
 ## En bref
 
 Toute brique doit être livrée avec ses tests automatisés, rejouables sans outil propriétaire (`QUA-08`), couvrant l'ensemble des exigences `Doit` vérifiées par test (`B4 § 1.4`, `PRO-10`). Aucun test automatisé n'a encore été exécuté à ce stade.

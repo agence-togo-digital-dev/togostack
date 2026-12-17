@@ -1,6 +1,6 @@
 # Identité et délégation
 
-> **Identifiant :** `togostack-bb-identite` · **Groupe :** Identité et confiance · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` (rédigée le 26 novembre 2026 ; non validée) · **Disponibilité :** `Documentée`
+`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
 
 ## En bref
 
@@ -9,13 +9,12 @@ La brique Identité et délégation dit qui agit dans la TOGOSTACK, personne, sy
 | Rubrique | Valeur |
 |---|---|
 | Identifiant | `togostack-bb-identite` |
-| Version source | `v0.1` (`0.1.0`) |
-| État selon A3 | `Projet` |
-| Disponibilité | `Documentée` (13 chapitres conformes au gabarit B4) |
+| Version | `0.1.0` |
+| Statut | `Projet` |
 | Classe de service | `Critique` (`CFR-01`) |
 | Spécifications héritées | `togostack-cfr` `0.1.0`, `togostack-cfr-ia` `0.1.0` |
 | Équivalent GovStack | [Identity](https://specs.govstack.global/identity) (authentification et fédération ; l'identité fondamentale relève de l'`e-ID`) |
-| Dépendances attestées | [Registre des agents](../agent-registry/README.md), [Habilitation des tiers](../third-party-accreditation/README.md), [Médiateur d'échange](../information-mediator/README.md), annuaires des administrations et `e-ID` (ANID) |
+| Dépendances | [Registre des agents](../agent-registry/README.md), [Habilitation des tiers](../third-party-accreditation/README.md), [Médiateur d'échange](../information-mediator/README.md), annuaires des administrations et `e-ID` (ANID) |
 
 ## Chapitres de la spécification
 

@@ -1,10 +1,10 @@
 <!-- GENERATED:TEMPLATE -->
 # 4. Fonctions clés — Backend métier
 
-> **Identifiant :** `togostack-bb-backend` · **Disponibilité :** `À venir` · **État A3 :** `Non renseigné`
+`togostack-bb-backend`
 
 ## À venir
 
-Le chapitre **4. Fonctions clés** de la brique **Backend métier** (`togostack-bb-backend`) est en attente de rédaction conformément au gabarit B4.
+Le chapitre **4. Fonctions clés** de la brique **Backend métier** (`togostack-bb-backend`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
 
 [Retour à l'accueil de la brique](README.md)

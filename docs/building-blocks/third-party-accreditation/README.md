@@ -11,9 +11,6 @@ La spécification de la brique **Habilitation des tiers** (`togostack-bb-habilit
 |---|---|
 | Identifiant | `togostack-bb-habilitation` |
 | Groupe fonctionnel | Identité et confiance |
-| Disponibilité de la page | À venir |
-| État selon A3 | Non renseigné |
-| Version source | Non renseignée |
 | Équivalent GovStack | Aucun |
 
 [Consulter le catalogue des briques](../README.md)

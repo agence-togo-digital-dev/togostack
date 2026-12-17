@@ -1,10 +1,8 @@
 # Cadre et niveaux de conformité (F1)
 
-> **Livrables :** `F1` (Cadre de conformité), `F5` (Auto-évaluation), `F6` (Avis conforme), `F7` (Homologation sécurité), `F8` (Dérogations), `F11` (Existant) · **Disponibilité :** `Partielle`
+## Niveaux et catégories proposés
 
-## Niveaux et catégories proposés (`Catalogue v0.2`)
-
-GovStack évalue trois catégories (déploiement, exigences, interfaces) à deux seuils (50 % et 90 %). Le catalogue `v0.2` propose d'ajouter une **quatrième catégorie pour le contrat natif IA** et de retenir deux niveaux :
+GovStack évalue trois catégories (déploiement, exigences, interfaces) à deux seuils (50 % et 90 %). Le cadre de conformité propose d'ajouter une **quatrième catégorie pour le contrat natif IA** et de retenir deux niveaux :
 
 | Niveau proposé | Critère proposé |
 |---|---|

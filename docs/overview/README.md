@@ -1,12 +1,10 @@
 # Vue d'ensemble — Présentation, objet et périmètre
 
-> **Identifiants :** `togostack-vision` (A1 `v0.3` / `0.3.0`) · `togostack-presentation` (A10 `v0.1` / `0.1.0`) · **État A3 :** `Projet` (non validé) · **Disponibilité :** `Documentée`
+Version 0.3 · Statut : Projet
 
 ## En bref
 
 La **TOGOSTACK** est le référentiel national d'architecture numérique de l'État togolais : des règles publiques, des briques réutilisables et des tests qui encadrent la construction et l'acquisition des services numériques publics. Elle met en œuvre la doctrine du **gouvernement natif IA** : l'IA prépare, l'humain décide, et chaque action laisse une trace.
-
-> **Note de provenance (DA-07) :** la présentation de l'outil (`togostack-presentation`, livrable A10) et la doctrine du gouvernement natif IA (`togostack-vision`, livrable A1 `v0.3`) ont été séparées par décision `DA-07` le 14 décembre 2026. Cette page synthétise les deux documents sans en modifier le statut `Projet`.
 
 ## Pourquoi la TOGOSTACK
 
@@ -22,18 +20,16 @@ La TOGOSTACK répond à quatre difficultés récurrentes et à l'arrivée des ag
 
 ## Les six volets de la TOGOSTACK
 
-| Volet | Contenu | Livrables du catalogue |
-|---|---|---|
-| Architecture de référence et spécifications | Architecture, profils de déploiement, spécifications des briques et exigences | Familles A à D |
-| Portail TogoStack | Catalogue des briques, spécifications, documentation, guides développeurs | Familles A à F et J ; catalogue F9 |
-| Distribution TogoStack | Dépôt de référence versionné, composants et connecteurs, installation automatisée et tests | G1, G2, F2 à F4 |
-| GovTech Sandbox | Environnements isolés d'expérimentation simulant un petit État | G3 à G6 |
-| Formation et certification | Formation et certification des professionnels ; qualification des intégrateurs et solutions | I1 ; F9, F10 |
-| Ouverture à l'écosystème | Accompagnement des startups, ESN, développeurs ; communauté de pratique | I3, I4 |
+| Volet | Contenu |
+|---|---|
+| **Architecture de référence et spécifications** | Architecture, profils de déploiement, spécifications des briques et exigences |
+| **Portail TogoStack** | Catalogue des briques, spécifications, documentation et guides développeurs |
+| **Distribution TogoStack** | Dépôt de référence versionné, composants et connecteurs, installation automatisée et tests |
+| **GovTech Sandbox** | Environnements isolés d'expérimentation simulant un petit État |
+| **Formation et certification** | Formation et certification des professionnels ; qualification des intégrateurs et solutions |
+| **Ouverture à l'écosystème** | Accompagnement des startups, ESN et développeurs ; communauté de pratique |
 
-S'y ajoutent les textes de la famille H (cadre juridique et commande publique), publiés par leur voie officielle.
-
-## Doctrine du gouvernement natif IA (A1 `v0.3`)
+## Doctrine du gouvernement natif IA
 
 Un gouvernement natif IA conçoit ses services pour que des agents IA puissent y agir au nom des usagers et des agents publics, avec des droits délégués, des traces et une validation humaine. Trois éléments sont indissociables :
 
@@ -55,27 +51,27 @@ Un gouvernement natif IA conçoit ses services pour que des agents IA puissent y
 | 8 | Les données de l'État restent sous son contrôle | Hébergement au Togo des données personnelles et sensibles ; pas de réutilisation par les fournisseurs de modèles ; passerelle nationale | `DAT-12`, `AGT-14`, `AGT-02` |
 | 9 | Mutualiser n'est pas centraliser | Propriété de chaque producteur maintenue ; un appel technique ne vaut ni base légale ni consentement | `DAT-01`, `DAT-08` ; Médiateur § 2.2 |
 | 10 | Une règle, plusieurs produits possibles | Spécification fonctionnelle sans verrou éditeur ; export des données et substitution des composants et modèles | `ARC-06`, `AGT-06`, `DAT-09` |
-| 11 | On part de l'existant, sans le dispenser de la règle | Rattachement des systèmes en service et trajectoire de mise en conformité par vagues | Vagues V0–V2 ; politique F11 |
+| 11 | On part de l'existant, sans le dispenser de la règle | Rattachement des systèmes en service et trajectoire de mise en conformité par vagues | Vagues `V0`–`V2` |
 
-## Ce que la TOGOSTACK reprend à GovStack et ses apports propres
+## Relation à GovStack et apports nationaux
 
 | Volet GovStack | Reprise TOGOSTACK |
 |---|---|
-| **GovSpecs** | Structure modulaire, gabarit à 13 sections (dont 10 GovStack + 3 nationales) et niveaux gradués |
+| **GovSpecs** | Structure modulaire, gabarit commun à 13 sections et niveaux gradués |
 | **GovTest** | Bac à sable et implémentation de référence via la GovTech Sandbox et les pilotes |
 | **GovLearn** | Guides de mise en œuvre adaptés aux quatre profils de déploiement |
 | **GovMarket** | Contrôle de conformité et catalogue des logiciels, étendus aux connecteurs MCP et agents IA et adossés à l'avis conforme |
 
-Apports propres : briques et contrat natif IA, caractère opposable par décret (famille H), ancrage dans les plateformes togolaises ([État des lieux A8](existing-landscape.md)), profil Périphérie / architecture embarquée, langues nationales et extensions sectorielles.
+Apports nationaux : briques et contrat natif IA, caractère opposable visé par décret, ancrage dans les plateformes togolaises ([État des lieux de l'existant](existing-landscape.md)), profil Périphérie et architecture embarquée, langues nationales et extensions sectorielles.
 
 ## Navigation dans la rubrique Vue d'ensemble
 
-- [Principes directeurs (B2)](guiding-principles.md)
+- [Principes directeurs](guiding-principles.md)
 - [Organisation et mode de lecture du référentiel](reading-guide.md)
-- [État des lieux de l'existant (A8)](existing-landscape.md)
-- [Charte de gouvernance (A2)](governance.md)
-- [Terminologie, conventions, glossaire et acronymes (A5)](terminology-glossary.md)
-- [Processus de spécification (A3)](specification-process.md)
-- [Guide de contribution (A4)](contributing.md)
-- [Registre des décisions d'architecture (A7)](architecture-decisions.md)
+- [État des lieux de l'existant](existing-landscape.md)
+- [Charte de gouvernance](governance.md)
+- [Terminologie, conventions, glossaire et acronymes](terminology-glossary.md)
+- [Processus de spécification](specification-process.md)
+- [Guide de contribution](contributing.md)
+- [Registre des décisions d'architecture](architecture-decisions.md)
 - [Historique des versions nationales](version-history.md)

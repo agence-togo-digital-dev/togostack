@@ -1,6 +1,6 @@
 # Guide de contribution (A4)
 
-> **Identifiant :** `togostack-contribuer` · **Livrable :** A4 du catalogue · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` (rédigé le 14 décembre 2026 ; non validé) · **Disponibilité :** `Documentée`
+`togostack-contribuer` · Version 0.1.0 · Statut : Projet
 
 ## En bref
 
@@ -109,4 +109,4 @@ Les éditeurs, intégrateurs et prestataires peuvent être membres d'un groupe d
 
 Vérifier les 13 sections du gabarit [B4](../architecture/specification-framework.md) : identifiants/versions/dépendances (section 1), historique cassant/non cassant (2), termes propres uniquement (3), fonctions clés sans produit (4), exigences `FR` atomiques et testables (5), contrats OpenAPI ou normes (6), connecteur MCP / carte A2A / fonctions fermées aux agents (7), extensions `CFR` sans toucher aux intangibles (8), modèles de données liés au modèle commun (9), parcours et reprise (10), comportement sur les 4 profils et variante embarquée (11), implémentation de référence informative et matrice de maturité (12), tests reliés à chaque `Doit` (13).
 
-> **Note d'archive :** l'ancien guide de contribution issu du clone GovStack (`contributing.md`, pointant vers Jira GovStack) est conservé hors publication dans `_reference/govstack/contributing.md`.
+

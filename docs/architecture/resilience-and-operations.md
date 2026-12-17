@@ -1,6 +1,6 @@
 # Résilience et exploitation (B9)
 
-> **Livrable :** `B9` (Résilience, exploitation et support) · **Version source :** `Non renseignée` · **État A3 :** `Non renseigné` · **Disponibilité :** `Partielle` (exigences `QUA` et politique de reprise B1 disponibles ; spécification détaillée B9 à venir)
+Références transversales `QUA-01` à `QUA-14`
 
 ## En bref
 

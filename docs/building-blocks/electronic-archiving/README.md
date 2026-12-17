@@ -11,9 +11,6 @@ La spécification de la brique **Archivage électronique** (`togostack-bb-archiv
 |---|---|
 | Identifiant | `togostack-bb-archivage` |
 | Groupe fonctionnel | Services numériques |
-| Disponibilité de la page | À venir |
-| État selon A3 | Non renseigné |
-| Version source | Non renseignée |
 | Équivalent GovStack | Aucun |
 
 [Consulter le catalogue des briques](../README.md)

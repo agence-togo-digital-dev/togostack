@@ -1,7 +1,5 @@
 # Conformité des agents IA
 
-> **Exigences associées :** `togostack-cfr-ia` (`IA-01` à `IA-13`, `AGT-01` à `AGT-14`) · **Livrables :** `E4`, `F9`, `F10` · **Disponibilité :** `Partielle`
-
 ## En bref
 
 Aucun agent IA ne peut être ouvert aux usagers sans homologation préalable (`AGT-05`), inscription au [Registre des agents](../building-blocks/agent-registry/README.md) (`AGT-01`), passage par la [Passerelle de modèles et d'outils](../building-blocks/ai-gateway/README.md) (`AGT-02`) et existence d'une base de connaissance peuplée et validée (`AGT-05`).

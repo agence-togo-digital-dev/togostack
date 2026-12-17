@@ -1,6 +1,6 @@
 # 9. Structures de données — Médiateur d’échange
 
-> **Identifiant :** `togostack-bb-mediateur` · **Version source :** `v0.1.0` · **État A3 :** `Projet` · **Disponibilité :** `Documentée`
+`togostack-bb-mediateur` · Version 0.1.0 · Statut : Projet
 
 Le modèle ci-dessous décrit les ressources logiques minimales, pas une base physique imposée. Les identifiants sont stables ; les références doivent rester cohérentes. Les champs additionnels dépendent du profil et du contrat final.
 

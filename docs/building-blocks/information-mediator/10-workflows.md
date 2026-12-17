@@ -1,6 +1,6 @@
 # 10. Enchaînements — Médiateur d’échange
 
-> **Identifiant :** `togostack-bb-mediateur` · **Version source :** `v0.1.0` · **État A3 :** `Projet` · **Disponibilité :** `Documentée`
+`togostack-bb-mediateur` · Version 0.1.0 · Statut : Projet
 
 ## 9.1 Adhésion et publication
 

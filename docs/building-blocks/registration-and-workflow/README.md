@@ -11,9 +11,6 @@ La spécification de la brique **Guichet et workflow** (`togostack-bb-guichet`) 
 |---|---|
 | Identifiant | `togostack-bb-guichet` |
 | Groupe fonctionnel | Services numériques |
-| Disponibilité de la page | À venir |
-| État selon A3 | Non renseigné |
-| Version source | Non renseignée |
 | Équivalent GovStack | [Registration & Workflow (avec Scheduler rattaché)](https://specs.govstack.global/workflow) |
 
 [Consulter le catalogue des briques](../README.md)

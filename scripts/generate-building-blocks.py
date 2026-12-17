@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Générateur idempotent des 23 dossiers de briques TOGOSTACK (plan B4 à 13 chapitres).
+"""Générateur idempotent des 23 dossiers de briques TOGOSTACK (plan à 13 chapitres).
 
 Préserve tout fichier modifié manuellement (ne réécrit que les fichiers absents
-ou portant le marqueur <!-- GENERATED:TEMPLATE --> avec contenu inchangé).
+ou portant le marqueur <!-- GENERATED:TEMPLATE -->).
 """
 
 from __future__ import annotations
@@ -44,9 +44,6 @@ def render(template_text: str, bb: dict, chapter_title: str = "") -> str:
         "{{NAME}}": bb["name"],
         "{{ID}}": bb["id"],
         "{{GROUP}}": bb["group"],
-        "{{AVAILABILITY}}": bb["availability"],
-        "{{A3_STATE}}": bb["a3_state"],
-        "{{VERSION}}": bb["version"],
         "{{GOVSTACK_REF}}": govstack_ref,
         "{{CHAPTER_TITLE}}": chapter_title,
     }
@@ -80,17 +77,6 @@ def main() -> int:
         bb_dir.mkdir(parents=True, exist_ok=True)
 
         readme_content = render(readme_tpl, bb)
-        if bb["slug"] == "messaging":
-            extra = (
-                "\n> **Référence GovStack archivée :** une reprise brute issue du clone amont "
-                "est conservée hors publication dans le dépôt (`_reference/govstack/building-blocks/messaging/`), "
-                "non validée comme spécification nationale. "
-                "Voir aussi [les références externes GovStack](../../architecture/govstack-references.md).\n"
-            )
-            readme_content = readme_content.replace(
-                "[Consulter le catalogue des briques](../README.md)",
-                extra.strip() + "\n\n[Consulter le catalogue des briques](../README.md)",
-            )
         stats[write_if_safe(bb_dir / "README.md", readme_content)] += 1
 
         for fname, title in CHAPTERS:

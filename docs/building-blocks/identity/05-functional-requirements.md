@@ -1,6 +1,6 @@
 # 5. Exigences fonctionnelles — Identité et délégation
 
-> **Identifiant :** `togostack-bb-identite` · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` · **Disponibilité :** `Documentée`
+`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
 
 Ils décrivent le comportement attendu ; les douze premières portent sur l'authentification des quatre populations.
 

@@ -1,14 +1,12 @@
 # Exigences transversales (B5)
 
-> **Identifiant :** `togostack-cfr` · **Livrable :** B5 du catalogue · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` (rédigé le 26 novembre 2026 ; non validé) · **Disponibilité :** `Documentée`
+`togostack-cfr` · Version 0.1.0 · Statut : Projet
 
 ## En bref
 
 Les exigences transversales s'appliquent à toute brique de la TOGOSTACK, en cinq thèmes : architecture (`ARC`), sécurité (`SEC`), données (`DAT`), qualité (`QUA`) et déploiement (`DEP`). Une brique ne répète pas ces exigences ; elle n'inscrit en section 8 que ce qu'elle étend ou remplace.
 
-> **Écart de comptage constaté dans la source (`B4_B5_B6_Cadre_exigences_transversales_et_contrat_IA_v0.1.docx`) :** le tableau d'introduction de B4/B5/B6 et `Presentation_TOGOSTACK_v0.1.docx` annoncent « **56 exigences communes** », alors que les cinq tableaux de la Partie 2 contiennent effectivement **66 exigences** (`13 ARC + 15 SEC + 16 DAT + 14 QUA + 8 DEP`). Toutes les 66 exigences sont conservées intégralement ci-dessous et cet écart est consigné sans modification silencieuse.
-
-La colonne « Origine » renvoie au cadre de référence `v0.1` (`P` principe, `R` règle commune, `§` section) ou indique `Nouveau` pour une proposition.
+La colonne « Origine » renvoie aux principes (`P`), règles communes (`R`) ou sections (`§`) du cadre de référence, ou indique `Nouveau` pour une proposition complémentaire.
 
 ## 1. Architecture et interfaces (`ARC-01` à `ARC-13`)
 

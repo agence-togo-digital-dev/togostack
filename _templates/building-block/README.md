@@ -11,9 +11,6 @@ La spécification de la brique **{{NAME}}** (`{{ID}}`) sera disponible sur cette
 |---|---|
 | Identifiant | `{{ID}}` |
 | Groupe fonctionnel | {{GROUP}} |
-| Disponibilité de la page | {{AVAILABILITY}} |
-| État selon A3 | {{A3_STATE}} |
-| Version source | {{VERSION}} |
 | Équivalent GovStack | {{GOVSTACK_REF}} |
 
 [Consulter le catalogue des briques](../README.md)

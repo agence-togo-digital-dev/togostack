@@ -1,10 +1,10 @@
 <!-- GENERATED:TEMPLATE -->
 # 4. Fonctions clés — Information géographique
 
-> **Identifiant :** `togostack-bb-sig` · **Disponibilité :** `À venir` · **État A3 :** `Non renseigné`
+`togostack-bb-sig`
 
 ## À venir
 
-Le chapitre **4. Fonctions clés** de la brique **Information géographique** (`togostack-bb-sig`) est en attente de rédaction conformément au gabarit B4.
+Le chapitre **4. Fonctions clés** de la brique **Information géographique** (`togostack-bb-sig`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
 
 [Retour à l'accueil de la brique](README.md)

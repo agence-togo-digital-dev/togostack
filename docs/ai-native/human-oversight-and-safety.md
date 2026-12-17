@@ -1,6 +1,6 @@
 # Supervision humaine, sécurité et sûreté de l'IA (B8)
 
-> **Livrable :** `B8` (Sécurité et sûreté de l'IA) · **Exigences associées :** `A1 v0.3` engagements 1–2 et 8, `IA-04`, `AGT-05`, `AGT-09`, `AGT-12`, `AGT-13`, `AGT-14` · **Disponibilité :** `Partielle` (règles `B6` et garde-fous `A1` documentés ; spécification détaillée `B8` à venir)
+Exigences associées : `IA-04`, `AGT-05`, `AGT-09`, `AGT-10`, `AGT-12`, `AGT-13`, `AGT-14`
 
 ## En bref
 
@@ -19,8 +19,8 @@ La sûreté de l'IA dans la TOGOSTACK repose sur des garde-fous inscrits dans le
 - **Agents d'acteurs tiers (`AGT-10`)** : habilités avec leur organisation via [Habilitation des tiers](../building-blocks/third-party-accreditation/README.md) et limités à leur espace sectoriel.
 - **Non-réutilisation et hébergement (`AGT-14`, `DAT-12`, `AGT-02`)** : aucun fournisseur de modèle ne réutilise les données ou échanges de l'administration (notamment pour l'entraînement) ; les données personnelles et sensibles restent hébergées au Togo et les appels passent par la [Passerelle de modèles et d'outils](../building-blocks/ai-gateway/README.md) (hors dérogation du profil Confidentiel).
 
-## Spécification détaillée B8 — À venir
+## Campagnes de tests de sûreté et homologation
 
 ![Spécification en préparation](assets/coming-soon.svg)
 
-La spécification détaillée **B8 (Sécurité et sûreté de l'IA)**, portant sur les campagnes de tests de sûreté, les seuils d'alerte et les procédures d'homologation détaillées, reste **À venir**. Voir aussi la brique [Observabilité et sûreté de l'IA](../building-blocks/ai-observability/README.md).
+Les spécifications détaillées relatives aux campagnes de tests de sûreté, aux seuils d'alerte et aux procédures d'homologation seront publiées sur cette page. Consulter également la brique [Observabilité et sûreté de l'IA](../building-blocks/ai-observability/README.md).

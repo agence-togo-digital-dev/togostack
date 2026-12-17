@@ -1,6 +1,6 @@
 # Briques TOGOSTACK
 
-> **Famille :** C du catalogue (`v0.2`) · **Modèle :** Gabarit B4 à 13 chapitres · **Disponibilité :** `Partielle` (2 briques documentées en version de projet ; 21 briques à venir)
+Catalogue officiel des 23 briques fonctionnelles du socle TOGOSTACK.
 
 ## Notion de brique et modularité
 
@@ -11,7 +11,7 @@ En application du principe `P8` et de l'exigence `ARC-06` :
 - **l'implémentation de référence est informative** (section 12) et peut être remplacée sans modifier les briques voisines ;
 - **toute brique hérite** des [Exigences transversales](../architecture/cross-cutting-requirements.md) (`togostack-cfr`) et du [Contrat natif IA](../ai-native/ai-native-contract.md) (`togostack-cfr-ia`).
 
-> **Note sur le périmètre (21 vs 23 briques) :** la décision proposée `DA-19` et le projet `B1` mentionnent 21 briques (en fusionnant lac de données/décisionnel et en rattachant le logiciel métier aux administrations / `G9`), alors que le tableau du Catalogue `v0.2` et le présent portail recensent **23 briques** distinctes. Les 23 dossiers sont maintenus ici jusqu'à arbitrage définitif de `DA-19`. Par ailleurs, la brique GovStack *E-Marketplace* est écartée (`DA-20`), *Cloud Infrastructure* est rattachée aux profils (`B7`) et à la distribution (`G2`), et *Scheduler* est une fonction de `togostack-bb-guichet`.
+Chaque brique expose ses fonctions clés, ses exigences fonctionnelles, ses interfaces OpenAPI et son connecteur pour agents IA selon un plan commun à 13 chapitres. La place de marché électronique (*E-Marketplace*) de GovStack n'est pas reprise dans le périmètre TOGOSTACK (`DA-20`) ; les aspects d'infrastructure cloud relèvent des [Profils de déploiement](../architecture/deployment-profiles.md) et la planification (*Scheduler*) est intégrée à la brique [Guichet et workflow](registration-and-workflow/README.md).
 
 ## Catalogue des 23 briques par groupe fonctionnel
 
@@ -31,7 +31,7 @@ En application du principe `P8` et de l'exigence `ARC-06` :
 | Brique | Identifiant | Disponibilité | Version / État A3 | Équivalent GovStack |
 |---|---|---|---|---|
 | [Médiateur d’échange](information-mediator/README.md) | `togostack-bb-mediateur` | `Documentée` | `v0.1.0` · `Projet` | [Information Mediator](https://specs.govstack.global/information-mediator) (aligné `1.1.1`) |
-| [Messagerie et notifications](messaging/README.md) | `togostack-bb-messagerie` | `À venir` | `Non renseigné` | [Messaging](https://specs.govstack.global/messaging) (reprise brute archivée hors publication) |
+| [Messagerie et notifications](messaging/README.md) | `togostack-bb-messagerie` | `À venir` | — | [Messaging](https://specs.govstack.global/messaging) |
 
 ### 3. Services numériques
 

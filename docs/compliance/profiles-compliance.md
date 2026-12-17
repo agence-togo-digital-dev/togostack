@@ -1,7 +1,5 @@
 # Conformité des profils (F3)
 
-> **Livrable :** `F3` (Suites de tests par profil) · **Exigences associées :** `DEP-01` à `DEP-08`, `B1 § 5` · **Disponibilité :** `Partielle`
-
 ## En bref
 
 La conformité d'une installation complète est vérifiée selon son profil de déploiement (`Hébergé`, `Standard`, `Confidentiel`, `Périphérie`) afin de prouver le cloisonnement, l'invariance des interfaces (`DEP-02`), la continuité hors connexion (`QUA-05`, `DEP-08`) et la non-fuite des données classifiées (`DEP-06`).

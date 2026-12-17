@@ -11,9 +11,6 @@ La spécification de la brique **Information géographique** (`togostack-bb-sig`
 |---|---|
 | Identifiant | `togostack-bb-sig` |
 | Groupe fonctionnel | Données et décisionnel |
-| Disponibilité de la page | À venir |
-| État selon A3 | Non renseigné |
-| Version source | Non renseignée |
 | Équivalent GovStack | [GIS](https://specs.govstack.global/gis) |
 
 [Consulter le catalogue des briques](../README.md)

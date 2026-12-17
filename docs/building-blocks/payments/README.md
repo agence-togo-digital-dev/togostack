@@ -11,9 +11,6 @@ La spécification de la brique **Paiements** (`togostack-bb-paiement`) sera disp
 |---|---|
 | Identifiant | `togostack-bb-paiement` |
 | Groupe fonctionnel | Services numériques |
-| Disponibilité de la page | À venir |
-| État selon A3 | Non renseigné |
-| Version source | Non renseignée |
 | Équivalent GovStack | [Payments](https://specs.govstack.global/payments) |
 
 [Consulter le catalogue des briques](../README.md)

@@ -2,8 +2,6 @@
 
 ![Spécification en préparation](assets/coming-soon.svg)
 
-> **Livrables :** `G3` (GovTech Sandbox), `G7` (Bancs d'essai des produits), `G8` (Banc d'évaluation des modèles), `B1 § 4` · **Disponibilité :** `À venir`
-
 ## À venir
 
 Les spécifications des tests d'interopérabilité de bout en bout sur la **GovTech Sandbox (`G3`)**, des bancs d'essai comparatifs (`G7`) et du banc d'évaluation des modèles linguistiques (`G8`) seront disponibles sur cette page.

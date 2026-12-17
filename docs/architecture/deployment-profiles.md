@@ -1,6 +1,6 @@
 # Profils de déploiement et architecture embarquée (B7, B12)
 
-> **Livrables :** `B7` (Profils de déploiement) et `B12` (Architecture embarquée) · **Version source :** `Non renseignée` · **État A3 :** `Non renseigné` · **Disponibilité :** `Partielle` (règles générales attestées dans B1, B5 et Présentation ; spécifications détaillées B7 et B12 à venir)
+`togostack-b7` / `togostack-b12` · Références transversales `DEP-01` à `DEP-08`
 
 ## En bref
 
@@ -19,9 +19,9 @@ Une brique TOGOSTACK expose les mêmes interfaces dans les quatre profils de dé
 
 ![Spécification en préparation](assets/coming-soon.svg)
 
-La spécification détaillée du sous-ensemble embarqué (**B12**) et des règles de dimensionnement de **B7** reste **À venir**.
+La spécification détaillée du sous-ensemble embarqué et des règles de dimensionnement de chaque profil reste **à venir**.
 
-> **Décision ouverte `DA-32` :** le comité d'architecture doit trancher si l'architecture embarquée (`B12`) précise le profil **Périphérie** ou constitue un cinquième profil distinct. Dans l'attente, chaque brique déclare en section 11 son comportement sur les quatre profils et précise sa variante embarquée ou l'absence de variante (`DEP-05`).
+> L'articulation exacte entre l'architecture embarquée et le profil **Périphérie** fait l'objet de la décision ouverte [`DA-32`](../overview/architecture-decisions.md#da-32-architecture-embarquee-et-profil-peripherie). Dans l'attente, chaque brique précise en section 11 son comportement sur les quatre profils et indique sa variante embarquée ou l'absence de variante (`DEP-05`).
 
 ## Références externes d'infrastructure souveraine
 

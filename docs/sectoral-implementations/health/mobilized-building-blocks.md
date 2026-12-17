@@ -1,7 +1,5 @@
 # Briques mobilisées — Santé
 
-> **Identifiant :** `togostack-ext-sante` · **Source :** Catalogue des livrables `v0.2` · **Disponibilité :** `Documentée` (cartographie préliminaire)
-
 ## Correspondance composants Santé et briques du socle
 
 | Composant de l'espace Santé | Rôle | Brique du socle mobilisée |

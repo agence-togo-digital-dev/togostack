@@ -1,12 +1,10 @@
-# Gabarit d'extension sectorielle (J1)
-
-> **Livrable :** `J1` du catalogue (`v0.2`) · **Disponibilité :** `Partielle` (plan en 7 pièces et rubriques documentaires définis ; gabarit formel `J1` à valider)
+# Gabarit d'extension sectorielle
 
 ## En bref
 
-Chaque dossier d'extension sectorielle suit un plan commun afin de garantir l'homogénéité entre secteurs (Santé, Agriculture et secteurs suivants du programme `J3`).
+Chaque dossier d'extension sectorielle suit un plan commun afin de garantir l'homogénéité entre secteurs (Santé, Agriculture et secteurs ultérieurs).
 
-## Dossier type d'une extension (`Catalogue v0.2`, livrable `J1`)
+## Structure d'une extension sectorielle
 
 | Pièce | Contenu |
 |---|---|
@@ -18,4 +16,4 @@ Chaque dossier d'extension sectorielle suit un plan commun afin de garantir l'ho
 | 6. Accès pour l'analyse et pour les agents IA | Ce qu'un agent IA, interne ou externe, peut lire et faire |
 | 7. Variante embarquée | Fonctionnement sur les sites à connexion instable |
 
-Sur ce portail, chaque secteur décline ce plan en douze rubriques de navigation uniformes : présentation et périmètre, architecture sectorielle, gouvernance des données, registres et référentiels, modèle de données, interfaces de service, interopérabilité, sécurité et confidentialité, briques mobilisées, cas d'usage, exigences spécifiques, tests et conformité.
+Sur ce portail, chaque secteur décline ce plan en douze rubriques uniformes : présentation et périmètre, architecture sectorielle, gouvernance des données, registres et référentiels, modèle de données, interfaces de service, interopérabilité, sécurité et confidentialité, briques mobilisées, cas d'usage, exigences spécifiques, tests et conformité.

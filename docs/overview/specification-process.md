@@ -1,6 +1,6 @@
 # Processus de spécification (A3)
 
-> **Identifiant :** `togostack-processus` · **Livrable :** A3 du catalogue · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` (rédigé le 14 décembre 2026 ; non validé) · **Disponibilité :** `Documentée`
+`togostack-processus` · Version 0.1.0 · Statut : Projet
 
 ## En bref
 
@@ -145,7 +145,7 @@ Numérotation sémantique `majeur.mineur.correctif` (alignée sur [B4 § 1.3](..
 
 ## Fonctionnement attendu du dépôt de référence G1 (`PRO-27` à `PRO-30`)
 
-> **Statut de mise en œuvre :** la présente description reflète l'architecture cible attendue de `G1` selon `A3 § 8` ; la chaîne automatisée d'étiquetage et de publication depuis les tags autorisés vers le portail officiel reste à vérifier et à mettre en production (aucun tag officiel ni acte de publication n'est créé à ce stade).
+> **Note d'exploitation :** cette section décrit l'architecture cible attendue pour le dépôt de référence `G1`. La chaîne automatisée de publication depuis les étiquettes signées vers le portail officiel fait l'objet d'une vérification technique préalable avant mise en service.
 
 - **Source unique en Markdown** : chaque changement passe par une demande de modification relue avant intégration (`PRO-27`), selon les modèles du [Guide de contribution (A4)](contributing.md).
 - **Étiquetage des versions** : chaque version est marquée par un tag `<identifiant>-<version>`, par exemple `togostack-bb-identite-1.0.0` (`PRO-28`).

@@ -1,10 +1,10 @@
 <!-- GENERATED:TEMPLATE -->
 # 13. Tests et ressources — Registre des agents
 
-> **Identifiant :** `togostack-bb-registre` · **Disponibilité :** `À venir` · **État A3 :** `Non renseigné`
+`togostack-bb-registre`
 
 ## À venir
 
-Le chapitre **13. Tests et ressources** de la brique **Registre des agents** (`togostack-bb-registre`) est en attente de rédaction conformément au gabarit B4.
+Le chapitre **13. Tests et ressources** de la brique **Registre des agents** (`togostack-bb-registre`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
 
 [Retour à l'accueil de la brique](README.md)

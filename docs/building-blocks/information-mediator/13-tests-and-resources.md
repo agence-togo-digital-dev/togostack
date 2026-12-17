@@ -1,6 +1,6 @@
 # 13. Tests et ressources — Médiateur d’échange
 
-> **Identifiant :** `togostack-bb-mediateur` · **Version source :** `v0.1.0` · **État A3 :** `Projet` · **Disponibilité :** `Documentée`
+`togostack-bb-mediateur` · Version 0.1.0 · Statut : Projet
 
 ## Plan de tests de conformité (`§ 10.2`)
 

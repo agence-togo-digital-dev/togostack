@@ -1,6 +1,6 @@
 # Protocoles MCP et A2A
 
-> **Exigences associées :** `togostack-cfr-ia#IA-01`, `IA-02`, `IA-10`, `IA-13` · **État A3 :** `Projet` · **Disponibilité :** `Partielle` (règles posées dans B6 et Identité § 7 ; profil détaillé B3 à venir)
+Exigences associées : `togostack-cfr-ia#IA-01`, `IA-02`, `IA-10`, `IA-13`
 
 ## En bref
 

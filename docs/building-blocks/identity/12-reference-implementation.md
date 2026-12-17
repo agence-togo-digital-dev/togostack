@@ -1,6 +1,6 @@
 # 12. Implémentation de référence — Identité et délégation
 
-> **Identifiant :** `togostack-bb-identite` · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` · **Disponibilité :** `Documentée`
+`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
 
 Keycloak, l'Active Directory et l'e-ID couvrent l'authentification ; en revanche, la délégation à un agent IA repose aujourd'hui sur des fonctions de Keycloak qui ne sont pas encore stables. Cette section est informative.
 

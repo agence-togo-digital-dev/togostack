@@ -1,7 +1,5 @@
 # Références normatives
 
-> **Sources :** `B4`/`B5`/`B6 v0.1`, `A5 v0.1`, `C_Identite v0.1`, `C_Mediateur v0.1.0`, `Catalogue v0.2` · **Disponibilité :** `Documentée`
-
 ## Cadre légal et réglementaire togolais cité
 
 | Référence | Objet | Exigences associées | Réserve de lecture |

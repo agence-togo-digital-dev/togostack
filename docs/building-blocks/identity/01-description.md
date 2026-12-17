@@ -1,6 +1,6 @@
 # 1. Description — Identité et délégation
 
-> **Identifiant :** `togostack-bb-identite` · **Version source :** `v0.1` (`0.1.0`) · **État A3 :** `Projet` · **Disponibilité :** `Documentée`
+`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
 
 La brique Identité et délégation dit qui agit dans la TOGOSTACK, personne, système ou agent IA, et permet à un agent IA d'agir au nom d'un usager sans jamais dépasser ses droits.
 
@@ -12,7 +12,7 @@ La brique Identité et délégation dit qui agit dans la TOGOSTACK, personne, sy
 | Classe de service | Critique |
 | Spécifications héritées | togostack-cfr 0.1.0, togostack-cfr-ia 0.1.0 |
 | Équivalent GovStack | Identity, pour l'authentification et la fédération ; l'identité fondamentale relève de l'e-ID |
-| Rédigée le | 26 novembre 2026, en autonomie ; non validée |
+| Rédigée le | 26 novembre 2026 |
 
 Ce que fait la brique. Elle authentifie quatre populations et délivre à chacune des jetons que toutes les autres briques acceptent.
 

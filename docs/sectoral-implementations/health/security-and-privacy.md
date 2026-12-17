@@ -1,7 +1,5 @@
 # Sécurité et confidentialité — Santé
 
-> **Identifiant :** `togostack-ext-sante` · **Disponibilité :** `Partielle`
-
 ## Garanties prévues par le socle et le Catalogue (`v0.2`)
 
 - **Hébergement et sensibilité (`DAT-12`, `SEC-06`)** : données personnelles et sensibles chiffrées au repos et hébergées au Togo, sous réserve de la loi n° 2019-014 (`DAT-08`, `DAT-13`) et de l'avis de l'IPDCP et de l'ANCy.
