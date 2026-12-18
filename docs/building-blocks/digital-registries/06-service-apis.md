@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 6. Interfaces de service — Registres et référentiels
+# 6. Interfaces de service : Registres et référentiels
 
-`togostack-bb-referentiels`
-
-## À venir
-
-Le chapitre **6. Interfaces de service** de la brique **Registres et référentiels** (`togostack-bb-referentiels`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 6. Interfaces de service » de la brique Registres et référentiels (`togostack-bb-referentiels`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

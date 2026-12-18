@@ -1,6 +1,6 @@
-# 13. Tests et ressources — Médiateur d’échange
+# 13. Tests et ressources : Médiateur d'échange
 
-`togostack-bb-mediateur` · Version 0.1.0 · Statut : Projet
+`togostack-bb-mediateur` · Version 0.1.0 · État : Projet · Mise à jour : 12/12/2026
 
 ## Plan de tests de conformité (`§ 10.2`)
 
@@ -68,7 +68,7 @@ Note : la page amont consultée comporte un chevauchement de numérotation autou
 
 ## Références documentaires (`§ 10.5`)
 
-Documents nationaux de travail : TOGOSTACK — catalogue des livrables, notamment familles B, C, F et G ; TOGOSTACK — cadre de spécification et exigences transversales (v0.1) ; togostack-bb-identite — Identité et délégation (v0.1). Ces documents sont des projets et leurs arbitrages restent à confirmer.
+Documents nationaux de travail : TOGOSTACK, catalogue des livrables, notamment familles B, C, F et G ; TOGOSTACK : cadre de spécification et exigences transversales (v0.1) ; togostack-bb-identite : Identité et délégation (v0.1). Ces documents sont des projets et leurs arbitrages restent à confirmer.
 
 Sources amont consultées le 12 décembre 2026 :
 

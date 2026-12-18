@@ -1,9 +1,5 @@
-# Gouvernance des données — Agriculture
+# Gouvernance des données : Agriculture
 
-![Spécification en préparation](assets/coming-soon.svg)
-
-## À venir
-
-Les règles de gouvernance, détenteurs et régimes d'accès des données agricoles (dont identification des producteurs, registre des exploitations agricoles, référentiels agricoles, information géographique et parcellaire, données météorologiques et climatiques, intrants et subventions, traçabilité des productions et services de conseil agricole) seront définies par le groupe de travail sectoriel.
+Cette page décrira les producteurs de données, les responsables données et les régimes d'accès de l'extension Agriculture.
 
 [Retour à l'extension Agriculture](README.md)

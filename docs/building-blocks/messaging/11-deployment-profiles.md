@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 11. Variantes par profil de déploiement — Messagerie et notifications
+# 11. Variantes par profil de déploiement : Messagerie et notifications
 
-`togostack-bb-messagerie`
-
-## À venir
-
-Le chapitre **11. Variantes par profil de déploiement** de la brique **Messagerie et notifications** (`togostack-bb-messagerie`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 11. Variantes par profil de déploiement » de la brique Messagerie et notifications (`togostack-bb-messagerie`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

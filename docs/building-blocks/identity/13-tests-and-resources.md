@@ -1,6 +1,6 @@
-# 13. Tests et ressources — Identité et délégation
+# 13. Tests et ressources : Identité et délégation
 
-`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
+`togostack-bb-identite` · Version 0.1.0 · État : Projet · Mise à jour : 26/11/2026
 
 Une installation est conforme quand toutes les familles de tests passent ; chaque exigence « doit » vérifiée par test appartient à au moins une famille.
 

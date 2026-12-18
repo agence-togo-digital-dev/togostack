@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 13. Tests et ressources — Catalogue et gouvernance des données
+# 13. Tests et ressources : Catalogue et gouvernance des données
 
-`togostack-bb-catalogue`
-
-## À venir
-
-Le chapitre **13. Tests et ressources** de la brique **Catalogue et gouvernance des données** (`togostack-bb-catalogue`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 13. Tests et ressources » de la brique Catalogue et gouvernance des données (`togostack-bb-catalogue`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

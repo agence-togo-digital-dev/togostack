@@ -1,18 +1,13 @@
 # Conformité des agents IA
 
-## En bref
+État : `Projet` · Mise à jour : `18/12/2026`
 
-Aucun agent IA ne peut être ouvert aux usagers sans homologation préalable (`AGT-05`), inscription au [Registre des agents](../building-blocks/agent-registry/README.md) (`AGT-01`), passage par la [Passerelle de modèles et d'outils](../building-blocks/ai-gateway/README.md) (`AGT-02`) et existence d'une base de connaissance peuplée et validée (`AGT-05`).
+Un agent IA n'est mis en service qu'après son inscription au Registre des agents IA, l'application des garde-fous d'exécution du [Contrat natif IA](../ai-native/ai-native-contract.md) et la réussite de la campagne d'essais prévue par la [Sécurité, sûreté et supervision humaine de l'IA](../ai-native/human-oversight-and-safety.md).
 
-## Points de contrôle obligatoires avant ouverture (`B6`, `B2 § 3`, `A8`)
-
-1. **Inscription et propriétaire (`AGT-01`)** : propriétaire déclaré, périmètre d'outils et de données borné, plafonds d'étapes, de sous-agents et de dépense fixés (`AGT-04`).
-2. **Délégation et droits (`IA-03`, `AGT-03`)** : jeton délégué nominatif (`Identité FR-14`) sans élargissement de droits chez les sous-agents.
-3. **Validation humaine (`IA-04`, `AGT-12`)** : impossibilité technique de contourner l'approbation humaine dans le workflow pour les actions irréversibles et les décisions affectant les droits.
-4. **Sûreté et sources (`IA-11`, `AGT-07`, `AGT-08`, `AGT-14`)** : séparation données/consignes, citation de source validée et garantie contractuelle de non-réutilisation des données par le fournisseur de modèle.
-5. **Évaluation (`AGT-11`, `G8`)** : jeu d'essai et évaluation linguistique avant mise en service ou changement de modèle.
-6. **Agents de tiers (`AGT-10`)** : habilitation conjointe avec l'organisation tierce et restriction à son espace sectoriel.
-
-Le catalogue public des agents conformes (`F9`) et le guide d'homologation (`E4`) restent **À venir**.
-
-![Outillage et procédure détaillée d'homologation IA à venir](assets/coming-soon.svg)
+| Étape de contrôle | Règles vérifiées | Références |
+|---|---|---|
+| Inscription et périmètre | Propriétaire identifié, outils déclarés, plafonds d'étapes, de sous-agents IA et de dépense fixés, classement en niveau de risque Faible, Moyen ou Élevé | `AGT-01`, `AGT-04`, `SUR-01` |
+| Passage par la passerelle nationale | Tout appel à un modèle traverse la passerelle nationale (sauf dérogation en profil `Confidentiel`) ; aucune donnée publique de niveau Restreint n'est transmise hors cadre autorisé | `AGT-02`, `AGT-14`, `MOD-08` |
+| Contrôles à l'exécution | Jeton délégué à portée bornée, séparation données/consignes, filtres d'entrée/données/sortie, validation humaine non contournable sur toute action irréversible | `IA-03`, `IA-04`, `AGT-08`, `AGT-12`, `SUR-02` à `SUR-07` |
+| Homologation et réévaluation | Campagne d'essais réussie selon le niveau de risque ; évaluation dédiée par langue nationale pour les services vocaux ; réévaluation complète avant tout changement de modèle ou de consignes | `AGT-05`, `AGT-11`, `SUR-10` à `SUR-13` |
+| Suivi et suspension | Six indicateurs suivis en continu ; suspension sans délai d'un agent IA à risque élevé en cas d'incident de sûreté | `SUR-14`, `SUR-15`, `SUR-16` |

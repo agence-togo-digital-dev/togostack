@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 9. Structures de données — Paiements
+# 9. Structures de données : Paiements
 
-`togostack-bb-paiement`
-
-## À venir
-
-Le chapitre **9. Structures de données** de la brique **Paiements** (`togostack-bb-paiement`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 9. Structures de données » de la brique Paiements (`togostack-bb-paiement`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

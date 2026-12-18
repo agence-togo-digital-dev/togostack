@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 4. Fonctions clés — Backend métier
+# 4. Fonctions clés : Backend métier
 
-`togostack-bb-backend`
-
-## À venir
-
-Le chapitre **4. Fonctions clés** de la brique **Backend métier** (`togostack-bb-backend`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 4. Fonctions clés » de la brique Backend métier (`togostack-bb-backend`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

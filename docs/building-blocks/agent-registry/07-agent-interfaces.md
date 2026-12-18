@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 7. Interfaces pour les agents IA — Registre des agents
+# 7. Interfaces pour les agents IA : Registre des agents IA
 
-`togostack-bb-registre`
-
-## À venir
-
-Le chapitre **7. Interfaces pour les agents IA** de la brique **Registre des agents** (`togostack-bb-registre`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 7. Interfaces pour les agents IA » de la brique Registre des agents IA (`togostack-bb-registre`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

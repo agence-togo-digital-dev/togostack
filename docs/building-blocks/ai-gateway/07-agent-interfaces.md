@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 7. Interfaces pour les agents IA — Passerelle de modèles et d’outils
+# 7. Interfaces pour les agents IA : Passerelle de modèles et d’outils
 
-`togostack-bb-passerelle`
-
-## À venir
-
-Le chapitre **7. Interfaces pour les agents IA** de la brique **Passerelle de modèles et d’outils** (`togostack-bb-passerelle`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 7. Interfaces pour les agents IA » de la brique Passerelle de modèles et d’outils (`togostack-bb-passerelle`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

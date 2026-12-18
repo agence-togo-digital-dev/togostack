@@ -1,13 +1,13 @@
 # Principes d'extension sectorielle
 
-## En bref
+`togostack-espaces-donnees` · `togostack-processus` · État : `Projet` · Mise à jour : `18/12/2026`
 
-Un espace sectoriel n'est pas une troisième pile technologique : il assemble les briques du socle (en profil Standard ou Confidentiel) sous l'autorité du ministère chef de file du secteur et après avis conforme du régulateur.
+Un espace de données sectoriel assemble des briques du socle TOGOSTACK autour des référentiels, du format d'échange et des règles propres à un secteur : il adapte le socle sans constituer une pile technologique séparée.
 
-## Règles d'extension et d'héritage
-
-1. **Héritage intégral du socle** : toute extension hérite de `togostack-cfr` et `togostack-cfr-ia` et ne peut ni les contredire ni toucher aux exigences intangibles (`DA-13`).
-2. **Traçabilité des dérogations ou durcissements (`PRO-25`)** : l'extension cite explicitement chaque exigence transversale qu'elle durcit, complète ou remplace.
-3. **Portage ministériel** : le ministère chef de file du secteur propose l'extension, anime le groupe de travail sectoriel (avec un rapporteur issu du ministère) et consulte les autorités du secteur.
-4. **Publication et versionnement** : validée par le comité d'architecture, puis soumise à avis conforme et publiée par acte du régulateur avec ses propres numéros de version et les versions exactes des spécifications étendues (`PRO-15`).
-5. **Indépendance des chemins** : chaque secteur dispose de son propre sous-répertoire de premier niveau afin d'ajouter de nouveaux secteurs sans modifier les URL existantes.
+| Principe | Règle applicable | Références |
+|---|---|---|
+| Héritage intégral du socle | Toute extension sectorielle (`togostack-ext-[secteur]`) hérite des exigences transversales et du contrat natif IA ; elle peut durcir ou compléter des exigences extensibles, jamais assouplir une exigence intangible | `CAD-06`, `ESP-02` |
+| Traçabilité des écarts et ajouts | Toute extension cite chaque exigence transversale qu'elle durcit, complète ou remplace, ainsi que tout écart limité inscrit au registre des décisions | `PRO-25`, `PRI-05` |
+| Portage ministériel | Le ministère chef de file propose l'extension, anime le groupe de travail sectoriel et associe les autorités du secteur ; l'ATD vérifie la conformité avant publication | `A3`, `B13`, `GOV-11` |
+| Publication et versionnement | L'extension suit les six états du cycle de vie (`Proposition` à `Retirée`) et publie sa propre version en déclarant les versions exactes des spécifications dont elle dépend | `PRO-15`, `A3` |
+| Indépendance du format d'échange | Les spécifications du socle restent neutres vis-à-vis des standards sectoriels ; chaque espace impose un format d'échange unique avec ses profils nationaux | `ESP-03`, `DA-01` |

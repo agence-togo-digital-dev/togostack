@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 5. Exigences fonctionnelles — Consentement
+# 5. Exigences fonctionnelles : Consentement
 
-`togostack-bb-consentement`
-
-## À venir
-
-Le chapitre **5. Exigences fonctionnelles** de la brique **Consentement** (`togostack-bb-consentement`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 5. Exigences fonctionnelles » de la brique Consentement (`togostack-bb-consentement`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

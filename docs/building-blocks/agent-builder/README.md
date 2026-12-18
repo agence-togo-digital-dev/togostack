@@ -1,16 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# Concepteur d’agents et de serveurs MCP
+# Concepteur d’agents IA et de serveurs MCP
 
-![Spécification en préparation](../assets/coming-soon.svg)
-
-## À venir
-
-La spécification de la brique **Concepteur d’agents et de serveurs MCP** (`togostack-bb-concepteur`) sera disponible sur cette page.
-
-| Rubrique | Valeur |
-|---|---|
-| Identifiant | `togostack-bb-concepteur` |
-| Groupe fonctionnel | Intelligence artificielle |
-| Équivalent GovStack | Aucun |
+La spécification de la brique Concepteur d’agents IA et de serveurs MCP (`togostack-bb-concepteur`, groupe Intelligence artificielle) décrira ses fonctions clés, ses exigences, ses interfaces et ses variantes de déploiement (équivalent GovStack : Aucun).
 
 [Consulter le catalogue des briques](../README.md)

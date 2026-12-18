@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 4. Fonctions clés — Registres et référentiels
+# 4. Fonctions clés : Registres et référentiels
 
-`togostack-bb-referentiels`
-
-## À venir
-
-Le chapitre **4. Fonctions clés** de la brique **Registres et référentiels** (`togostack-bb-referentiels`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 4. Fonctions clés » de la brique Registres et référentiels (`togostack-bb-referentiels`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

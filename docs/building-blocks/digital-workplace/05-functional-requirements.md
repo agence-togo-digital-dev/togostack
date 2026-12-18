@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 5. Exigences fonctionnelles — Bureau de travail et GED
+# 5. Exigences fonctionnelles : Bureau de travail et GED
 
-`togostack-bb-bureau`
-
-## À venir
-
-Le chapitre **5. Exigences fonctionnelles** de la brique **Bureau de travail et GED** (`togostack-bb-bureau`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 5. Exigences fonctionnelles » de la brique Bureau de travail et GED (`togostack-bb-bureau`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

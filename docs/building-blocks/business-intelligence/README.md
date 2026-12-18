@@ -1,16 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
 # Décisionnel et tableaux de bord
 
-![Spécification en préparation](../assets/coming-soon.svg)
-
-## À venir
-
-La spécification de la brique **Décisionnel et tableaux de bord** (`togostack-bb-decisionnel`) sera disponible sur cette page.
-
-| Rubrique | Valeur |
-|---|---|
-| Identifiant | `togostack-bb-decisionnel` |
-| Groupe fonctionnel | Données et décisionnel |
-| Équivalent GovStack | Aucun |
+La spécification de la brique Décisionnel et tableaux de bord (`togostack-bb-decisionnel`, groupe Données et décisionnel) décrira ses fonctions clés, ses exigences, ses interfaces et ses variantes de déploiement (équivalent GovStack : Aucun).
 
 [Consulter le catalogue des briques](../README.md)

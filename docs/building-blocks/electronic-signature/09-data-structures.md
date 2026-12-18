@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 9. Structures de données — Signature électronique
+# 9. Structures de données : Signature électronique
 
-`togostack-bb-signature`
-
-## À venir
-
-Le chapitre **9. Structures de données** de la brique **Signature électronique** (`togostack-bb-signature`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 9. Structures de données » de la brique Signature électronique (`togostack-bb-signature`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

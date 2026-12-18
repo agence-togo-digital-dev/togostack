@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 11. Variantes par profil de déploiement — Observabilité et sûreté de l’IA
+# 11. Variantes par profil de déploiement : Observabilité et sûreté de l’IA
 
-`togostack-bb-surete`
-
-## À venir
-
-Le chapitre **11. Variantes par profil de déploiement** de la brique **Observabilité et sûreté de l’IA** (`togostack-bb-surete`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 11. Variantes par profil de déploiement » de la brique Observabilité et sûreté de l’IA (`togostack-bb-surete`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

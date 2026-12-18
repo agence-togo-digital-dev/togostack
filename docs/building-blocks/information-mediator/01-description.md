@@ -1,11 +1,11 @@
-# 1. Description — Médiateur d’échange
+# 1. Description : Médiateur d'échange
 
-`togostack-bb-mediateur` · Version 0.1.0 · Statut : Projet
+`togostack-bb-mediateur` · Version 0.1.0 · État : Projet · Mise à jour : 12/12/2026
 
-## Cadre et statut de la proposition
+## Cadre et état de la proposition
 
 Identifiant : togostack-bb-mediateur
-Version : 0.1.0 — Projet soumis à revue
+Version : `0.1.0` · État : `Projet`
 Date : 12 décembre 2026
 Référentiels hérités : togostack-cfr
 Classe de service proposée : Critique, à confirmer.

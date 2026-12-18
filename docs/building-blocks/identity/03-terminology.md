@@ -1,6 +1,6 @@
-# 3. Terminologie — Identité et délégation
+# 3. Terminologie : Identité et délégation
 
-`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
+`togostack-bb-identite` · Version 0.1.0 · État : Projet · Mise à jour : 26/11/2026
 
 Dix termes ont un sens propre à cette brique ; les autres relèvent du glossaire commun, qui reste à écrire.
 

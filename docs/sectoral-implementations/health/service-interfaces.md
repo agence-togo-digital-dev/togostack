@@ -1,9 +1,5 @@
-# Interfaces de service — Santé
+# Interfaces de service : Santé
 
-![Spécification en préparation](assets/coming-soon.svg)
-
-## À venir
-
-Les contrats d'interface OpenAPI et profils d'API FHIR de l'extension Santé seront disponibles sur cette page après fixation de la version FHIR (`DA-31`) et rédaction des services partagés par le groupe de travail sectoriel.
+Cette page publiera les contrats d'interface OpenAPI et les profils `FHIR` retenus pour les échanges de l'espace de données de santé (`togostack-ext-sante`).
 
 [Retour à l'extension Santé](README.md)

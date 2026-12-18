@@ -1,6 +1,6 @@
-# 8. Exigences transversales spécifiques — Médiateur d’échange
+# 8. Exigences transversales spécifiques : Médiateur d'échange
 
-`togostack-bb-mediateur` · Version 0.1.0 · Statut : Projet
+`togostack-bb-mediateur` · Version 0.1.0 · État : Projet · Mise à jour : 12/12/2026
 
 La brique hérite des exigences applicables de togostack-cfr et togostack-cfr-ia. Les obligations communes ne sont pas redéfinies ici. Les précisions suivantes concernent exclusivement le rôle d'intermédiaire.
 

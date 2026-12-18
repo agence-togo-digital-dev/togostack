@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 10. Enchaînements — Guichet et workflow
+# 10. Enchaînements : Guichet et workflow
 
-`togostack-bb-guichet`
-
-## À venir
-
-Le chapitre **10. Enchaînements** de la brique **Guichet et workflow** (`togostack-bb-guichet`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 10. Enchaînements » de la brique Guichet et workflow (`togostack-bb-guichet`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

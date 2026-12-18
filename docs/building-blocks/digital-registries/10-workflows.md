@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 10. Enchaînements — Registres et référentiels
+# 10. Enchaînements : Registres et référentiels
 
-`togostack-bb-referentiels`
-
-## À venir
-
-Le chapitre **10. Enchaînements** de la brique **Registres et référentiels** (`togostack-bb-referentiels`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 10. Enchaînements » de la brique Registres et référentiels (`togostack-bb-referentiels`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

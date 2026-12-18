@@ -1,19 +1,15 @@
 # Conformité
 
-## En bref
+La TOGOSTACK repose sur des preuves vérifiables : toute administration ou tout éditeur prouve la conformité de son système ou de son logiciel en passant des suites de tests publiques (`QUA-08`). Au sein de l'ATD, l'instruction des avis conformes, dérogations et certifications est confiée à la cellule de conformité, indépendante des équipes de projet (`GOV-03`, `GOV-14`).
 
-La TOGOSTACK repose sur des preuves vérifiables plutôt que sur des audits sur mesure : toute administration ou tout éditeur prouve sa conformité en passant des suites de tests publiques (`QUA-08`). Au sein de l'ATD, l'instruction des avis conformes, dérogations et certifications est confiée à la **cellule de conformité**, qui ne conduit aucun projet (`GOV-03`, `GOV-14`).
-
-## Sommaire de la rubrique
-
-| Page | Objet | Disponibilité |
+| Page | Objet | État |
 |---|---|---|
-| [Cadre et niveaux de conformité](framework-and-levels.md) | Catégories évaluées, niveaux `compatible` / `conforme`, vagues et dérogations (`F1`, `F6`, `F8`, `F11`) | `Partielle` |
-| [Conformité des briques](building-blocks-compliance.md) | Suites de tests par brique  et section 13 | `Partielle` |
-| [Conformité des profils](profiles-compliance.md) | Suites de tests par profil de déploiement  | `Partielle` |
-| [Conformité des agents IA](ai-agents-compliance.md) | Homologation et contrôle du contrat natif IA | `Partielle` |
-| [Conformité des extensions sectorielles](sectoral-compliance.md) | Certification des acteurs tiers et logiciels  | `Partielle` |
-| [Spécifications des tests](test-specifications.md) | Plans de tests disponibles (`Identité`, `Médiateur`) et outil `F4` | `Partielle` |
-| [Tests d'interopérabilité](interoperability-testing.md) | GovTech Sandbox (`G3`) et bancs d'essai (`G7`, `G8`) | `À venir` |
-| [Matrices de traçabilité](traceability-matrices.md) | Engagements → exigences → vérification → existant | `Documentée` (état `v0.1`) |
-| [Références normatives](normative-references.md) | Lois nationales et normes techniques citées | `Documentée` |
+| [Cadre et niveaux de conformité](framework-and-levels.md) | Niveaux Compatible et Conforme, vagues d'application sur l'existant (`V0` à `V2`) et gouvernance de l'avis conforme | `Projet` |
+| [Conformité des briques](building-blocks-compliance.md) | Conditions de conformité d'une brique, dossier en sept pièces et suites de tests par brique | `Projet` |
+| [Conformité des profils](profiles-compliance.md) | Critères d'affectation, changement de profil, architecture embarquée et résilience en exploitation | `Projet` |
+| [Conformité des agents IA](ai-agents-compliance.md) | Contrat natif IA, homologation par niveau de risque, campagnes d'essais et surveillance continue | `Projet` |
+| [Conformité des extensions sectorielles](sectoral-compliance.md) | Règles des espaces de données, habilitation des acteurs tiers et certification des logiciels et agents IA | `Projet` |
+| [Spécifications des tests](test-specifications.md) | Suites de tests documentées pour les briques Identité et délégation et Médiateur d'échange | `Projet` |
+| [Tests d'interopérabilité](interoperability-testing.md) | Protocoles d'essais sur la GovTech Sandbox et bancs d'essai nationaux | `À venir` |
+| [Matrices de traçabilité](traceability-matrices.md) | Correspondance entre doctrine, principes directeurs, ensembles d'exigences et état des lieux | `Projet` |
+| [Références normatives](normative-references.md) | Lois nationales et standards techniques ouverts cités par le référentiel | `Projet` |

@@ -1,15 +1,11 @@
-# Registres et référentiels — Santé
+# Registres et référentiels : Santé
 
-## Référentiels identifiés
+Les référentiels du secteur de la santé établissent l'identité des patients, des professionnels, des formations sanitaires et les codes médicaux partagés.
 
 | Composant | Rôle | Brique mobilisée | État dans l'existant |
 |---|---|---|---|
-| **Index des patients** | Identifiant unique par patient, relié à l'`e-ID` | `togostack-bb-identite`, `togostack-bb-referentiels` | Lien entre dossier patient et `e-ID` à documenter avant de dessiner le dépôt central |
-| **Annuaires des professionnels et des établissements** | Savoir qui écrit et qui lit | `togostack-bb-referentiels` | À inventorier et exposer |
-| **Terminologies** | Codes communs des diagnostics, actes et médicaments | `togostack-bb-referentiels` | À préciser |
-
-Les schémas et détenteurs officiels de chaque référentiel sectoriel restent **À venir**.
-
-![Spécification détaillée en préparation](assets/coming-soon.svg)
+| Index des patients | Identifiant unique par patient, relié à l'`e-ID` | Identité et délégation ; Registres et référentiels | Lien entre dossier patient et `e-ID` à documenter avant de concevoir le dépôt central (`A8`) |
+| Annuaires des professionnels et des établissements | Vérification de l'exercice et des droits d'accès et d'écriture | Registres et référentiels | À inventorier et exposer sur le médiateur d'échange |
+| Terminologies | Codes communs des diagnostics, actes et médicaments | Registres et référentiels | Profils et nomenclatures à fixer avec le ministère chargé de la Santé |
 
 [Retour à l'extension Santé](README.md)

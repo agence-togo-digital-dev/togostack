@@ -1,6 +1,6 @@
-# 11. Variantes par profil de déploiement — Médiateur d’échange
+# 11. Variantes par profil de déploiement : Médiateur d'échange
 
-`togostack-bb-mediateur` · Version 0.1.0 · Statut : Projet
+`togostack-bb-mediateur` · Version 0.1.0 · État : Projet · Mise à jour : 12/12/2026
 
 | Profil | Proposition de comportement |
 |---|---|

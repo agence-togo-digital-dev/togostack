@@ -1,10 +1,10 @@
-# 12. Implémentation de référence — Identité et délégation
+# 12. Implémentation de référence : Identité et délégation
 
-`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
+`togostack-bb-identite` · Version 0.1.0 · État : Projet · Mise à jour : 26/11/2026
 
 Keycloak, l'Active Directory et l'e-ID couvrent l'authentification ; en revanche, la délégation à un agent IA repose aujourd'hui sur des fonctions de Keycloak qui ne sont pas encore stables. Cette section est informative.
 
-| Composant | Rôle | Statut dans le cadre |
+| Composant | Rôle | État dans le cadre |
 |---|---|---|
 | Keycloak | Fournisseur d'identité, délivrance des jetons, fédération | Retenu |
 | Active Directory | Annuaire source des agents publics | Retenu |
@@ -20,11 +20,11 @@ Maturité de Keycloak, exigence par exigence, vérifiée sur ses pages publiques
 | Jeton qui nomme l'agent (champ act) | FR-14, FR-15 | En préversion dans la version 26.8.0, d'octobre 2026 | Annonce Keycloak 26.8.0 |
 | Accès d'un agent à un serveur MCP au nom de l'usager, entre applications | Section 7 | Expérimental ; déconseillé en production ; un seul des deux rôles est implémenté | Guide Keycloak |
 | Propagation de l'identité entre deux domaines de confiance | FR-22 | En préversion dans la 26.5 ; passage en version stable annoncé, non vérifié | Annonce Keycloak 26.5 |
-| Chaîne de délégation à plusieurs niveaux | FR-17 | Non vérifié | — |
-| Authentification par certificat client | FR-09 | A vérifier | — |
-| Fédération avec un annuaire Active Directory | FR-01, FR-23 | A vérifier | — |
-| Preuve de possession (DPoP) | FR-29 | À vérifier | — |
-| Déconnexion en arrière-plan | FR-21 | À vérifier | — |
+| Chaîne de délégation à plusieurs niveaux | FR-17 | Non vérifié | Sans objet |
+| Authentification par certificat client | FR-09 | A vérifier | Sans objet |
+| Fédération avec un annuaire Active Directory | FR-01, FR-23 | A vérifier | Sans objet |
+| Preuve de possession (DPoP) | FR-29 | À vérifier | Sans objet |
+| Déconnexion en arrière-plan | FR-21 | À vérifier | Sans objet |
 
 Ce que cela implique.
 

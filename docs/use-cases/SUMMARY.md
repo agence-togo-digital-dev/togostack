@@ -1,4 +1,4 @@
-# Table des matières — 06. Cas d'usage
+# Table des matières
 
 * [Cas d'usage de référence](README.md)
 * [Méthode et gabarit des cas d'usage](method-and-template.md)

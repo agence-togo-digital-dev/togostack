@@ -1,6 +1,6 @@
-# 4. Fonctions clés — Identité et délégation
+# 4. Fonctions clés : Identité et délégation
 
-`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
+`togostack-bb-identite` · Version 0.1.0 · État : Projet · Mise à jour : 26/11/2026
 
 La brique offre huit capacités ; la cinquième, la délégation à un agent IA, est celle qui n'existe dans aucune spécification GovStack.
 
@@ -11,7 +11,7 @@ La brique offre huit capacités ; la cinquième, la délégation à un agent IA,
 | KF3 | Identifier les organisations tierces | Un acteur privé habilité et ses utilisateurs sont reconnus partout | Cliniques, éditeurs, leurs utilisateurs | N'habilite pas : la brique Habilitation le fait |
 | KF4 | Identifier les systèmes et les agents IA | Chaque brique et chaque agent a une identité propre, sans secret partagé | Exploitants, concepteurs d'agents | Ne tient pas le registre des agents |
 | KF5 | Déléguer à un agent IA | L'agent agit au nom de l'usager, avec au plus ses droits, et cela se voit dans chaque trace | Usagers, agents IA | Ne décide pas des droits fins sur un objet |
-| KF6 | Fédérer et connecter une seule fois | L'usager s'authentifie une fois pour toutes les briques | Tous | — |
+| KF6 | Fédérer et connecter une seule fois | L'usager s'authentifie une fois pour toutes les briques | Tous | Sans objet |
 | KF7 | Suivre le cycle de vie des comptes | Un départ ou une mutation retire les accès sans démarche manuelle | DSI, ressources humaines | Dépend de la tenue de l'annuaire source |
 | KF8 | Journaliser et prouver | On peut établir après coup qui s'est connecté et qui a agi pour qui | Régulateur, ANCy, auditeurs | Ne journalise pas les actions métier : chaque brique le fait |
 

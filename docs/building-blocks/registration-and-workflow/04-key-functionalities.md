@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 4. Fonctions clés — Guichet et workflow
+# 4. Fonctions clés : Guichet et workflow
 
-`togostack-bb-guichet`
-
-## À venir
-
-Le chapitre **4. Fonctions clés** de la brique **Guichet et workflow** (`togostack-bb-guichet`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 4. Fonctions clés » de la brique Guichet et workflow (`togostack-bb-guichet`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

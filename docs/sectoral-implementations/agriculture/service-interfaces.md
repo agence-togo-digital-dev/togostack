@@ -1,9 +1,5 @@
-# Interfaces de service — Agriculture
+# Interfaces de service : Agriculture
 
-![Spécification en préparation](assets/coming-soon.svg)
-
-## À venir
-
-Les contrats d'interface de service de l'extension Agriculture seront disponibles sur cette page.
+Cette page décrira les interfaces OpenAPI et les connecteurs MCP exposés au sein de l'espace de données agricoles.
 
 [Retour à l'extension Agriculture](README.md)

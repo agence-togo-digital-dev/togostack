@@ -1,9 +1,5 @@
-# Tests et conformité — Santé
+# Tests et conformité : Santé
 
-![Spécification en préparation](assets/coming-soon.svg)
-
-## À venir
-
-Les suites de tests de conformité `FHIR`, les critères de certification des logiciels de dossier médical et les conditions d'habilitation des formations sanitaires privées (`F10`, `H9`) seront publiés sur cette page.
+Cette page décrira la suite de tests `FHIR`, l'inscription des logiciels hospitaliers certifiés au catalogue des logiciels conformes et les conditions de vérification des acteurs tiers et agents IA de santé.
 
 [Retour à l'extension Santé](README.md)

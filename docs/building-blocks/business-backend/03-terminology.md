@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 3. Terminologie — Backend métier
+# 3. Terminologie : Backend métier
 
-`togostack-bb-backend`
-
-## À venir
-
-Le chapitre **3. Terminologie** de la brique **Backend métier** (`togostack-bb-backend`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 3. Terminologie » de la brique Backend métier (`togostack-bb-backend`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

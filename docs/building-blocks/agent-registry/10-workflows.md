@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 10. Enchaînements — Registre des agents
+# 10. Enchaînements : Registre des agents IA
 
-`togostack-bb-registre`
-
-## À venir
-
-Le chapitre **10. Enchaînements** de la brique **Registre des agents** (`togostack-bb-registre`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 10. Enchaînements » de la brique Registre des agents IA (`togostack-bb-registre`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

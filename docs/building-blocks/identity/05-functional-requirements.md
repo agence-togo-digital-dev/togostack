@@ -1,6 +1,6 @@
-# 5. Exigences fonctionnelles — Identité et délégation
+# 5. Exigences fonctionnelles : Identité et délégation
 
-`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
+`togostack-bb-identite` · Version 0.1.0 · État : Projet · Mise à jour : 26/11/2026
 
 Ils décrivent le comportement attendu ; les douze premières portent sur l'authentification des quatre populations.
 

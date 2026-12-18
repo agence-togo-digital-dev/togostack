@@ -1,6 +1,6 @@
-# Table des matières — 08. Conformité
+# Table des matières
 
-* [Conformité — Présentation](README.md)
+* [Conformité : présentation](README.md)
 * [Cadre et niveaux de conformité](framework-and-levels.md)
 * [Conformité des briques](building-blocks-compliance.md)
 * [Conformité des profils](profiles-compliance.md)

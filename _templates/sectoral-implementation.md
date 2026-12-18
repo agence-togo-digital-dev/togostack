@@ -1,6 +1,6 @@
-# Extension sectorielle — [Nom du secteur]
+# Extension sectorielle : [Nom du secteur]
 
-`togostack-ext-[secteur]`
+`togostack-ext-[secteur]` · Version `0.1.0` · État : `Projet` · Mise à jour : `JJ/MM/AAAA`
 
 ## 1. Périmètre et gouvernance
 

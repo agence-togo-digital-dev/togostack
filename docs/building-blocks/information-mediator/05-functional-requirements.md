@@ -1,6 +1,6 @@
-# 5. Exigences fonctionnelles — Médiateur d’échange
+# 5. Exigences fonctionnelles : Médiateur d'échange
 
-`togostack-bb-mediateur` · Version 0.1.0 · Statut : Projet
+`togostack-bb-mediateur` · Version 0.1.0 · État : Projet · Mise à jour : 12/12/2026
 
 ### 6.1 Interface d'administration
 

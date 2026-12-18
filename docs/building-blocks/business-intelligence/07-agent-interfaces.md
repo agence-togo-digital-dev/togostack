@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 7. Interfaces pour les agents IA — Décisionnel et tableaux de bord
+# 7. Interfaces pour les agents IA : Décisionnel et tableaux de bord
 
-`togostack-bb-decisionnel`
-
-## À venir
-
-Le chapitre **7. Interfaces pour les agents IA** de la brique **Décisionnel et tableaux de bord** (`togostack-bb-decisionnel`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 7. Interfaces pour les agents IA » de la brique Décisionnel et tableaux de bord (`togostack-bb-decisionnel`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

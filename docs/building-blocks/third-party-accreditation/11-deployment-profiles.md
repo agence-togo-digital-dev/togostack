@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 11. Variantes par profil de déploiement — Habilitation des tiers
+# 11. Variantes par profil de déploiement : Habilitation des tiers
 
-`togostack-bb-habilitation`
-
-## À venir
-
-Le chapitre **11. Variantes par profil de déploiement** de la brique **Habilitation des tiers** (`togostack-bb-habilitation`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 11. Variantes par profil de déploiement » de la brique Habilitation des tiers (`togostack-bb-habilitation`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

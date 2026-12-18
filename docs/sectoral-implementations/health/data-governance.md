@@ -1,16 +1,14 @@
-# Gouvernance des données — Santé
+# Gouvernance des données : Santé
 
-## Règles de gouvernance consignées (`Catalogue v0.2`, `B2`)
+La gouvernance des données de l'espace santé applique les quatre régimes d'accès des [Espaces de données sectoriels](../framework.md) tout en encadrant un écart limité sur la copie de référence partagée.
 
-- **Écart assumé sur la propriété de copie** : la formation sanitaire reste l'auteur de ce qu'elle verse ; le dépôt central en tient la copie de référence partagée. Ce choix est signalé dans le Catalogue `v0.2` comme un écart assumé au principe `P2` (« le producteur reste propriétaire »).
-- **Point à instruire (`B2 § 1`)** : un dépôt de santé partagé exige de préciser formellement qui produit, conserve, rectifie et diffuse chaque information ; le seul choix du format `FHIR` ne suffit pas à attribuer ces responsabilités.
-- **Trois régimes d'accès** :
-  1. **Référentiels** (annuaires, terminologies) : accès large à tout acteur certifié.
-  2. **Services partagés** (dossier de santé partagé) : accès strict à un professionnel identifié, avec accord du patient.
-  3. **Données pour l'analyse** (données pseudonymisées) : accès très strict, traitement dans l'espace sans extraction.
+| Règle ou régime | Application dans l'espace santé |
+|---|---|
+| Écart limité au principe `P2` | La formation sanitaire reste l'auteur de ce qu'elle verse ; le dépôt central en tient la copie de référence partagée, écart limité à inscrire au registre des décisions (`PRI-05`, `B2`, `B13`). |
+| Référentiels (Ouvert / Sur habilitation) | Annuaires des professionnels et établissements, terminologies : accessibles aux acteurs admis dans l'espace pour leurs finalités déclarées. |
+| Dossier patient (Avec l'accord de la personne) | Accès par un professionnel habilité avec vérification du consentement du patient à chaque accès ; accès d'urgence prévu par l'extension, journalisé et contrôlé a posteriori (`ESP-06`, `ESP-08`). |
+| Données d'analyse (Environnement sécurisé) | Données pseudonymisées ou agrégées traitées dans l'environnement sécurisé de l'opérateur sans extraction de données individuelles (`ESP-09`). |
 
-Les politiques détaillées de gouvernance sectorielle restent **À venir**.
-
-![Spécification détaillée en préparation](assets/coming-soon.svg)
+Les modalités détaillées de conservation et de rectification seront précisées dans la spécification complète de l'extension santé.
 
 [Retour à l'extension Santé](README.md)

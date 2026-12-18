@@ -1,6 +1,6 @@
-# 12. Implémentation de référence — Médiateur d’échange
+# 12. Implémentation de référence : Médiateur d'échange
 
-`togostack-bb-mediateur` · Version 0.1.0 · Statut : Projet
+`togostack-bb-mediateur` · Version 0.1.0 · État : Projet · Mise à jour : 12/12/2026
 
 Le catalogue TogoStack désigne le RSIA comme implémentation de référence du Médiateur. Le modèle X-Road et la PKI nationale constituent les éléments à examiner pour établir la correspondance entre les capacités attendues et les composants déployés. Aucune version installée, configuration, capacité de charge ni conformité effective n'a été vérifiée dans cette rédaction.
 

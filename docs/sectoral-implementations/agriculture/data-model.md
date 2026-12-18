@@ -1,9 +1,5 @@
-# Modèle de données — Agriculture
+# Modèle de données : Agriculture
 
-![Spécification en préparation](assets/coming-soon.svg)
-
-## À venir
-
-Les modèles et formats d'échange de données agricoles (dont données météorologiques et climatiques, intrants et subventions, traçabilité des productions) seront publiés sur cette page.
+Cette page définira les structures de données et nomenclatures retenues pour l'extension Agriculture.
 
 [Retour à l'extension Agriculture](README.md)

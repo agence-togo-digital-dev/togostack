@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 7. Interfaces pour les agents IA — Paiements
+# 7. Interfaces pour les agents IA : Paiements
 
-`togostack-bb-paiement`
-
-## À venir
-
-Le chapitre **7. Interfaces pour les agents IA** de la brique **Paiements** (`togostack-bb-paiement`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 7. Interfaces pour les agents IA » de la brique Paiements (`togostack-bb-paiement`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

@@ -1,4 +1,4 @@
-# Table des matières — 03. Briques
+# Table des matières
 
 * [Catalogue des 23 briques et modularité](README.md)
 * Identité et confiance
@@ -22,7 +22,7 @@
   * [Signature électronique](electronic-signature/README.md)
   * [Portefeuille et attestations vérifiables](wallet/README.md)
 * Interopérabilité et échanges
-  * [Médiateur d’échange](information-mediator/README.md)
+  * [Médiateur d'échange](information-mediator/README.md)
     * [1. Description](information-mediator/01-description.md)
     * [2. Historique des versions](information-mediator/02-version-history.md)
     * [3. Terminologie](information-mediator/03-terminology.md)
@@ -51,7 +51,7 @@
   * [Information géographique](gis/README.md)
 * Intelligence artificielle
   * [Base de connaissance fédérée](knowledge-base/README.md)
-  * [Passerelle de modèles et d’outils](ai-gateway/README.md)
-  * [Registre des agents](agent-registry/README.md)
-  * [Concepteur d’agents et de serveurs MCP](agent-builder/README.md)
-  * [Observabilité et sûreté de l’IA](ai-observability/README.md)
+  * [Passerelle de modèles et d'outils](ai-gateway/README.md)
+  * [Registre des agents IA](agent-registry/README.md)
+  * [Concepteur d'agents IA et de serveurs MCP](agent-builder/README.md)
+  * [Observabilité et sûreté de l'IA](ai-observability/README.md)

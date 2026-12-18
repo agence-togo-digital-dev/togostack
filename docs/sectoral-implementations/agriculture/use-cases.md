@@ -1,9 +1,5 @@
-# Cas d'usage — Agriculture
+# Cas d'usage : Agriculture
 
-![Spécification en préparation](assets/coming-soon.svg)
-
-## À venir
-
-Les cas d'usage sectoriels (dont suivi des intrants et subventions, traçabilité des productions et services de conseil agricole) seront disponibles sur cette page.
+Cette page décrira les parcours agricoles prioritaires : appui aux exploitants, intrants, conseil et accès au financement.
 
 [Retour à l'extension Agriculture](README.md)

@@ -1,6 +1,6 @@
-# 1. Description — Identité et délégation
+# 1. Description : Identité et délégation
 
-`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
+`togostack-bb-identite` · Version 0.1.0 · État : Projet · Mise à jour : 26/11/2026
 
 La brique Identité et délégation dit qui agit dans la TOGOSTACK, personne, système ou agent IA, et permet à un agent IA d'agir au nom d'un usager sans jamais dépasser ses droits.
 

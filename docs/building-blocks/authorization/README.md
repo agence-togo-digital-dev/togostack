@@ -1,16 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
 # Autorisations fines
 
-![Spécification en préparation](../assets/coming-soon.svg)
-
-## À venir
-
-La spécification de la brique **Autorisations fines** (`togostack-bb-autorisations`) sera disponible sur cette page.
-
-| Rubrique | Valeur |
-|---|---|
-| Identifiant | `togostack-bb-autorisations` |
-| Groupe fonctionnel | Identité et confiance |
-| Équivalent GovStack | Aucun |
+La spécification de la brique Autorisations fines (`togostack-bb-autorisations`, groupe Identité et confiance) décrira ses fonctions clés, ses exigences, ses interfaces et ses variantes de déploiement (équivalent GovStack : Aucun).
 
 [Consulter le catalogue des briques](../README.md)

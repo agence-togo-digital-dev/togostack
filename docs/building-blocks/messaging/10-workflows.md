@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 10. Enchaînements — Messagerie et notifications
+# 10. Enchaînements : Messagerie et notifications
 
-`togostack-bb-messagerie`
-
-## À venir
-
-Le chapitre **10. Enchaînements** de la brique **Messagerie et notifications** (`togostack-bb-messagerie`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 10. Enchaînements » de la brique Messagerie et notifications (`togostack-bb-messagerie`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

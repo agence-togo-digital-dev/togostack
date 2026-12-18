@@ -1,6 +1,6 @@
-# Médiateur d’échange
+# Médiateur d'échange
 
-`togostack-bb-mediateur` · Version 0.1.0 · Statut : Projet
+`togostack-bb-mediateur` · Version 0.1.0 · État : Projet · Mise à jour : 12/12/2026
 
 ## En bref
 
@@ -10,7 +10,7 @@ Le Médiateur d'échange permet aux applications et aux briques de différents o
 |---|---|
 | Identifiant | `togostack-bb-mediateur` |
 | Version | `0.1.0` |
-| Statut | `Projet` |
+| État | `Projet` |
 | Classe de service proposée | `Critique` (à confirmer) |
 | Référentiels hérités | `togostack-cfr`, `togostack-cfr-ia` |
 | Équivalent GovStack | [Information Mediator](https://specs.govstack.global/information-mediator) (alignement `1.1.1` et extensions nationales) |

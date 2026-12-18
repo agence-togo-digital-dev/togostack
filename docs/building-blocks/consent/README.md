@@ -1,16 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
 # Consentement
 
-![Spécification en préparation](../assets/coming-soon.svg)
-
-## À venir
-
-La spécification de la brique **Consentement** (`togostack-bb-consentement`) sera disponible sur cette page.
-
-| Rubrique | Valeur |
-|---|---|
-| Identifiant | `togostack-bb-consentement` |
-| Groupe fonctionnel | Identité et confiance |
-| Équivalent GovStack | [Consent](https://specs.govstack.global/consent) |
+La spécification de la brique Consentement (`togostack-bb-consentement`, groupe Identité et confiance) décrira ses fonctions clés, ses exigences, ses interfaces et ses variantes de déploiement (équivalent GovStack : [Consent](https://specs.govstack.global/consent)).
 
 [Consulter le catalogue des briques](../README.md)

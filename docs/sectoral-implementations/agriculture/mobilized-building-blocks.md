@@ -1,9 +1,5 @@
-# Briques mobilisées — Agriculture
+# Briques mobilisées : Agriculture
 
-![Spécification en préparation](assets/coming-soon.svg)
-
-## À venir
-
-La cartographie des briques mobilisées par l'espace Agriculture (notamment Identité, Registres et référentiels, Information géographique, Guichet, Paiements, Base de connaissance pour le conseil agricole) sera arrêtée avec le ministère chef de file.
+Cette page recensera les briques de la pile mutualisée mobilisées par l'extension Agriculture.
 
 [Retour à l'extension Agriculture](README.md)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validation complète du référentiel documentaire TOGOSTACK Specifications."""
+"""Validation complète du référentiel documentaire TOGOSTACK Specifications (V2 + Directive.md)."""
 
 from __future__ import annotations
 
@@ -8,7 +8,6 @@ import os
 import re
 import subprocess
 import unicodedata
-import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -47,7 +46,6 @@ CHAPTER_FILES = [
 
 
 def slugify_heading(text: str) -> str:
-    # GitHub / GitBook compatible anchor slug (preserving ASCII lowercase & hyphens)
     text = re.sub(r"[`*_~]", "", text)
     text = unicodedata.normalize("NFKD", text)
     text = "".join(ch for ch in text if not unicodedata.combining(ch))
@@ -110,6 +108,13 @@ def extract_headings(md_path: Path) -> tuple[list[str], set[str]]:
     return h1s, anchors
 
 
+def check_range(errors: list[str], text: str, prefix: str, start: int, end: int, label: str) -> None:
+    for i in range(start, end + 1):
+        code = f"{prefix}-{i:02d}"
+        if code not in text:
+            errors.append(f"Référence {code} absente de {label}")
+
+
 def main() -> int:
     errors: list[str] = []
     warnings: list[str] = []
@@ -152,50 +157,56 @@ def main() -> int:
     if chapter_count != 299:
         errors.append(f"Attendu 299 chapitres de briques, trouvé {chapter_count}")
 
-    # 3. Check required requirements/articles coverage
-    a3_text = (DOCS / "overview" / "specification-process.md").read_text(encoding="utf-8")
-    for i in range(1, 31):
-        if f"PRO-{i:02d}" not in a3_text:
-            errors.append(f"Référence PRO-{i:02d} absente de overview/specification-process.md")
+    # 3. Check all V2 requirements & rules coverage
+    check_range(errors, (DOCS / "overview" / "governance.md").read_text(encoding="utf-8"), "GOV", 1, 24, "overview/governance.md")
+    check_range(errors, (DOCS / "overview" / "specification-process.md").read_text(encoding="utf-8"), "PRO", 1, 30, "overview/specification-process.md")
+    check_range(errors, (DOCS / "overview" / "contributing.md").read_text(encoding="utf-8"), "CTB", 1, 15, "overview/contributing.md")
+    check_range(errors, (DOCS / "overview" / "terminology-glossary.md").read_text(encoding="utf-8"), "GLO", 1, 6, "overview/terminology-glossary.md")
+    da_text = (DOCS / "overview" / "architecture-decisions.md").read_text(encoding="utf-8")
+    check_range(errors, da_text, "REG", 1, 8, "overview/architecture-decisions.md")
+    check_range(errors, da_text, "DA", 1, 38, "overview/architecture-decisions.md")
+    check_range(errors, (DOCS / "overview" / "existing-landscape.md").read_text(encoding="utf-8"), "EXI", 1, 6, "overview/existing-landscape.md")
 
     b2_text = (DOCS / "overview" / "guiding-principles.md").read_text(encoding="utf-8")
     for i in range(1, 9):
         if f"P{i}" not in b2_text:
             errors.append(f"Principe P{i} absent de overview/guiding-principles.md")
+    check_range(errors, b2_text, "PRI", 1, 6, "overview/guiding-principles.md")
+
+    check_range(errors, (DOCS / "architecture" / "reference-architecture.md").read_text(encoding="utf-8"), "REF", 1, 10, "architecture/reference-architecture.md")
+    check_range(errors, (DOCS / "architecture" / "interoperability.md").read_text(encoding="utf-8"), "INT", 1, 18, "architecture/interoperability.md")
+    check_range(errors, (DOCS / "architecture" / "specification-framework.md").read_text(encoding="utf-8"), "CAD", 1, 14, "architecture/specification-framework.md")
 
     b5_text = (DOCS / "architecture" / "cross-cutting-requirements.md").read_text(encoding="utf-8")
     for prefix, count in [("ARC", 13), ("SEC", 15), ("DAT", 16), ("QUA", 14), ("DEP", 8)]:
-        for i in range(1, count + 1):
-            if f"{prefix}-{i:02d}" not in b5_text:
-                errors.append(f"Exigence {prefix}-{i:02d} absente de architecture/cross-cutting-requirements.md")
+        check_range(errors, b5_text, prefix, 1, count, "architecture/cross-cutting-requirements.md")
+
+    dep_text = (DOCS / "architecture" / "deployment-profiles.md").read_text(encoding="utf-8")
+    check_range(errors, dep_text, "PRF", 1, 10, "architecture/deployment-profiles.md")
+    check_range(errors, dep_text, "EMB", 1, 15, "architecture/deployment-profiles.md")
+
+    check_range(errors, (DOCS / "architecture" / "data-architecture.md").read_text(encoding="utf-8"), "MOD", 1, 14, "architecture/data-architecture.md")
+    check_range(errors, (DOCS / "architecture" / "resilience-and-operations.md").read_text(encoding="utf-8"), "RES", 1, 14, "architecture/resilience-and-operations.md")
 
     b6_text = (DOCS / "ai-native" / "ai-native-contract.md").read_text(encoding="utf-8")
-    for prefix, count in [("IA", 13), ("AGT", 14)]:
-        for i in range(1, count + 1):
-            if f"{prefix}-{i:02d}" not in b6_text:
-                errors.append(f"Exigence {prefix}-{i:02d} absente de ai-native/ai-native-contract.md")
+    check_range(errors, b6_text, "IA", 1, 13, "ai-native/ai-native-contract.md")
+    check_range(errors, b6_text, "AGT", 1, 14, "ai-native/ai-native-contract.md")
+    check_range(errors, (DOCS / "ai-native" / "human-oversight-and-safety.md").read_text(encoding="utf-8"), "SUR", 1, 16, "ai-native/human-oversight-and-safety.md")
+
+    pat_all = "\n".join(p.read_text(encoding="utf-8") for p in (DOCS / "service-patterns").glob("*.md"))
+    check_range(errors, pat_all, "PAT", 1, 15, "service-patterns/")
+
+    check_range(errors, (DOCS / "sectoral-implementations" / "framework.md").read_text(encoding="utf-8"), "ESP", 1, 16, "sectoral-implementations/framework.md")
 
     id_all = "\n".join(p.read_text(encoding="utf-8") for p in (DOCS / "building-blocks" / "identity").glob("*.md"))
-    for i in range(1, 31):
-        if f"FR-{i:02d}" not in id_all:
-            errors.append(f"Identité: FR-{i:02d} manquant")
-    for i in range(1, 8):
-        if f"CFR-{i:02d}" not in id_all:
-            errors.append(f"Identité: CFR-{i:02d} manquant")
-    for i in range(1, 13):
-        if f"T-{i:02d}" not in id_all:
-            errors.append(f"Identité: T-{i:02d} manquant")
+    check_range(errors, id_all, "FR", 1, 30, "building-blocks/identity/")
+    check_range(errors, id_all, "CFR", 1, 7, "building-blocks/identity/")
+    check_range(errors, id_all, "T", 1, 12, "building-blocks/identity/")
 
     med_all = "\n".join(p.read_text(encoding="utf-8") for p in (DOCS / "building-blocks" / "information-mediator").glob("*.md"))
-    for i in range(1, 7):
-        if f"CR-{i:02d}" not in med_all:
-            errors.append(f"Médiateur: CR-{i:02d} manquant")
-    for i in range(1, 41):
-        if f"FR-{i:02d}" not in med_all:
-            errors.append(f"Médiateur: FR-{i:02d} manquant")
-    for i in range(1, 19):
-        if f"T-{i:02d}" not in med_all:
-            errors.append(f"Médiateur: T-{i:02d} manquant")
+    check_range(errors, med_all, "CR", 1, 6, "building-blocks/information-mediator/")
+    check_range(errors, med_all, "FR", 1, 40, "building-blocks/information-mediator/")
+    check_range(errors, med_all, "T", 1, 18, "building-blocks/information-mediator/")
 
     # 4. Validate YAML configs
     gb_root = yaml.safe_load((ROOT / ".gitbook.yaml").read_text(encoding="utf-8"))
@@ -215,7 +226,6 @@ def main() -> int:
     secs = gdocs["site"]["structure"]
     keys = set()
     def_secs = 0
-    dirs_seen = []
     for s in secs:
         if s["key"] in keys:
             errors.append(f"Clé dupliquée gitbook-docs.yaml : {s['key']}")
@@ -235,7 +245,6 @@ def main() -> int:
             dp = (ROOT / d).resolve()
             if not dp.is_dir():
                 errors.append(f"Répertoire gitbook-docs.yaml inexistant : {d}")
-            dirs_seen.append(dp)
             if not (dp / ".gitbook.yaml").is_file() or not (dp / "SUMMARY.md").is_file():
                 errors.append(f"Configuration par espace manquante dans {d}")
         if def_sp != 1:
@@ -243,25 +252,11 @@ def main() -> int:
     if def_secs != 1:
         errors.append("gitbook-docs.yaml doit marquer exactement 1 section default: true")
 
-    # 5. Validate SVG canonical + copies
-    canon_svg_path = ROOT / "_templates" / "assets" / "coming-soon.svg"
-    canon_svg_bytes = canon_svg_path.read_bytes()
-    try:
-        svg_root = ET.fromstring(canon_svg_bytes)
-        if "viewBox" not in svg_root.attrib:
-            errors.append("coming-soon.svg sans attribut viewBox")
-        svg_txt = canon_svg_bytes.decode("utf-8").lower()
-        for forbidden in ["<text", "<script", "<animate", "@keyframes", "font-family"]:
-            if forbidden in svg_txt:
-                errors.append(f"coming-soon.svg contient un élément interdit : {forbidden}")
-    except ET.ParseError as exc:
-        errors.append(f"coming-soon.svg XML invalide : {exc}")
-
+    # 5. Directive.md § 8 : Aucune illustration coming-soon.svg dans docs/
     for svg_file in DOCS.rglob("coming-soon.svg"):
-        if svg_file.read_bytes() != canon_svg_bytes:
-            errors.append(f"Copie SVG divergente de la source unique : {svg_file.relative_to(ROOT)}")
+        errors.append(f"Illustration coming-soon.svg interdite par Directive.md dans docs/ : {svg_file.relative_to(ROOT)}")
 
-    # 6. Scan all published Markdown files in docs/ for H1, path casing, links, anchors, images, mermaid, leaks
+    # 6. Scan all published Markdown files in docs/
     heading_cache: dict[Path, tuple[list[str], set[str]]] = {}
     all_docs_md = sorted(DOCS.rglob("*.md"))
     for md in all_docs_md:
@@ -270,7 +265,6 @@ def main() -> int:
         if len(h1s) != 1:
             errors.append(f"Un seul H1 attendu dans {md.relative_to(ROOT)}, trouvé {len(h1s)}")
 
-        # Check path casing (lowercase kebab-case except README.md, SUMMARY.md)
         rel = md.relative_to(DOCS)
         for part in rel.parts[:-1]:
             if not re.match(r"^[a-z0-9]+(?:-[a-z0-9]+)*$", part):
@@ -290,19 +284,28 @@ def main() -> int:
         EXCLUDED_DIR_NAME,
         "_sources",
         "PROMPT_TOGOSTACK_GitBook",
+        "Directive.md",
         "_templates",
         "reports/",
+        "coming-soon.svg",
         "Note de provenance",
         "Famille :",
-        "Livrable :",
-        "Version source :",
-        "État A3 :",
         "Disponibilité :",
+        "en hypothèse",
         "Plan de travail à valider",
         "Écart de comptage",
         "en autonomie",
         "reprise brute issue du clone amont",
     ]
+    directive_pat = re.compile(
+        r"\bIA native\b|\bagent humain\b|^\s*[-*]\s+\*\*[^*\n]+\*\*\s*:|"
+        r"\battesté[es]*\b|\bconsigné[es]*\b|\brobuste[s]?\b|\bholistique[s]?\b|"
+        r"\bsynergie[s]?\b|\blevier[s]?\b|\bincontournable[s]?\b|\bvéritable[s]?\b|"
+        r"\bcrucial[es]*\b|\bessentiel[les]*\b|\ben effet\b|^\s*par ailleurs\b|"
+        r"^\s*ainsi[, ]|\bafin de garantir\b|\bforce est de constater\b|\bn'hésitez pas\b|"
+        r"\bau niveau de\b",
+        re.IGNORECASE | re.MULTILINE,
+    )
 
     for md in all_docs_md:
         raw = md.read_text(encoding="utf-8")
@@ -312,7 +315,13 @@ def main() -> int:
         for forb in forbidden_refs:
             if forb in raw:
                 errors.append(f"Référence interdite '{forb}' dans {md.relative_to(ROOT)}")
-        # Check no parenthetical deliverable codes (A1..J13) in SUMMARY.md, headings, or link labels
+        if "—" in raw:
+            errors.append(f"Tiret cadratin (—) détecté dans {md.relative_to(ROOT)}")
+        m_dir = directive_pat.search(raw)
+        if m_dir:
+            errors.append(f"Terme ou tournure proscrit(e) '{m_dir.group(0).strip()}' dans {md.relative_to(ROOT)}")
+
+        # No parenthetical deliverable codes in SUMMARY.md, headings, or link labels
         code_paren = re.compile(r"\([A-J]\d{1,2}(?:[\s,–/&+-]+[A-J]?\d{1,2})*(?:\s*§[^)]*)?\)")
         for ln_no, ln in enumerate(strip_code_blocks(raw), 1):
             if md.name == "SUMMARY.md" or ln.lstrip().startswith("#"):
@@ -321,6 +330,12 @@ def main() -> int:
             for _is_img, lbl, _href in link_re.findall(ln):
                 if code_paren.search(lbl):
                     errors.append(f"Code livrable entre parenthèses dans libellé de lien ({md.relative_to(ROOT)}:{ln_no})")
+
+        # Template 3-line check on generated À venir pages
+        if raw.lstrip().startswith("<!-- GENERATED:TEMPLATE -->"):
+            non_empty = [ln for ln in raw.splitlines()[1:] if ln.strip()]
+            if len(non_empty) > 3:
+                errors.append(f"Page À venir de plus de 3 lignes : {md.relative_to(ROOT)}")
 
         # Mermaid fence check
         fences = re.findall(r"```mermaid\s*\n(.*?)```", raw, flags=re.DOTALL)
@@ -357,7 +372,7 @@ def main() -> int:
                 if frag not in anchors:
                     errors.append(f"Ancre cible introuvable {href} dans {md.relative_to(ROOT)}")
 
-    # 7. Orphan page check against docs/SUMMARY.md (and verify no empty BB chapters in SUMMARY.md)
+    # 7. Orphan page check against docs/SUMMARY.md
     summary_text = (DOCS / "SUMMARY.md").read_text(encoding="utf-8")
     summary_links = set()
     for is_img, _label, href in link_re.findall(summary_text):
@@ -365,7 +380,6 @@ def main() -> int:
             p = (DOCS / unquote(href.split("#")[0])).resolve()
             summary_links.add(p)
 
-    # Check empty BBs are NOT listed with 13 chapters in SUMMARY.md
     for bb in catalog:
         if bb["availability"] == "À venir":
             for ch in CHAPTER_FILES:
@@ -386,11 +400,11 @@ def main() -> int:
         for o in orphans:
             errors.append(f"Page orpheline non prévue dans docs/SUMMARY.md : {o.relative_to(DOCS)}")
 
-    # 8. Git tracking checks for excluded sources
+    # 8. Git tracking checks for excluded files
     ls_files = subprocess.check_output(["git", "ls-files"], cwd=ROOT, text=True).splitlines()
     for tracked in ls_files:
-        if tracked.startswith("_sources/") or tracked == "PROMPT_TOGOSTACK_GitBook.md":
-            errors.append(f"Fichier sensible suivi dans Git : {tracked}")
+        if tracked.startswith("_sources/") or tracked in {"PROMPT_TOGOSTACK_GitBook.md", "Directive.md"}:
+            errors.append(f"Fichier local sensible suivi dans Git : {tracked}")
 
     if not (ROOT / "LICENSE.txt").is_file():
         errors.append("LICENSE.txt manquant à la racine")

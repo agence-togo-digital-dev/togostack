@@ -1,6 +1,6 @@
-# 8. Exigences transversales spécifiques — Identité et délégation
+# 8. Exigences transversales spécifiques : Identité et délégation
 
-`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
+`togostack-bb-identite` · Version 0.1.0 · État : Projet · Mise à jour : 26/11/2026
 
 Les exigences suivantes durcissent le socle pour cette brique ; aucune ne le remplace.
 

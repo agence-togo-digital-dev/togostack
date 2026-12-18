@@ -1,26 +1,36 @@
 # Protocoles MCP et A2A
 
-Exigences associées : `togostack-cfr-ia#IA-01`, `IA-02`, `IA-10`, `IA-13`
+`togostack-interoperabilite` · `togostack-cfr-ia` · État : `Projet` · Mise à jour : `18/12/2026`
 
 ## En bref
 
-La TOGOSTACK retient deux protocoles ouverts complémentaires : **MCP (*Model Context Protocol*)** pour l'appel des outils d'une brique par un agent IA, et **A2A (*Agent2Agent*)** pour l'échange entre agents IA. L'acte de publication (`H2`) désigne les versions applicables (et, le cas échéant, un protocole successeur) selon `IA-13`.
+Dans la TOGOSTACK, toute fonction ouverte aux agents IA passe par deux protocoles ouverts : MCP (*Model Context Protocol*) entre un agent IA et les outils d'une brique ou d'une application, et A2A (*Agent2Agent*) entre deux agents IA. Aucun de ces protocoles ne crée de voie de contournement par rapport aux interfaces ordinaires et aux vérifications de droits.
 
-## Connecteurs MCP par brique
+## Un connecteur MCP unique par brique
 
-- **Un connecteur unique par brique (`IA-01`)** : publié au catalogue pour couvrir les fonctions ouvertes aux agents IA.
-- **Description en français et classification des effets (`IA-02`)** : chaque outil déclare son objet, ses paramètres et son effet (`lecture`, `écriture` ou `action irréversible`).
-- **Fonctions fermées aux agents** : chaque spécification de brique liste explicitement en section 7 les opérations interdites aux agents IA (par exemple : création de comptes ou attribution de rôles dans [Identité et délégation](../building-blocks/identity/07-agent-interfaces.md), administration du [Médiateur d'échange](../building-blocks/information-mediator/07-agent-interfaces.md)).
-- **Autorisation et découverte des ressources** : d'après [Identité et délégation (§ 6 et § 7)](../building-blocks/identity/07-agent-interfaces.md), chaque connecteur MCP publie ses métadonnées de ressource protégée (`RFC 9728`) et désigne `togostack-bb-identite` comme serveur d'autorisation (`RFC 8707`).
+L'exigence `IA-01` du [Contrat natif IA](ai-native-contract.md) et la section 6 de l'[Architecture d'interopérabilité](../architecture/interoperability.md) fixent les règles communes d'exposition des outils aux agents IA.
 
-La conception industrielle des connecteurs relève de la brique [Concepteur d'agents et de serveurs MCP](../building-blocks/agent-builder/README.md).
+| Règle | Ce qu'elle impose | Référence |
+|---|---|---|
+| Connecteur unique | Chaque brique expose ses fonctions aux agents IA par un seul connecteur MCP, publié au catalogue et inscrit dans la troisième pièce de son dossier | `IA-01`, `INT-13` |
+| Dérivation depuis l'API | Le connecteur MCP appelle l'interface de programmation (API) REST de référence et n'ajoute ni règle métier ni droit propre | `B1`, `INT-13` |
+| Description et classification des effets | Chaque outil est décrit en français (objet, paramètres, retour) et classé en lecture, écriture ou action irréversible | `IA-02` |
+| Métadonnées d'autorisation | Le connecteur publie ses métadonnées de ressource protégée conformément à la norme RFC 9728 | `IA-01` |
+| Rejet des appels non authentifiés | Tout appel sans jeton valide est rejeté ; l'usage d'un compte de service technique pour agir au nom d'un usager est exclu | `IA-03`, `SEC-03` |
+| Maintien de l'interface ordinaire | Toute fonction offerte à un agent IA reste disponible à travers l'interface ordinaire utilisée par une personne | `IA-08` |
+| Liste des fonctions fermées | Chaque spécification de brique recense dans sa section 7 les fonctions interdites aux agents IA | Gabarit section 7 |
 
-## Cartes d'agents A2A
+## Coopération entre agents IA par A2A
 
-- **Publication signée (`IA-10`)** : toute brique qui héberge un agent IA publie sa carte d'agent A2A signée afin que d'autres agents IA puissent l'appeler de manière vérifiable.
-- **Pas de carte A2A sans agent hébergé** : une brique qui n'héberge aucun agent IA (comme `togostack-bb-identite` ou `togostack-bb-mediateur`) déclare `IA-10` sans objet.
-- **Recensement** : les cartes et périmètres sont enregistrés dans le [Registre des agents](../building-blocks/agent-registry/README.md).
+Lorsqu'une brique héberge un agent IA susceptible d'être sollicité par un autre agent IA, la coopération passe par une carte d'agent IA A2A (`IA-10`, `INT-15`, `INT-16`).
 
-## Routage vers les modèles
+| Exigence | Ce qu'elle impose | Référence |
+|---|---|---|
+| Carte signée et publiée | La carte d'agent IA A2A est publiée à un emplacement connu et signée par le détenteur de la brique, sauf pour les briques sans agent IA interne | `IA-10`, `INT-15` |
+| Inscription préalable au registre | Un agent IA externe ou interne n'est reconnu que s'il est inscrit au Registre des agents IA avec son propriétaire, son périmètre et ses outils | `AGT-01`, `INT-16` |
+| Enregistrement des tâches longues | Les appels déclenchant une tâche asynchrone renvoient un identifiant de tâche et respectent la conservation des droits du demandeur | `B3`, `Identité FR-28` |
+| Sous-agents IA encadrés | Un sous-agent IA lancé par un autre agent IA ne reçoit jamais plus de droits que l'agent IA qui le délègue et conserve l'intégralité de la chaîne de délégation | `AGT-03`, `Identité FR-17` |
 
-Tout appel à un modèle d'IA passe par la [Passerelle de modèles et d'outils](../building-blocks/ai-gateway/README.md) (`AGT-02`), garantissant le remplacement du modèle sans modification de l'agent (`AGT-06`).
+## Recensement des acteurs tiers
+
+Un agent IA exploité par une organisation tierce dans un espace de données sectoriel est inscrit au Registre des agents IA, rattaché à l'organisation habilitée et limité aux services et données ouverts à cet espace (`AGT-10`, `ESP-14`). Les deux versions de travail de référence ([Contrat natif IA](ai-native-contract.md) et [Architecture d'interopérabilité](../architecture/interoperability.md)) fixent l'acte de publication comme support des numéros de version retenus pour MCP et A2A (`IA-13`).

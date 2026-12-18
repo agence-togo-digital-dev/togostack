@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 8. Exigences transversales spécifiques — Paiements
+# 8. Exigences transversales spécifiques : Paiements
 
-`togostack-bb-paiement`
-
-## À venir
-
-Le chapitre **8. Exigences transversales spécifiques** de la brique **Paiements** (`togostack-bb-paiement`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 8. Exigences transversales spécifiques » de la brique Paiements (`togostack-bb-paiement`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

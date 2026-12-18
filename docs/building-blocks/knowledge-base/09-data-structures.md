@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 9. Structures de données — Base de connaissance fédérée
+# 9. Structures de données : Base de connaissance fédérée
 
-`togostack-bb-connaissance`
-
-## À venir
-
-Le chapitre **9. Structures de données** de la brique **Base de connaissance fédérée** (`togostack-bb-connaissance`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 9. Structures de données » de la brique Base de connaissance fédérée (`togostack-bb-connaissance`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

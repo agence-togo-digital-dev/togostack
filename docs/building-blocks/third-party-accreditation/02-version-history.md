@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 2. Historique des versions — Habilitation des tiers
+# 2. Historique des versions : Habilitation des tiers
 
-`togostack-bb-habilitation`
-
-## À venir
-
-Le chapitre **2. Historique des versions** de la brique **Habilitation des tiers** (`togostack-bb-habilitation`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 2. Historique des versions » de la brique Habilitation des tiers (`togostack-bb-habilitation`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

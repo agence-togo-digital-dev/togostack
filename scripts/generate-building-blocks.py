@@ -31,6 +31,9 @@ CHAPTERS = [
     ("13-tests-and-resources.md", "13. Tests et ressources"),
 ]
 
+# NOTE: B4 v0.2 standardises section 8 as 'Exigences transversales propres' and section 13 as 'Tests et autres ressources';
+# keeping chapter slugs/filenames stable while templates stay minimal (3 lines per Directive.md § 8).
+
 MARKER = "<!-- GENERATED:TEMPLATE -->"
 
 

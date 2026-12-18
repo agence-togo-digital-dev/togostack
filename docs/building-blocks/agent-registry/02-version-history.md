@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 2. Historique des versions — Registre des agents
+# 2. Historique des versions : Registre des agents IA
 
-`togostack-bb-registre`
-
-## À venir
-
-Le chapitre **2. Historique des versions** de la brique **Registre des agents** (`togostack-bb-registre`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 2. Historique des versions » de la brique Registre des agents IA (`togostack-bb-registre`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

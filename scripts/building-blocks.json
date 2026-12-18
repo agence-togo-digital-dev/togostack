@@ -321,14 +321,14 @@
   },
   {
     "group": "Intelligence artificielle",
-    "name": "Registre des agents",
+    "name": "Registre des agents IA",
     "id": "togostack-bb-registre",
     "slug": "agent-registry",
     "availability": "À venir",
     "a3_state": "Non renseigné",
     "version": "Non renseignée",
     "service_class": "À définir",
-    "ref_impl": "Candidat : cartes d'agent A2A (Catalogue v0.2)",
+    "ref_impl": "Candidat : cartes d'agent IA A2A",
     "govstack_name": "Aucun",
     "govstack_url": "",
     "govstack_note": "Brique propre à l'architecture native IA TOGOSTACK",
@@ -337,7 +337,7 @@
   },
   {
     "group": "Intelligence artificielle",
-    "name": "Concepteur d’agents et de serveurs MCP",
+    "name": "Concepteur d’agents IA et de serveurs MCP",
     "id": "togostack-bb-concepteur",
     "slug": "agent-builder",
     "availability": "À venir",
@@ -349,7 +349,7 @@
     "govstack_url": "",
     "govstack_note": "Brique propre à l'architecture native IA TOGOSTACK",
     "dependencies": ["togostack-bb-registre", "togostack-bb-passerelle", "togostack-bb-connaissance"],
-    "summary": "Fournit les ateliers de conception des agents IA et des connecteurs MCP permettant aux agents d'appeler les briques et applications métier."
+    "summary": "Fournit les ateliers de conception des agents IA et des connecteurs MCP permettant aux agents IA d'appeler les briques et applications métier."
   },
   {
     "group": "Intelligence artificielle",

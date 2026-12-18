@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 5. Exigences fonctionnelles — Archivage électronique
+# 5. Exigences fonctionnelles : Archivage électronique
 
-`togostack-bb-archivage`
-
-## À venir
-
-Le chapitre **5. Exigences fonctionnelles** de la brique **Archivage électronique** (`togostack-bb-archivage`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 5. Exigences fonctionnelles » de la brique Archivage électronique (`togostack-bb-archivage`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

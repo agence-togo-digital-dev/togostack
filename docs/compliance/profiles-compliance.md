@@ -1,18 +1,12 @@
-# Conformité des profils
+# Conformité des profils et de la résilience
 
-## En bref
+État : `Projet` · Mise à jour : `18/12/2026`
 
-La conformité d'une installation complète est vérifiée selon son profil de déploiement (`Hébergé`, `Standard`, `Confidentiel`, `Périphérie`) afin de prouver le cloisonnement, l'invariance des interfaces (`DEP-02`), la continuité hors connexion (`QUA-05`, `DEP-08`) et la non-fuite des données classifiées (`DEP-06`).
+Chaque administration choisit un profil de déploiement unique (`Hébergé`, `Standard`, `Confidentiel` ou `Périphérie`) tout en offrant strictement les mêmes interfaces aux usagers et aux autres systèmes (`P1`, `DEP-01`, `DEP-02`).
 
-## Essais de réception attestés (`B1 § 5`)
-
-| Profil | Scénario d'essai de réception proposé (`B1 § 5`) |
-|---|---|
-| **Hébergé** | Tenter de lire le dossier d'une autre commune avec un compte valide : aucune divulgation |
-| **Standard** | Couper la liaison centrale : consultation locale autorisée maintenue et échanges distants mis en attente |
-| **Confidentiel** | Vérifier qu'aucune donnée classifiée ne quitte le périmètre (journaux et appels de modèles inclus) |
-| **Périphérie** | Saisir hors connexion, interrompre la synchronisation puis reprendre : absence de perte, de conflit silencieux et de double effet |
-
-La suite automatisée `F3` et les critères de la variante embarquée (`DA-32`) restent **À venir**.
-
-![Suites de tests par profil F3 à venir](assets/coming-soon.svg)
+| Volet vérifié | Obligations principales | Références |
+|---|---|---|
+| Affectation du profil | Critères appliqués dans l'ordre (données classifiées, connectivité, moyens d'exploitation, résidence) ; les données classifiées Secret imposent le profil `Confidentiel` | `PRF-01`, `PRF-02`, `MOD-07` |
+| Cloisonnement et migration | Cloisonnement strict des instances partagées en profil `Hébergé` et portabilité des données, connaissances et agents IA lors d'un changement de profil | `REF-06`, `PRF-06`, `PRF-07`, `PRF-08` |
+| Architecture embarquée | Déclaration de variante embarquée par brique, écriture locale protégée contre les coupures, caches de droits bornés, chiffrement et démarrage sur image signée | `EMB-01` à `EMB-15` |
+| Classe de service et continuité | Classe `Critique`, `Importante` ou `Standard` déclarée dès la revue ; sauvegardes hors site chiffrées, tests de restauration et plan de continuité vérifié | `RES-01` à `RES-14`, `QUA-01` à `QUA-03` |

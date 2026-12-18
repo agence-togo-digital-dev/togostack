@@ -1,6 +1,6 @@
-# 7. Interfaces pour les agents IA — Identité et délégation
+# 7. Interfaces pour les agents IA : Identité et délégation
 
-`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
+`togostack-bb-identite` · Version 0.1.0 · État : Projet · Mise à jour : 26/11/2026
 
 La brique joue deux rôles vis-à-vis des agents : elle est le serveur d'autorisation de tous les connecteurs MCP de la stack, et elle expose elle-même un connecteur réduit à trois outils de lecture ou de retrait.
 

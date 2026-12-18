@@ -1,15 +1,15 @@
 # Conformité des briques
 
-## En bref
+État : `Projet` · Mise à jour : `18/12/2026`
 
-Toute exigence `Doit` d'une brique doit être reliée à au moins un test automatisé ou une preuve vérifiable dans la section 13 de son dossier (`B4 § 1.4`, `PRO-10`). Les tests automatisés sont livrés avec la brique et rejouables sans outil propriétaire (`QUA-08`).
+Une brique de la TOGOSTACK prouve sa conformité en satisfaisant ses exigences fonctionnelles, les exigences transversales dont elle hérite et le contrat natif IA, vérifiés par les tests publics publiés avec sa spécification.
 
-## État des suites de tests par brique
+| Condition de conformité | Règle applicable | Références |
+|---|---|---|
+| Dossier complet en sept pièces | Spécification, contrat d'interface, descripteur pour les agents IA, schémas de données, tests, implémentation de référence et guide d'intégration | `CAD-09`, `B4` |
+| Gabarit à treize sections | Respect strict de l'ordre des treize sections sans produit nommé hors de la section 12 | `CAD-08`, `ARC-06` |
+| Héritage transversal et contrat IA | Aucune répétition du corpus transversal ; seules les extensions ou remplacements autorisés sont inscrits à la section 8 ; aucune exigence intangible affaiblie | `CAD-04`, `CAD-05`, `CAD-06` |
+| Preuve par les tests | Chaque exigence obligatoire de niveau `DOIT` ou `NE DOIT PAS` est reliée à au moins un test ou une preuve vérifiable avant le passage à l'état `Candidate` | `PRO-10`, `CAD-12` |
+| Désignation d'une implémentation de référence | Mesure documentée de couverture exigence par exigence sur banc d'essai ou dans la pièce 6 du dossier de brique | `EXI-03`, `REF-07`, `GOV-12` |
 
-- **[Identité et délégation](../building-blocks/identity/13-tests-and-resources.md)** (`togostack-bb-identite`) : 6 familles de tests (`Contrat`, `Délégation`, `Refus`, `Résilience`, `Preuve`, `Cycle de vie`) et 12 tests décisifs (`T-01` à `T-12`) documentés.
-- **[Médiateur d'échange](../building-blocks/information-mediator/13-tests-and-resources.md)** (`togostack-bb-mediateur`) : plan de 18 tests (`T-01` à `T-18`) documenté (profil événementiel évalué séparément ; aucun test encore exécuté).
-- **21 autres briques** : sections 13 préparées sur disque (`À venir`).
-
-Les suites de tests exécutables  et l'outil de lancement (`F4`) restent **À venir**.
-
-![Suites de tests exécutables F2 à venir](assets/coming-soon.svg)
+Les deux premières spécifications de briques publiées en version de projet (`Identité et délégation` et `Médiateur d'échange`) disposent déjà de leurs jeux de tests documentés, détaillés dans les [Spécifications des tests](test-specifications.md).

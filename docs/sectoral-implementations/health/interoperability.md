@@ -1,12 +1,10 @@
-# Interopérabilité — Santé
+# Interopérabilité : Santé
 
-## Points d'échange et accès des formations sanitaires (`Catalogue v0.2`, `DA-02`)
+Les formations sanitaires publiques et les acteurs privés se raccordent au médiateur d'échange selon leurs voies d'accès respectives.
 
-- **Acteurs publics et privés** : les logiciels hospitaliers publics et privés se raccordent au [Médiateur d'échange](../../building-blocks/information-mediator/README.md) (`RSIA`) ; les acteurs privés passent obligatoirement par le **point d'accès des tiers** sur réseau dédié (`VPN` ou `SD-WAN`) avec authentification `TLS` mutuelle (`ARC-04`, `ARC-11`, `DA-02`), après habilitation par [Habilitation des tiers](../../building-blocks/third-party-accreditation/README.md).
-- **Constat de l'existant** : l'échange au format `FHIR` n'est encore attesté pour aucun des systèmes recensés (`DHIS2`, dossier patient pilote, SIH de 5 hôpitaux).
-
-Les conventions détaillées d'interopérabilité sectorielle restent **À venir**.
-
-![Spécification détaillée en préparation](assets/coming-soon.svg)
+| Volet | Règle d'interopérabilité |
+|---|---|
+| Raccordement au médiateur et point d'accès des tiers | Les établissements publics échangent via le [Médiateur d'échange](../../building-blocks/information-mediator/README.md) ; les cliniques, laboratoires, pharmacies et éditeurs privés passent par le point d'accès des tiers sur réseau dédié (`VPN` ou `SD-WAN`) avec authentification `TLS` mutuelle après habilitation (`DA-02`, `ESP-10`). |
+| État des systèmes recensés | L'échange au format `FHIR` n'est établi pour aucun des systèmes recensés à ce jour (`DHIS2`, dossier patient en pilote, système d'information hospitalier de cinq hôpitaux) ; chaque logiciel raccordé devra réussir les tests de conformité FHIR (`ESP-12`). |
 
 [Retour à l'extension Santé](README.md)

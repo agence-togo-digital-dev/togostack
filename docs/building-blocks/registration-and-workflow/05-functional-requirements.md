@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 5. Exigences fonctionnelles — Guichet et workflow
+# 5. Exigences fonctionnelles : Guichet et workflow
 
-`togostack-bb-guichet`
-
-## À venir
-
-Le chapitre **5. Exigences fonctionnelles** de la brique **Guichet et workflow** (`togostack-bb-guichet`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 5. Exigences fonctionnelles » de la brique Guichet et workflow (`togostack-bb-guichet`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

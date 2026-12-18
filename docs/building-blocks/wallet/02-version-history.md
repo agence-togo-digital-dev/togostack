@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 2. Historique des versions — Portefeuille et attestations vérifiables
+# 2. Historique des versions : Portefeuille et attestations vérifiables
 
-`togostack-bb-portefeuille`
-
-## À venir
-
-Le chapitre **2. Historique des versions** de la brique **Portefeuille et attestations vérifiables** (`togostack-bb-portefeuille`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 2. Historique des versions » de la brique Portefeuille et attestations vérifiables (`togostack-bb-portefeuille`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

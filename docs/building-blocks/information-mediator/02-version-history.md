@@ -1,8 +1,8 @@
-# 2. Historique des versions — Médiateur d’échange
+# 2. Historique des versions : Médiateur d'échange
 
-`togostack-bb-mediateur` · Version 0.1.0 · Statut : Projet
+`togostack-bb-mediateur` · Version 0.1.0 · État : Projet · Mise à jour : 12/12/2026
 
-| Version | Date | Modification | Statut |
+| Version | Date | Modification | État |
 |---|---|---|---|
 | 0.1.0 | 12/12/2026 | Première spécification nationale ; alignement Information Mediator 1.1.1 et extensions togolaises | Projet |
 

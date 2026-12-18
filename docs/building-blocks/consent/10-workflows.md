@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 10. Enchaînements — Consentement
+# 10. Enchaînements : Consentement
 
-`togostack-bb-consentement`
-
-## À venir
-
-Le chapitre **10. Enchaînements** de la brique **Consentement** (`togostack-bb-consentement`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 10. Enchaînements » de la brique Consentement (`togostack-bb-consentement`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

@@ -17,14 +17,14 @@
 
 ## 02. Architecture
 
-* [Architecture — Introduction](architecture/README.md)
+* [Architecture : introduction](architecture/README.md)
 * [Architecture de référence](architecture/reference-architecture.md)
 * [Architecture d'interopérabilité](architecture/interoperability.md)
 * [Cadre de spécification](architecture/specification-framework.md)
 * [Exigences transversales](architecture/cross-cutting-requirements.md)
 * [Profils de déploiement et architecture embarquée](architecture/deployment-profiles.md)
-* [Architecture des données](architecture/data-architecture.md)
-* [Résilience et exploitation](architecture/resilience-and-operations.md)
+* [Modèle commun de données et de connaissance](architecture/data-architecture.md)
+* [Résilience, exploitation et support](architecture/resilience-and-operations.md)
 * [Références externes GovStack et Cloud souverain](architecture/govstack-references.md)
 
 ## 03. Briques
@@ -51,7 +51,7 @@
   * [Signature électronique](building-blocks/electronic-signature/README.md)
   * [Portefeuille et attestations vérifiables](building-blocks/wallet/README.md)
 * Interopérabilité et échanges
-  * [Médiateur d’échange](building-blocks/information-mediator/README.md)
+  * [Médiateur d'échange](building-blocks/information-mediator/README.md)
     * [1. Description](building-blocks/information-mediator/01-description.md)
     * [2. Historique des versions](building-blocks/information-mediator/02-version-history.md)
     * [3. Terminologie](building-blocks/information-mediator/03-terminology.md)
@@ -80,23 +80,23 @@
   * [Information géographique](building-blocks/gis/README.md)
 * Intelligence artificielle
   * [Base de connaissance fédérée](building-blocks/knowledge-base/README.md)
-  * [Passerelle de modèles et d’outils](building-blocks/ai-gateway/README.md)
-  * [Registre des agents](building-blocks/agent-registry/README.md)
-  * [Concepteur d’agents et de serveurs MCP](building-blocks/agent-builder/README.md)
-  * [Observabilité et sûreté de l’IA](building-blocks/ai-observability/README.md)
+  * [Passerelle de modèles et d'outils](building-blocks/ai-gateway/README.md)
+  * [Registre des agents IA](building-blocks/agent-registry/README.md)
+  * [Concepteur d'agents IA et de serveurs MCP](building-blocks/agent-builder/README.md)
+  * [Observabilité et sûreté de l'IA](building-blocks/ai-observability/README.md)
 
-## 04. IA native
+## 04. Natif IA
 
-* [IA native — Principes](ai-native/README.md)
+* [Natif IA : principes](ai-native/README.md)
 * [Contrat natif IA](ai-native/ai-native-contract.md)
 * [Protocoles MCP et A2A](ai-native/protocols-mcp-a2a.md)
 * [Gestion du contexte, délégation et contrôle des actions](ai-native/context-and-delegation.md)
-* [Supervision humaine, sécurité et sûreté de l'IA](ai-native/human-oversight-and-safety.md)
+* [Sécurité, sûreté et supervision humaine de l'IA](ai-native/human-oversight-and-safety.md)
 * [Observabilité, traçabilité et évaluation](ai-native/observability-and-evaluation.md)
 
 ## 05. Patrons de services
 
-* [Patrons de services](service-patterns/README.md)
+* [Patrons de service et d'interface](service-patterns/README.md)
 * [Principes de conception, accessibilité et inclusion](service-patterns/design-principles.md)
 * [Parcours types de l'usager](service-patterns/user-journeys.md)
 * [Interfaces conversationnelles](service-patterns/conversational-interfaces.md)
@@ -147,7 +147,7 @@
 
 ## 08. Conformité
 
-* [Conformité — Présentation](compliance/README.md)
+* [Conformité : présentation](compliance/README.md)
 * [Cadre et niveaux de conformité](compliance/framework-and-levels.md)
 * [Conformité des briques](compliance/building-blocks-compliance.md)
 * [Conformité des profils](compliance/profiles-compliance.md)

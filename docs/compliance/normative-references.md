@@ -1,30 +1,37 @@
 # Références normatives
 
+État : `Projet` · Mise à jour : `18/12/2026`
+
 ## Cadre légal et réglementaire togolais cité
 
 | Référence | Objet | Exigences associées | Réserve de lecture |
 |---|---|---|---|
-| **Loi n° 2018-026 du 7 décembre 2018** | Cybersécurité et lutte contre la cybercriminalité | Thème `SEC` | Rapprochement article par article à réaliser avec l'ANCy et les juristes |
-| **Loi n° 2019-014 du 29 octobre 2019** | Protection des données à caractère personnel | `DAT-08`, `DAT-12`, `DAT-13` | Rapprochement article par article à réaliser avec l'IPDCP et les juristes |
+| Loi n° 2018-026 du 7 décembre 2018 | Cybersécurité et lutte contre la cybercriminalité | Thème `SEC` (`B5`) | Rapprochement article par article à conduire avec l'ANCy et les juristes |
+| Loi n° 2019-014 du 29 octobre 2019 | Protection des données à caractère personnel | `DAT-08`, `DAT-12`, `DAT-13` (`B5`), `B10`, `B13` | Rapprochement article par article à conduire avec l'IPDCP et les juristes |
 
-## Normes techniques ouvertes citées dans les spécifications
+## Normes techniques ouvertes citées
 
-| Norme / Standard | Usage dans la TOGOSTACK | Spécification(s) |
+| Norme ou standard | Usage dans la TOGOSTACK | Références |
 |---|---|---|
-| **OpenAPI 3.0+** | Description des interfaces de service | `ARC-01`, `Médiateur FR-07` |
-| **ISO 8601** (temps universel) & **UTF-8** | Formats communs de dates et d'encodage | `ARC-08` |
-| **OAuth 2.0** (`RFC 6749`, `RFC 9700`) & **OpenID Connect** (`RFC 8414`, JWKS) | Authentification fédérée, PKCE obligatoire, découverte, fin de session | `SEC-02`, `Identité § 6` |
-| **OAuth 2.0 Token Exchange (`RFC 8693`)** | Délivrance de jetons délégués et chaîne `act` | `Identité FR-13` à `FR-17`, `§ 6` |
-| **RFC 9449 (`DPoP`)**, **RFC 8705 (`mTLS`)**, **RFC 7800 (`cnf`)** | Liaison de jeton à une clé ou un certificat client | `IA-12`, `Identité FR-09`, `FR-29` |
-| **RFC 8707**, **RFC 9728**, **RFC 7662**, **RFC 7009** | Indicateurs de ressource, métadonnées MCP, introspection, révocation | `Identité § 6`, `§ 7` |
-| **MCP** (*Model Context Protocol*) & **A2A** (*Agent2Agent*) | Connecteurs d'outils et cartes d'agents IA (versions fixées par l'acte `H2`) | `IA-01`, `IA-10`, `IA-13` |
-| **WCAG 2.1 (niveau AA)** | Accessibilité des interfaces usager | `QUA-09` |
-| **HL7 FHIR** (version R4/R5 ouverte en `DA-31`) | Format d'échange imposé pour l'extension Santé (`DA-01`) | `DA-01`, `DA-31`, `Catalogue J2` |
-| **OpenTelemetry** (*candidat `DA-28`*) | Format commun de traces et d'observabilité (à trancher) | `QUA-06`, `IA-05`, `DA-28` |
+| OpenAPI 3.0+ | Description des interfaces de programmation REST | `ARC-01`, `INT-01`, `Médiateur FR-07` |
+| RFC 9457 (*Problem Details*) | Format commun d'erreur HTTP | `INT-03` |
+| W3C Trace Context et CloudEvents | Corrélation de bout en bout et publication asynchrone d'événements | `ARC-13`, `INT-04`, `B3` |
+| OpenTelemetry | Format commun candidat des traces et de l'observabilité | `QUA-06`, `IA-05`, `RES-08`, `DA-28` |
+| ISO 8601 (UTC) et UTF-8 | Format commun des dates et encodage des caractères | `ARC-08`, `B10` |
+| ISO 3166, ISO 639, ISO 4217 et WGS 84 | Nomenclatures communes (pays, langues, devises) et coordonnées géographiques | `B10` |
+| DCAT, Dublin Core et SKOS | Métadonnées des données et documents, et publication de la taxonomie nationale | `B10` |
+| OAuth 2.0 (`RFC 6749`, `RFC 9700`) et OpenID Connect (`RFC 8414`, JWKS) | Authentification fédérée, PKCE obligatoire, découverte, fin de session | `SEC-02`, `Identité § 6` |
+| OAuth 2.0 Token Exchange (`RFC 8693`) et Resource Indicators (`RFC 8707`) | Délivrance de jetons délégués et chaîne de délégation (`act`) | `INT-12`, `Identité FR-13` à `FR-17` |
+| `RFC 9449` (DPoP), `RFC 8705` (mTLS), `RFC 7800` (`cnf`), `RFC 9728`, `RFC 7662`, `RFC 7009` | Preuve de possession, métadonnées MCP, introspection et révocation | `IA-01`, `IA-12`, `Identité § 6` et `§ 7` |
+| MCP (*Model Context Protocol*) et A2A (*Agent2Agent*) | Connecteurs d'outils et cartes signées d'agents IA (versions arrêtées par l'acte de publication) | `IA-01`, `IA-10`, `IA-13`, `INT-13` à `INT-16` |
+| WCAG 2.1 (niveau AA) | Accessibilité des interfaces destinées aux usagers | `QUA-09`, `B11` |
+| HL7 FHIR | Format d'échange imposé à l'extension Santé (version R4 ou R5 ouverte en `DA-31`) | `DA-01`, `DA-31`, `B13` |
 
 ## Références méthodologiques GovStack
 
-- GovStack Specifications : <https://specs.govstack.global/>
-- GovStack Information Mediator (alignement `1.1.1`) : <https://specs.govstack.global/information-mediator>
-- GovStack Identity : <https://specs.govstack.global/identity>
-- GovStack Specification Model & Template : <https://specs.govstack.global/architecture/5-specification-framework/5.4-specification-template>
+| Référence | Lien |
+|---|---|
+| GovStack Specifications | <https://specs.govstack.global/> |
+| GovStack Information Mediator | <https://specs.govstack.global/information-mediator> |
+| GovStack Identity | <https://specs.govstack.global/identity> |
+| GovStack Specification Model & Template | <https://specs.govstack.global/architecture/5-specification-framework/5.4-specification-template> |

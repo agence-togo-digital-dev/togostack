@@ -1,16 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
 # Lac et produits de données
 
-![Spécification en préparation](../assets/coming-soon.svg)
-
-## À venir
-
-La spécification de la brique **Lac et produits de données** (`togostack-bb-donnees`) sera disponible sur cette page.
-
-| Rubrique | Valeur |
-|---|---|
-| Identifiant | `togostack-bb-donnees` |
-| Groupe fonctionnel | Données et décisionnel |
-| Équivalent GovStack | Aucun |
+La spécification de la brique Lac et produits de données (`togostack-bb-donnees`, groupe Données et décisionnel) décrira ses fonctions clés, ses exigences, ses interfaces et ses variantes de déploiement (équivalent GovStack : Aucun).
 
 [Consulter le catalogue des briques](../README.md)

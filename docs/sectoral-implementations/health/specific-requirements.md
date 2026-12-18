@@ -1,9 +1,5 @@
-# Exigences spécifiques — Santé
+# Exigences spécifiques : Santé
 
-![Spécification en préparation](assets/coming-soon.svg)
-
-## À venir
-
-Les exigences normatives propres à l'extension Santé (et le relevé des éventuels durcissements ou compléments à `togostack-cfr` au titre de `PRO-25`) seront publiées ici après rédaction par le groupe de travail sectoriel sous la conduite du ministère chargé de la Santé.
+Cette page rassemblera les exigences propres à l'extension santé qui durcissent ou complètent le socle sans assouplir aucune exigence intangible (`ESP-02`).
 
 [Retour à l'extension Santé](README.md)

@@ -1,9 +1,5 @@
-# Sécurité et confidentialité — Agriculture
+# Sécurité et confidentialité : Agriculture
 
-![Spécification en préparation](assets/coming-soon.svg)
-
-## À venir
-
-Les exigences sectorielles de sécurité et de protection des données personnelles agricoles (conformément à `togostack-cfr`) seront disponibles sur cette page.
+Cette page précisera les mesures de sécurité, de chiffrement et de protection des données des exploitants.
 
 [Retour à l'extension Agriculture](README.md)

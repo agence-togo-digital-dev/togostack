@@ -1,27 +1,31 @@
 # Cadre et niveaux de conformité
 
-## Niveaux et catégories proposés
+État : `Projet` · Mise à jour : `18/12/2026`
 
-GovStack évalue trois catégories (déploiement, exigences, interfaces) à deux seuils (50 % et 90 %). Le cadre de conformité propose d'ajouter une **quatrième catégorie pour le contrat natif IA** et de retenir deux niveaux :
+## Niveaux de conformité proposés
+
+La TOGOSTACK reprend les trois catégories d'évaluation de GovStack (déploiement, exigences et interfaces) auxquelles s'ajoute une quatrième catégorie pour le contrat natif IA, autour de deux niveaux de conformité :
 
 | Niveau proposé | Critère proposé |
 |---|---|
-| **Compatible** | Seuil intermédiaire de couverture (modèle GovStack : 50 % des exigences) |
-| **Conforme** | Seuil complet (90 %) avec **100 % des exigences classées `Doit` respectées** |
+| Compatible | Seuil intermédiaire de couverture (50 % des exigences selon le modèle GovStack) |
+| Conforme | Seuil complet (90 %) avec respect intégral des exigences de niveau `DOIT` et `NE DOIT PAS` |
 
-Les spécifications détaillées de `F1` (durée de validité, barèmes définitifs), `F5`, `F6`, `F7`, `F8` et `F11` restent **À venir**.
+## Vagues d'application sur l'existant
 
-## Vagues d'application sur l'existant (`B4 § 1.2`, `DA-18`)
+Tout système nouveau respecte l'ensemble des exigences obligatoires dès sa mise en service (`B4`, `DA-18`). Pour un système déjà en production, la mise en conformité suit une trajectoire encadrée par la politique de mise en conformité de l'existant (`EXI-04`), selon trois vagues comptées à partir de la date d'effet de l'acte de publication (`PRO-20`) :
 
-- **Nouveau système** : respecte toutes les exigences `Doit` dès sa mise en service.
-- **Système déjà en production** : mise en conformité selon une trajectoire (`F11`, `EXI-04`) par vagues comptées depuis la date d'effet de l'acte de publication (`PRO-20`) :
-  - **`V0`** : dès la publication (`SEC` hors `SEC-06`/`SEC-13`, et contrat natif IA `IA`/`AGT`).
-  - **`V1`** : 12 mois après (`ARC`, `DAT`, `QUA`, plus `SEC-06` et `SEC-13`).
-  - **`V2`** : 24 mois après (`DEP`, plus exceptions `ARC-12/13`, `DAT-02/03/05/11/14`, `QUA-05/08`).
+| Vague | Délai après publication | Exigences rattachées par défaut |
+|---|---|---|
+| `V0` | Dès la publication | Exigences `SEC` (sauf `SEC-06` et `SEC-13`) et contrat natif IA (`IA-01` à `IA-13`, `AGT-01` à `AGT-14`) |
+| `V1` | 12 mois après | Exigences `ARC`, `DAT`, `QUA`, ainsi que `SEC-06` et `SEC-13` |
+| `V2` | 24 mois après | Exigences `DEP`, ainsi que `ARC-12`, `ARC-13`, `DAT-02`, `DAT-03`, `DAT-05`, `DAT-11`, `DAT-14`, `QUA-05` et `QUA-08` |
 
-## Avis conformes, dérogations et indépendance (`A2`)
+## Avis conformes, dérogations et indépendance
 
-- Pour tout projet d'une administration, l'avis conforme et les dérogations sont instruits par la cellule de conformité et signés par le régulateur (`GOV-03`, `GOV-09`).
-- Pour un projet porté par l'ATD, l'avis ou la dérogation est arrêté collégialement par le comité d'architecture sans vote des membres de l'ATD et publié avec ses motifs (`GOV-15` à `GOV-17`).
-
-![Procédures détaillées F1 à F11 à venir](assets/coming-soon.svg)
+| Mécanisme | Règle de gouvernance | Références |
+|---|---|---|
+| Revue d'architecture | Tout nouveau projet numérique de l'ATD passe une revue d'architecture avant le lancement de son marché | `REF-09` |
+| Avis conforme des administrations | Instruit par la cellule de conformité (distincte des équipes de projet) et signé par le régulateur | `GOV-03`, `GOV-09` |
+| Projets portés par l'ATD | Même procédure, mêmes pièces et mêmes tests ; l'avis ou la dérogation est arrêté par le comité d'architecture sans vote des membres de l'ATD et publié avec ses motifs | `GOV-15`, `GOV-16`, `GOV-17` |
+| Dérogation à une exigence | Autorisation écrite et limitée dans le temps montrant que le principe directeur dont découle l'exigence reste respecté par un autre moyen | `PRI-03` |

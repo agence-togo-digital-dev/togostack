@@ -1,14 +1,11 @@
 # Spécifications des tests
 
-## En bref
+État : `Projet` · Mise à jour : `18/12/2026`
 
-Toute brique doit être livrée avec ses tests automatisés, rejouables sans outil propriétaire (`QUA-08`), couvrant l'ensemble des exigences `Doit` vérifiées par test (`B4 § 1.4`, `PRO-10`). Aucun test automatisé n'a encore été exécuté à ce stade.
+Toute brique est livrée avec sa suite de tests automatisés publique et rejouable sans outil propriétaire (`QUA-08`), couvrant l'ensemble des exigences `DOIT` et `NE DOIT PAS` vérifiées par test (`CAD-12`, `PRO-10`).
 
-## Plans de tests disponibles
-
-- **[Identité et délégation — Section 13](../building-blocks/identity/13-tests-and-resources.md)** (`togostack-bb-identite` `v0.1`) : 6 familles de tests (`Contrat`, `Délégation`, `Refus`, `Résilience`, `Preuve`, `Cycle de vie`) et 12 scénarios décisifs (`T-01` à `T-12`).
-- **[Médiateur d'échange — Section 13](../building-blocks/information-mediator/13-tests-and-resources.md)** (`togostack-bb-mediateur` `v0.1.0`) : 18 scénarios (`T-01` à `T-18`) couvrant `FR-01` à `FR-40` et `CR-01` à `CR-06` (profil événementiel évalué séparément).
-
-L'application de test (`F4`) et les suites automatisées des 21 autres briques restent **À venir**.
-
-![Outil de test et suites automatisées F4 à venir](assets/coming-soon.svg)
+| Brique ou domaine | Suite de tests documentée | Couverture |
+|---|---|---|
+| [Identité et délégation](../building-blocks/identity/13-tests-and-resources.md) | 6 familles (`Contrat`, `Délégation`, `Refus`, `Résilience`, `Preuve`, `Cycle de vie`) et 12 scénarios (`T-01` à `T-12`) | `togostack-bb-identite` (`0.1.0`) |
+| [Médiateur d'échange](../building-blocks/information-mediator/13-tests-and-resources.md) | 18 scénarios (`T-01` à `T-18`) couvrant `FR-01` à `FR-40` et `CR-01` à `CR-06` | `togostack-bb-mediateur` (`0.1.0`) |
+| Outillage de test et 21 autres briques | Application de test automatisée et plans de tests par brique | `À venir` |

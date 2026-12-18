@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 1. Description — Autorisations fines
+# 1. Description : Autorisations fines
 
-`togostack-bb-autorisations`
-
-## À venir
-
-Le chapitre **1. Description** de la brique **Autorisations fines** (`togostack-bb-autorisations`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 1. Description » de la brique Autorisations fines (`togostack-bb-autorisations`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

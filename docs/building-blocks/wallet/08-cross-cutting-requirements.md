@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 8. Exigences transversales spécifiques — Portefeuille et attestations vérifiables
+# 8. Exigences transversales spécifiques : Portefeuille et attestations vérifiables
 
-`togostack-bb-portefeuille`
-
-## À venir
-
-Le chapitre **8. Exigences transversales spécifiques** de la brique **Portefeuille et attestations vérifiables** (`togostack-bb-portefeuille`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 8. Exigences transversales spécifiques » de la brique Portefeuille et attestations vérifiables (`togostack-bb-portefeuille`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

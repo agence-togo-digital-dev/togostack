@@ -1,9 +1,5 @@
-# Tests et conformité — Agriculture
+# Tests et conformité : Agriculture
 
-![Spécification en préparation](assets/coming-soon.svg)
-
-## À venir
-
-Les critères de conformité et suites de tests propres à l'extension Agriculture seront disponibles sur cette page.
+Cette page présentera les suites de tests de conformité et les critères de certification des logiciels agricoles.
 
 [Retour à l'extension Agriculture](README.md)

@@ -1,16 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
 # Guichet et workflow
 
-![Spécification en préparation](../assets/coming-soon.svg)
-
-## À venir
-
-La spécification de la brique **Guichet et workflow** (`togostack-bb-guichet`) sera disponible sur cette page.
-
-| Rubrique | Valeur |
-|---|---|
-| Identifiant | `togostack-bb-guichet` |
-| Groupe fonctionnel | Services numériques |
-| Équivalent GovStack | [Registration & Workflow (avec Scheduler rattaché)](https://specs.govstack.global/workflow) |
+La spécification de la brique Guichet et workflow (`togostack-bb-guichet`, groupe Services numériques) décrira ses fonctions clés, ses exigences, ses interfaces et ses variantes de déploiement (équivalent GovStack : [Registration & Workflow (avec Scheduler rattaché)](https://specs.govstack.global/workflow)).
 
 [Consulter le catalogue des briques](../README.md)

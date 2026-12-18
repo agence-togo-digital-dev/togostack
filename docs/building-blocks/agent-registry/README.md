@@ -1,16 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# Registre des agents
+# Registre des agents IA
 
-![Spécification en préparation](../assets/coming-soon.svg)
-
-## À venir
-
-La spécification de la brique **Registre des agents** (`togostack-bb-registre`) sera disponible sur cette page.
-
-| Rubrique | Valeur |
-|---|---|
-| Identifiant | `togostack-bb-registre` |
-| Groupe fonctionnel | Intelligence artificielle |
-| Équivalent GovStack | Aucun |
+La spécification de la brique Registre des agents IA (`togostack-bb-registre`, groupe Intelligence artificielle) décrira ses fonctions clés, ses exigences, ses interfaces et ses variantes de déploiement (équivalent GovStack : Aucun).
 
 [Consulter le catalogue des briques](../README.md)

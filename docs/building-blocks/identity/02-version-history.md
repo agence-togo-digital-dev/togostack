@@ -1,6 +1,6 @@
-# 2. Historique des versions — Identité et délégation
+# 2. Historique des versions : Identité et délégation
 
-`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
+`togostack-bb-identite` · Version 0.1.0 · État : Projet · Mise à jour : 26/11/2026
 
 | Version | Contributeurs | Commentaire |
 |---|---|---|

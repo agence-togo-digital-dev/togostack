@@ -1,9 +1,5 @@
-# Architecture sectorielle — Agriculture
+# Architecture sectorielle : Agriculture
 
-![Spécification en préparation](assets/coming-soon.svg)
-
-## À venir
-
-L'architecture sectorielle de l'espace Agriculture (assemblage des briques du socle et variante embarquée pour les zones rurales) sera rédigée avec le ministère chef de file.
+Cette page décrira l'architecture de l'espace de données agricoles (`togostack-ext-agriculture`) et ses composants communs.
 
 [Retour à l'extension Agriculture](README.md)

@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 13. Tests et ressources — Messagerie et notifications
+# 13. Tests et ressources : Messagerie et notifications
 
-`togostack-bb-messagerie`
-
-## À venir
-
-Le chapitre **13. Tests et ressources** de la brique **Messagerie et notifications** (`togostack-bb-messagerie`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 13. Tests et ressources » de la brique Messagerie et notifications (`togostack-bb-messagerie`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

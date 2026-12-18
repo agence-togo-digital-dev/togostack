@@ -1,16 +1,14 @@
 # Cas d'usage de référence
 
-## En bref
-
-Les cas d'usage de référence montrent comment plusieurs briques TOGOSTACK se combinent pour rendre un service public réel, avec une validation humaine explicite aux étapes sensibles et l'application du contrat natif IA.
+Les cas d'usage de référence montrent comment plusieurs briques TOGOSTACK se combinent pour rendre un service public réel, avec validation humaine aux étapes irréversibles et application du contrat natif IA.
 
 ## Méthode et gabarit commun
 
-La [méthode de description des cas d'usage](method-and-template.md) s'appuie sur un gabarit commun en douze parties : description, contexte, acteurs, parcours, briques mobilisées, architecture, séquences, données échangées, exigences applicables, exceptions, critères de conformité et ressources.
+La [méthode de description des cas d'usage](method-and-template.md) suit un gabarit commun en douze parties : description, contexte, acteurs, parcours, briques mobilisées, architecture, séquences, données échangées, exigences applicables, exceptions, critères de conformité et ressources.
 
 ## Les six cas d'usage de référence
 
-| Identifiant | Cas d'usage | Briques mobilisées | Statut |
+| Identifiant | Cas d'usage | Briques mobilisées | État |
 |---|---|---|---|
 | `togostack-uc-courrier` | [Courrier administratif assisté](assisted-administrative-mail.md) | Bureau de travail, Backend métier, Base de connaissance, Signature | `À venir` |
 | `togostack-uc-guichet` | [Démarche d'un citoyen au guichet](citizen-desk-request.md) | Identité, Guichet et workflow, Médiateur, Signature, Paiements, Messagerie | `À venir` |

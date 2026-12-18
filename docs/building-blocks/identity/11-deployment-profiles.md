@@ -1,6 +1,6 @@
-# 11. Variantes par profil de déploiement — Identité et délégation
+# 11. Variantes par profil de déploiement : Identité et délégation
 
-`togostack-bb-identite` · Version 0.1.0 · Statut : Projet
+`togostack-bb-identite` · Version 0.1.0 · État : Projet · Mise à jour : 26/11/2026
 
 Les interfaces sont les mêmes partout ; ce qui change, c'est l'endroit où l'authentification a lieu quand le réseau manque.
 

@@ -1,4 +1,4 @@
-# Table des matières — 01. Vue d'ensemble
+# Table des matières
 
 * [Présentation, objet et périmètre](README.md)
 * [Principes directeurs](guiding-principles.md)

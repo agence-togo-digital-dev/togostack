@@ -1,4 +1,4 @@
-# Table des matières — 07. Implémentations sectorielles
+# Table des matières
 
 * [Implémentations sectorielles](README.md)
 * [Principes d'extension sectorielle](extension-principles.md)

@@ -1,127 +1,165 @@
 # Exigences transversales
 
-`togostack-cfr` · Version 0.1.0 · Statut : Projet
+`togostack-cfr` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
 
 ## En bref
 
-Les exigences transversales s'appliquent à toute brique de la TOGOSTACK, en cinq thèmes : architecture (`ARC`), sécurité (`SEC`), données (`DAT`), qualité (`QUA`) et déploiement (`DEP`). Une brique ne répète pas ces exigences ; elle n'inscrit en section 8 que ce qu'elle étend ou remplace.
+Les exigences transversales s'appliquent à toute brique de la TOGOSTACK, quelle que soit sa fonction. Une brique en hérite automatiquement : sa spécification ne les répète pas, elle ne mentionne que ce qui les étend ou les remplace.
 
-La colonne « Origine » renvoie aux principes (`P`), règles communes (`R`) ou sections (`§`) du cadre de référence, ou indique `Nouveau` pour une proposition complémentaire.
+Elles sont 66, réparties en cinq thèmes.
 
-## 1. Architecture et interfaces (`ARC-01` à `ARC-13`)
+| Thème | Exigences | Ce qu'il couvre |
+|---|---|---|
+| Architecture et interfaces (ARC) | 13 | Des interfaces publiées, indépendantes du produit, pour que la brique reste remplaçable |
+| Sécurité et identité (SEC) | 15 | Une identité gérée par une brique commune, et des droits vérifiés à chaque appel |
+| Données et connaissance (DAT) | 16 | Chaque donnée a un propriétaire, un classement et un seul lieu de référence |
+| Qualité, résilience et exploitation (QUA) | 14 | Une panne du niveau central ralentit une administration sans l'arrêter ; aucune démarche ne dépend d'un agent IA seul |
+| Déploiement et profils (DEP) | 8 | Une brique offre les mêmes interfaces dans les quatre profils de déploiement |
 
-Une brique se définit par ses interfaces, pas par son produit : c'est ce qui la rend remplaçable.
+Elles transposent en obligations vérifiables les principes directeurs (B2) et les obligations de deux lois : la loi n° 2018-026 du 7 décembre 2018 sur la cybersécurité et la lutte contre la cybercriminalité, et la loi n° 2019-014 du 29 octobre 2019 relative à la protection des données à caractère personnel. Les exigences propres aux agents IA forment le contrat natif IA (B6).
 
-| Réf. | Niveau | Exigence | Vérification | Origine |
-|---|---|---|---|---|
-| `ARC-01` | Doit | La brique expose toutes ses fonctions par une API décrite au format OpenAPI, version 3 ou supérieure, ou par renvoi à une norme publique qui la définit | Test | Nouveau |
-| `ARC-02` | Doit | La brique n'accède jamais directement à la base de données d'une autre brique ; elle passe par ses interfaces publiées | Revue | Nouveau |
-| `ARC-03` | Doit | Un échange entre deux administrations passe par la brique Médiateur d'échange (`togostack-bb-mediateur`) ; un échange interne à une administration n'est pas tenu d'y passer | Audit | § 5 |
-| `ARC-04` | Doit | Un acteur extérieur à l'administration passe par le point d'accès des tiers | Audit | Décision du 26 nov. 2026 |
-| `ARC-05` | Doit | L'API est versionnée ; la version majeure précédente reste servie pendant un délai fixé après la publication de la suivante | Test | Nouveau |
-| `ARC-06` | Doit | Aucune exigence de la brique ne dépend d'un produit ou d'un éditeur ; le produit peut être remplacé sans modifier les briques voisines | Revue | P 8 |
-| `ARC-07` | Devrait | L'implémentation est un logiciel libre ; tout écart est justifié | Revue | P 8 |
-| `ARC-08` | Doit | Les échanges utilisent les formats communs : encodage UTF-8, dates ISO 8601 en temps universel, identifiants uniques stables | Test | Nouveau |
-| `ARC-09` | Devrait | Les interfaces pour l'usager sont en français et leurs textes sont séparés du code, pour être traduits dans les langues nationales | Revue | Nouveau |
-| `ARC-10` | Devrait | Une erreur renvoie un code, un message et la cause, dans une forme commune à toutes les briques | Test | Nouveau |
-| `ARC-11` | Doit | Le point d'accès des tiers repose sur un réseau dédié et sur une authentification TLS du serveur et du client | Audit | Décision du 26 nov. 2026 |
-| `ARC-12` | Devrait | Les API suivent les conventions communes : pagination, filtrage, idempotence des opérations d'écriture | Test | Nouveau |
-| `ARC-13` | Devrait | Une brique signale ses changements d'état par des événements au format commun, publiés par le médiateur d'échange | Test | Nouveau |
+## Objet et état
 
-## 2. Sécurité et identité (`SEC-01` à `SEC-15`)
+Ce document fixe les exigences communes à toutes les briques de la TOGOSTACK.
 
-Aucune brique ne gère sa propre identité, et chacune applique elle-même les droits à chaque appel. Les exigences `Doit` de ce thème sont **intangibles** (`DA-13`).
+| Rubrique | Valeur |
+|---|---|
+| Identifiant proposé | `togostack-cfr` |
+| Livrable | B5 du catalogue, Exigences transversales |
+| Version | 0.2.0 ; reprend la partie 2 du cadre de spécification et exigences transversales du 26 novembre 2026 |
+| État | Projet |
+| S'appuie sur | Cadre de spécification (B4, `togostack-cadre`) pour la forme des exigences ; principes directeurs (B2, `togostack-principes`) ; registre des décisions d'architecture (A7, `togostack-decisions`) |
+| Mise à jour | 18 décembre 2026 ; non validé |
 
-| Réf. | Niveau | Exigence | Vérification | Origine |
-|---|---|---|---|---|
-| `SEC-01` | Doit | L'authentification est déléguée à la brique Identité et délégation (`togostack-bb-identite`) | Test | R 6 |
-| `SEC-02` | Doit | Les échanges d'identité suivent OAuth 2.0 et OpenID Connect, appliqués selon les bonnes pratiques de sécurité de la RFC 9700 : PKCE obligatoire, flux implicite et flux par mot de passe interdits | Test | P 3 |
-| `SEC-03` | Doit | La brique vérifie les droits à chaque appel, sur l'identité de l'usager final et non sur un compte technique partagé | Test | P 4 |
-| `SEC-04` | Doit | Une organisation tierce n'accède à la brique qu'après habilitation, avec un certificat délivré par l'autorité désignée | Audit | Décision du 26 nov. 2026 |
-| `SEC-05` | Doit | Tout échange est chiffré en transit, avec les paramètres fixés par l'ANCy | Test | Nouveau |
-| `SEC-06` | Doit | Les données classées sensibles sont chiffrées au repos | Audit | Nouveau |
-| `SEC-07` | Doit | Aucun secret ne figure dans le code ni dans une configuration versionnée | Test | Nouveau |
-| `SEC-08` | Doit | Chaque accès et chaque action sont journalisés au format commun | Test | R 8 |
-| `SEC-09` | Doit | Un compte technique n'a que les droits nécessaires à sa fonction | Audit | Nouveau |
-| `SEC-10` | Doit | Un correctif de sécurité est appliqué dans le délai fixé pour la classe de service de la brique | Audit | § 8 |
-| `SEC-11` | Devrait | Un test d'intrusion précède l'homologation de tout système exposé | Revue | Nouveau |
-| `SEC-12` | Devrait | La liste des composants logiciels et de leurs versions est publiée avec chaque version | Revue | Nouveau |
-| `SEC-13` | Doit | Le journal est protégé contre toute modification, par scellement ou par stockage en écriture seule | Audit | R 8 |
-| `SEC-14` | Doit | Le journal est conservé pendant la durée fixée pour chaque type d'événement | Revue | R 8 |
-| `SEC-15` | Doit | Un incident de sécurité est signalé aux autorités compétentes, ANCy et IPDCP selon le cas, dans le délai fixé | Revue | Nouveau |
+Chaque ligne donne la référence, le niveau, l'énoncé, le mode de vérification (Test, Revue, Audit), la vague d'application aux systèmes existants (V0, V1, V2) et l'origine : P pour un principe directeur, R pour une règle commune du cadre de référence du 20 novembre 2026, § pour une section de ce cadre, DA pour une décision du registre, « Nouveau » pour une exigence propre à la TOGOSTACK. Le niveau s'écrit en capitales (DOIT, NE DOIT PAS, DEVRAIT, PEUT), dans la colonne Niveau et dans l'énoncé ; son sens est défini dans le cadre de spécification (B4).
 
-## 3. Données et connaissance (`DAT-01` à `DAT-16`)
+Il est proposé que les exigences de niveau DOIT et NE DOIT PAS du thème Sécurité soient intangibles : aucune brique ni extension sectorielle ne les assouplit (DA-13). Les autres sont extensibles. Une exigence n'est remplaçable que si elle le dit.
 
-Chaque donnée a un propriétaire, un classement et un seul lieu de référence ; un agent IA ne s'appuie que sur une donnée dont on sait d'où elle vient.
+Plusieurs exigences renvoient à une valeur : un délai, une durée, un paramètre. Ces valeurs seront fixées par l'acte de publication, sur proposition des autorités compétentes ; la section 6 les rassemble.
 
-| Réf. | Niveau | Exigence | Vérification | Origine |
-|---|---|---|---|---|
-| `DAT-01` | Doit | Toute donnée et tout document ont un propriétaire désigné : l'administration qui les produit | Revue | P 2 |
-| `DAT-02` | Doit | Toute connaissance publiée porte la fiche de métadonnées commune et un thème de la taxonomie nationale | Test | R 1 |
-| `DAT-03` | Doit | Une connaissance n'est publiée qu'après validation par le responsable données de son producteur | Test | R 2 |
-| `DAT-04` | Doit | Toute donnée est classée selon la grille nationale de classification | Revue | § 11 |
-| `DAT-05` | Doit | Tout produit de données est déclaré au catalogue national | Test | § 5 |
-| `DAT-06` | Doit | Chaque type de document ou de donnée a un seul système maître ; les autres systèmes y renvoient | Revue | § 5 |
-| `DAT-07` | Doit | Une donnée de référence est lue dans son registre de référence ; une copie locale est permise si elle est datée et rafraîchie | Revue | Nouveau |
-| `DAT-08` | Doit | Un traitement de données personnelles respecte la loi n° 2019-014 : finalité déclarée, données limitées au nécessaire, consentement vérifié quand il est requis | Audit | Nouveau |
-| `DAT-09` | Doit | Les données et les documents sont exportables en entier dans des formats ouverts | Test | § 8 |
-| `DAT-10` | Doit | Une durée de conservation est fixée pour chaque type de document ; à l'échéance, il est versé à l'archivage ou détruit | Revue | Nouveau |
-| `DAT-11` | Doit | L'index et les métadonnées remontent au niveau national | Test | R 3 |
-| `DAT-12` | Doit | Les données personnelles et les données classées sensibles sont hébergées au Togo, sauf dérogation écrite | Audit | Nouveau |
-| `DAT-13` | Doit | Un traitement de données personnelles à risque élevé fait l'objet d'une analyse d'impact avant sa mise en service | Revue | Nouveau |
-| `DAT-14` | Doit | Un contenu ne remonte au niveau national que s'il est validé et de portée générale | Test | R 3 |
-| `DAT-15` | Doit | La norme nationale s'impose aux niveaux inférieurs | Revue | R 4 |
-| `DAT-16` | Devrait | Les échanges utilisent les identifiants nationaux quand ils existent : identifiant de l'e-ID pour une personne, numéro d'immatriculation pour une entreprise | Revue | Nouveau |
+## Architecture et interfaces (ARC)
 
-## 4. Qualité, résilience et exploitation (`QUA-01` à `QUA-14`)
+Une brique est définie par ses interfaces publiées : le produit qui la réalise peut changer sans que les briques voisines soient modifiées. Par exemple, quand la Caisse nationale de sécurité sociale (CNSS) vérifie auprès de l'Office togolais des recettes (OTR) qu'un employeur est à jour de ses déclarations, l'échange passe par le médiateur d'échange (ARC-03) ; un échange entre deux services de la CNSS n'y est pas tenu. Les conventions d'interface sont détaillées dans l'architecture d'interopérabilité (B3).
 
-Une panne du niveau central doit ralentir une administration sans l'arrêter, et aucune démarche ne doit dépendre d'un agent IA seul.
+| Réf. | Niveau | Exigence | Vérification | Vague | Origine |
+|---|---|---|---|---|---|
+| ARC-01 | DOIT | La brique DOIT exposer toutes ses fonctions par une API (interface de programmation) décrite au format OpenAPI, version 3 ou supérieure, ou par renvoi à une norme publique qui la définit. | Test | V1 | Nouveau |
+| ARC-02 | NE DOIT PAS | La brique NE DOIT PAS accéder directement à la base de données d'une autre brique. | Revue | V1 | Nouveau |
+| ARC-03 | DOIT | Un échange entre deux administrations DOIT passer par la brique Médiateur d'échange (`togostack-bb-mediateur`) ; un échange interne à une administration n'y est pas tenu. | Audit | V1 | § 5 |
+| ARC-04 | DOIT | Un acteur extérieur à l'administration DOIT passer par le point d'accès des tiers. | Audit | V1 | DA-02 |
+| ARC-05 | DOIT | La brique DOIT continuer de servir la version majeure précédente de son API au moins douze mois après la publication de la suivante. | Test | V1 | DA-05 |
+| ARC-06 | NE DOIT PAS | Une exigence de la brique NE DOIT PAS dépendre d'un produit ou d'un éditeur. | Revue | V1 | P 8 |
+| ARC-07 | DEVRAIT | L'implémentation DEVRAIT être un logiciel libre. | Revue | V1 | P 8 |
+| ARC-08 | DOIT | La brique DOIT utiliser dans ses échanges les formats communs : encodage UTF-8, dates ISO 8601 en temps universel, identifiants uniques stables. | Test | V1 | Nouveau |
+| ARC-09 | DEVRAIT | La brique DEVRAIT séparer du code les textes de ses interfaces pour l'usager, rédigés en français, pour qu'ils puissent être traduits dans les langues nationales. | Revue | V1 | Nouveau |
+| ARC-10 | DEVRAIT | Une erreur DEVRAIT renvoyer un code, un message et la cause, dans une forme commune à toutes les briques. | Test | V1 | Nouveau |
+| ARC-11 | DOIT | Le point d'accès des tiers DOIT reposer sur un réseau dédié et sur une authentification TLS (Transport Layer Security) du serveur et du client. | Audit | V1 | DA-02 |
+| ARC-12 | DEVRAIT | La brique DEVRAIT suivre dans ses API les conventions communes : pagination, filtrage, idempotence des opérations d'écriture. | Test | V2 | Nouveau |
+| ARC-13 | DEVRAIT | Une brique DEVRAIT signaler ses changements d'état par des événements au format commun, publiés par le médiateur d'échange. | Test | V2 | Nouveau |
 
-| Réf. | Niveau | Exigence | Vérification | Origine |
-|---|---|---|---|---|
-| `QUA-01` | Doit | La brique déclare sa classe de service : Critique, Importante ou Standard | Revue | § 8 |
-| `QUA-02` | Doit | Une brique de classe Critique est redondée, et sa bascule est testée | Audit | § 8 |
-| `QUA-03` | Doit | Les bases et les configurations sont sauvegardées hors site ; la restauration est testée à intervalle fixe | Audit | § 8 |
-| `QUA-04` | Doit | Toute démarche reste réalisable sans agent IA | Test | § 8 |
-| `QUA-05` | Doit | Les briques locales d'une administration continuent de fonctionner quand le niveau central est injoignable ; seuls les échanges avec ce niveau sont suspendus | Test | P 7 |
-| `QUA-06` | Doit | La brique publie son état de santé, ses mesures et ses traces au format commun | Test | R 8 |
-| `QUA-07` | Doit | La documentation d'installation, d'exploitation et d'interface est fournie en français | Revue | Nouveau |
-| `QUA-08` | Doit | La brique est livrée avec ses tests automatisés, rejouables sans outil propriétaire | Test | § 10 |
-| `QUA-09` | Devrait | Les interfaces pour l'usager respectent le niveau AA des règles d'accessibilité WCAG 2.1 | Revue | Nouveau |
-| `QUA-10` | Doit | Les versions de la distribution sont appliquées dans le délai fixé ; une version à support long existe | Audit | § 8 |
-| `QUA-11` | Devrait | La brique déclare ses objectifs chiffrés de temps de réponse et de charge | Revue | Nouveau |
-| `QUA-12` | Devrait | Les interfaces pour l'usager restent utilisables à faible débit, dans la limite de poids de page fixée | Test | Nouveau |
-| `QUA-13` | Devrait | Toute démarche en ligne a un canal assisté : un agent public peut la réaliser au guichet pour l'usager, avec son accord tracé | Revue | Nouveau |
-| `QUA-14` | Peut | Le suivi d'une démarche et ses notifications sont offerts par SMS ; les démarches simples, par USSD | Revue | Nouveau |
+## Sécurité et identité (SEC)
 
-## 5. Déploiement et profils (`DEP-01` à `DEP-08`)
+Aucune brique ne gère sa propre identité, et chacune applique elle-même les droits à chaque appel. Il est proposé que les exigences de niveau DOIT et NE DOIT PAS de ce thème soient intangibles (DA-13). Elles mettent en œuvre la loi n° 2018-026 sur la cybersécurité et la lutte contre la cybercriminalité, et les paramètres fixés par l'Agence nationale de la cybersécurité (ANCy).
 
-Une brique offre les mêmes interfaces dans les quatre profils ; seuls changent le lieu d'exécution et l'exploitant.
+| Réf. | Niveau | Exigence | Vérification | Vague | Origine |
+|---|---|---|---|---|---|
+| SEC-01 | DOIT | La brique DOIT déléguer l'authentification à la brique Identité et délégation (`togostack-bb-identite`). | Test | V0 | R 6 |
+| SEC-02 | DOIT | La brique DOIT appliquer OAuth 2.0 et OpenID Connect selon les bonnes pratiques de sécurité de la RFC (Request for Comments) 9700 : PKCE (Proof Key for Code Exchange) obligatoire, flux implicite et flux par mot de passe exclus. | Test | V0 | P 3 |
+| SEC-03 | DOIT | La brique DOIT vérifier les droits à chaque appel, sur l'identité de l'usager final et non sur un compte technique partagé. | Test | V0 | P 4 |
+| SEC-04 | DOIT | Une organisation tierce DOIT être habilitée, avec un certificat délivré par l'autorité désignée, avant d'accéder à la brique. | Audit | V0 | DA-02 |
+| SEC-05 | DOIT | Tout échange DOIT être chiffré en transit, avec les paramètres fixés par l'ANCy. | Test | V0 | Nouveau |
+| SEC-06 | DOIT | La brique DOIT chiffrer au repos les données classées sensibles. | Audit | V1 | Nouveau |
+| SEC-07 | NE DOIT PAS | Un secret NE DOIT PAS figurer dans le code ni dans une configuration versionnée. | Test | V0 | Nouveau |
+| SEC-08 | DOIT | La brique DOIT journaliser chaque accès et chaque action au format commun. | Test | V0 | R 8 |
+| SEC-09 | DOIT | Un compte technique DOIT être limité aux droits nécessaires à sa fonction. | Audit | V0 | Nouveau |
+| SEC-10 | DOIT | Un correctif de sécurité DOIT être appliqué dans le délai fixé pour la classe de service de la brique. | Audit | V0 | § 8 |
+| SEC-11 | DEVRAIT | Un test d'intrusion DEVRAIT précéder l'homologation de tout système exposé. | Revue | V0 | Nouveau |
+| SEC-12 | DEVRAIT | La liste des composants logiciels et de leurs versions DEVRAIT être publiée avec chaque version. | Revue | V0 | Nouveau |
+| SEC-13 | DOIT | Le journal DOIT être protégé contre toute modification, par scellement ou par stockage en écriture seule. | Audit | V1 | R 8 |
+| SEC-14 | DOIT | Le journal DOIT être conservé pendant la durée fixée pour chaque type d'événement. | Revue | V0 | R 8 |
+| SEC-15 | DOIT | Un incident de sécurité DOIT être signalé aux autorités compétentes, ANCy et Instance de protection des données à caractère personnel (IPDCP) selon le cas, dans le délai fixé. | Revue | V0 | Nouveau |
 
-| Réf. | Niveau | Exigence | Vérification | Origine |
-|---|---|---|---|---|
-| `DEP-01` | Doit | La spécification décrit le comportement de la brique dans chaque profil : Hébergé, Standard, Confidentiel, Périphérie | Revue | P 1 |
-| `DEP-02` | Doit | Les interfaces sont identiques dans tous les profils | Test | P 1 |
-| `DEP-03` | Doit | En profil Hébergé, les données de chaque administration sont cloisonnées dans les instances partagées | Test | § 6 |
-| `DEP-04` | Doit | Un changement de profil n'oblige à refaire ni les agents ni la base de connaissance | Test | § 6 |
-| `DEP-05` | Doit | La spécification déclare la variante embarquée de la brique, ou dit qu'elle n'en a pas | Test | § 8 |
-| `DEP-06` | Doit | En profil Confidentiel, aucune donnée classifiée ne sort de l'installation ; les traces restent sur place, au format commun | Audit | § 6 |
-| `DEP-07` | Doit | La brique s'installe par la distribution automatisée, sans opération manuelle non documentée | Test | § 9 |
-| `DEP-08` | Doit | En profil Périphérie, le service est rendu hors connexion et se resynchronise sans perte | Test | § 8 |
+## Données et connaissance (DAT)
 
-> `DEP-05` et `DEP-08` supposent l'architecture embarquée (livrable `B12`, à rédiger). `DEP-06` est remplaçable par l'homologation propre au profil Confidentiel.
+Chaque donnée a un propriétaire, un classement et un seul lieu de référence ; un agent IA ne s'appuie que sur une donnée dont l'origine est connue. Les exigences relatives aux données personnelles mettent en œuvre la loi n° 2019-014 et sont contrôlées avec l'Instance de protection des données à caractère personnel (IPDCP). La fiche de métadonnées, la taxonomie nationale et la grille de classification sont définies dans le modèle commun de données et de connaissance (B10).
 
-## Valeurs à fixer et réserves
+| Réf. | Niveau | Exigence | Vérification | Vague | Origine |
+|---|---|---|---|---|---|
+| DAT-01 | DOIT | Toute donnée ou tout document DOIT avoir un propriétaire désigné : l'administration qui le produit. | Revue | V1 | P 2 |
+| DAT-02 | DOIT | Toute connaissance publiée DOIT porter la fiche de métadonnées commune et un thème de la taxonomie nationale. | Test | V2 | R 1 |
+| DAT-03 | DOIT | Une connaissance DOIT être validée par le responsable données de son producteur avant sa publication. | Test | V2 | R 2 |
+| DAT-04 | DOIT | Toute donnée DOIT être classée selon la grille nationale de classification. | Revue | V1 | § 11 |
+| DAT-05 | DOIT | Tout produit de données DOIT être déclaré au catalogue national. | Test | V2 | § 5 |
+| DAT-06 | DOIT | Chaque type de document ou de donnée DOIT avoir un seul système maître, auquel les autres systèmes renvoient. | Revue | V1 | § 5 |
+| DAT-07 | DOIT | Une donnée de référence DOIT être lue dans son registre de référence ; une copie locale est admise si elle est datée et rafraîchie. | Revue | V1 | Nouveau |
+| DAT-08 | DOIT | Un traitement de données personnelles DOIT respecter la loi n° 2019-014 : finalité déclarée, données limitées au nécessaire, consentement vérifié quand il est requis. | Audit | V1 | Nouveau |
+| DAT-09 | DOIT | La brique DOIT permettre l'export complet de ses données et de ses documents dans des formats ouverts. | Test | V1 | § 8 |
+| DAT-10 | DOIT | Chaque type de document DOIT avoir une durée de conservation fixée, à l'échéance de laquelle il est versé à l'archivage ou détruit. | Revue | V1 | Nouveau |
+| DAT-11 | DOIT | La brique DOIT faire remonter au niveau national l'index et les métadonnées de ses contenus. | Test | V2 | R 3 |
+| DAT-12 | DOIT | Une donnée personnelle ou classée sensible DOIT être hébergée au Togo, sauf dérogation écrite. | Audit | V1 | Nouveau |
+| DAT-13 | DOIT | Un traitement de données personnelles à risque élevé DOIT faire l'objet d'une analyse d'impact avant sa mise en service. | Revue | V1 | Nouveau |
+| DAT-14 | NE DOIT PAS | Un contenu NE DOIT PAS remonter au niveau national s'il n'est pas validé et de portée générale. | Test | V2 | R 3 |
+| DAT-15 | DOIT | Tout niveau inférieur, sectoriel ou local, DOIT appliquer la norme nationale. | Revue | V1 | R 4 |
+| DAT-16 | DEVRAIT | Un échange DEVRAIT utiliser les identifiants nationaux quand ils existent : identifiant de l'e-ID, l'identité numérique nationale, pour une personne, numéro d'immatriculation pour une entreprise. | Revue | V1 | Nouveau |
 
-| Exigence | Valeur manquante | Instance compétente | Décision A7 |
-|---|---|---|---|
-| `ARC-05` | Durée de maintien d'une version majeure dépréciée (12 mois arrêtés en `DA-05`) | Régulateur | `DA-05` |
-| `SEC-04` | Autorité délivrant et révoquant les certificats des tiers | Régulateur, ANCy | `DA-23` |
-| `SEC-05` | Paramètres de chiffrement en transit | ANCy | `DA-24` |
-| `SEC-14` | Durée de conservation des journaux | Régulateur, IPDCP consultée | `DA-25` |
-| `SEC-10`, `QUA-10` | Délais d'application des correctifs et versions par classe de service | ANCy, exploitants | `DA-26` |
-| `QUA-03` | Intervalle des tests de restauration | Exploitants, comité | `DA-27` |
-| `QUA-06`, `IA-05` | Format commun des traces (`OpenTelemetry` candidat) | Comité d'architecture | `DA-28` |
-| `DAT-04` | Grille nationale de classification des données | Régulateur (ANCy, IPDCP consultées) | `DA-29` |
+## Qualité, résilience et exploitation (QUA)
 
-**Réserves légales :** les lois n° 2018-026 (cybersécurité) et n° 2019-014 (données personnelles) sont citées mais n'ont pas encore fait l'objet d'un rapprochement article par article avec l'ANCy, l'IPDCP et les juristes.
+Une panne du niveau central ralentit une administration sans l'arrêter, et aucune démarche ne dépend d'un agent IA seul. Les classes de service et les objectifs de reprise sont détaillés dans le livrable Résilience, exploitation et support (B9).
+
+| Réf. | Niveau | Exigence | Vérification | Vague | Origine |
+|---|---|---|---|---|---|
+| QUA-01 | DOIT | La brique DOIT déclarer sa classe de service : Critique, Importante ou Standard. | Revue | V1 | § 8 |
+| QUA-02 | DOIT | Une brique de classe Critique DOIT être redondée, avec une bascule testée. | Audit | V1 | § 8 |
+| QUA-03 | DOIT | La brique DOIT disposer d'une sauvegarde hors site de ses bases et de ses configurations, dont la restauration est testée à intervalle fixe. | Audit | V1 | § 8 |
+| QUA-04 | DOIT | Toute démarche DOIT rester réalisable sans agent IA. | Test | V1 | § 8 |
+| QUA-05 | DOIT | Une brique locale d'une administration DOIT continuer de fonctionner quand le niveau central est injoignable ; seuls les échanges avec ce niveau sont suspendus. | Test | V2 | P 7 |
+| QUA-06 | DOIT | La brique DOIT publier son état de santé, ses mesures et ses traces au format commun. | Test | V1 | R 8 |
+| QUA-07 | DOIT | La documentation d'installation, d'exploitation et d'interface DOIT être fournie en français. | Revue | V1 | Nouveau |
+| QUA-08 | DOIT | La brique DOIT être livrée avec ses tests automatisés, rejouables sans outil propriétaire. | Test | V2 | § 10 |
+| QUA-09 | DEVRAIT | Une interface pour l'usager DEVRAIT respecter le niveau AA des règles d'accessibilité WCAG 2.1 (Web Content Accessibility Guidelines). | Revue | V1 | Nouveau |
+| QUA-10 | DOIT | L'exploitant de la brique DOIT appliquer les versions de la distribution dans le délai fixé ; la distribution propose une version à support long. | Audit | V1 | § 8 |
+| QUA-11 | DEVRAIT | La brique DEVRAIT déclarer ses objectifs chiffrés de temps de réponse et de charge. | Revue | V1 | Nouveau |
+| QUA-12 | DEVRAIT | Une interface pour l'usager DEVRAIT rester utilisable à faible débit, dans la limite de poids de page fixée. | Test | V1 | Nouveau |
+| QUA-13 | DEVRAIT | Toute démarche en ligne DEVRAIT avoir un canal assisté : un agent public la réalise au guichet pour l'usager, avec son accord tracé. | Revue | V1 | Nouveau |
+| QUA-14 | PEUT | La brique PEUT offrir par SMS (minimessage) le suivi d'une démarche et ses notifications, et par USSD (codes courts composés sur le téléphone) les démarches simples. | Revue | V1 | Nouveau |
+
+## Déploiement et profils (DEP)
+
+Une brique offre les mêmes interfaces dans les quatre profils ; seuls changent le lieu d'exécution et l'exploitant. Les profils sont définis dans le livrable Profils de déploiement (B7) et l'architecture embarquée dans le livrable Architecture embarquée (B12). DEP-06 est remplaçable par l'homologation propre au profil Confidentiel.
+
+| Réf. | Niveau | Exigence | Vérification | Vague | Origine |
+|---|---|---|---|---|---|
+| DEP-01 | DOIT | La spécification DOIT décrire le comportement de la brique dans chaque profil : Hébergé, Standard, Confidentiel, Périphérie. | Revue | V2 | P 1 |
+| DEP-02 | DOIT | La brique DOIT offrir des interfaces identiques dans tous les profils. | Test | V2 | P 1 |
+| DEP-03 | DOIT | En profil Hébergé, la brique DOIT cloisonner les données de chaque administration dans les instances partagées. | Test | V2 | § 6 |
+| DEP-04 | NE DOIT PAS | Un changement de profil NE DOIT PAS obliger à refaire les agents IA ni la base de connaissance. | Test | V2 | § 6 |
+| DEP-05 | DOIT | La spécification DOIT déclarer la variante embarquée de la brique, ou indiquer qu'elle n'en a pas. | Test | V2 | § 8 |
+| DEP-06 | NE DOIT PAS | En profil Confidentiel, une donnée classifiée NE DOIT PAS sortir de l'installation, y compris dans les traces, qui restent sur place au format commun. | Audit | V2 | § 6 |
+| DEP-07 | DOIT | La brique DOIT s'installer par la distribution automatisée, sans opération manuelle non documentée. | Test | V2 | § 9 |
+| DEP-08 | DOIT | En profil Périphérie, le service DOIT être rendu hors connexion et se resynchroniser sans perte. | Test | V2 | § 8 |
+
+## Valeurs à fixer par l'acte de publication
+
+Les exigences suivantes renvoient à une valeur que l'acte de publication fixera ; tant qu'elle n'est pas fixée, l'exigence s'applique avec la valeur que l'administration déclare dans son dossier de conformité, sous le contrôle du régulateur.
+
+| Exigence | Valeur | Proposée par |
+|---|---|---|
+| SEC-04 | Autorité qui délivre et révoque les certificats des tiers (DA-23) | Régulateur, ANCy |
+| SEC-05 | Paramètres de chiffrement en transit (DA-24) | ANCy |
+| SEC-14 | Durée de conservation des journaux, par type d'événement (DA-25) | Régulateur, IPDCP |
+| SEC-10, QUA-10 | Délais d'application des correctifs et des versions, par classe de service (DA-26) | Exploitants, ANCy |
+| SEC-15 | Délai de signalement d'un incident de sécurité | ANCy, IPDCP |
+| QUA-03 | Intervalle des tests de restauration (DA-27) | Exploitants |
+| QUA-06 | Format commun des traces ; OpenTelemetry est envisagé comme format candidat, la décision reste ouverte (DA-28) | Comité d'architecture |
+| QUA-12 | Poids maximal d'une page pour l'usager | Comité d'architecture |
+| DAT-04 | Grille nationale de classification des données (DA-29) | Régulateur |
+
+## Correspondance avec les textes
+
+Les exigences transversales mettent en œuvre deux lois ; le tableau indique, pour chacune, les exigences qui la traduisent.
+
+| Texte | Exigences qui le traduisent |
+|---|---|
+| Loi n° 2018-026 du 7 décembre 2018 sur la cybersécurité et la lutte contre la cybercriminalité | SEC-01 à SEC-15 ; QUA-02, QUA-03 ; DEP-06 |
+| Loi n° 2019-014 du 29 octobre 2019 relative à la protection des données à caractère personnel | DAT-08, DAT-10, DAT-12, DAT-13 ; SEC-06, SEC-08, SEC-14, SEC-15 |
+| Normes techniques | OpenAPI 3 (ARC-01) ; ISO 8601 (ARC-08) ; OAuth 2.0, OpenID Connect et RFC 9700 (SEC-02) ; WCAG 2.1 niveau AA (QUA-09) |

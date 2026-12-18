@@ -1,6 +1,6 @@
-# 10. Enchaînements — Médiateur d’échange
+# 10. Enchaînements : Médiateur d'échange
 
-`togostack-bb-mediateur` · Version 0.1.0 · Statut : Projet
+`togostack-bb-mediateur` · Version 0.1.0 · État : Projet · Mise à jour : 12/12/2026
 
 ## 9.1 Adhésion et publication
 

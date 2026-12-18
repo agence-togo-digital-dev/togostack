@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 2. Historique des versions — Autorisations fines
+# 2. Historique des versions : Autorisations fines
 
-`togostack-bb-autorisations`
-
-## À venir
-
-Le chapitre **2. Historique des versions** de la brique **Autorisations fines** (`togostack-bb-autorisations`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 2. Historique des versions » de la brique Autorisations fines (`togostack-bb-autorisations`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

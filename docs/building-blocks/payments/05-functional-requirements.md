@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 5. Exigences fonctionnelles — Paiements
+# 5. Exigences fonctionnelles : Paiements
 
-`togostack-bb-paiement`
-
-## À venir
-
-Le chapitre **5. Exigences fonctionnelles** de la brique **Paiements** (`togostack-bb-paiement`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 5. Exigences fonctionnelles » de la brique Paiements (`togostack-bb-paiement`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)

@@ -1,6 +1,6 @@
-# 4. Fonctions clés — Médiateur d’échange
+# 4. Fonctions clés : Médiateur d'échange
 
-`togostack-bb-mediateur` · Version 0.1.0 · Statut : Projet
+`togostack-bb-mediateur` · Version 0.1.0 · État : Projet · Mise à jour : 12/12/2026
 
 | Code | Fonction | Valeur attendue |
 |---|---|---|

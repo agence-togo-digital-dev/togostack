@@ -49,12 +49,12 @@ site:
 
     - type: section
       key: section-ai-native
-      title: IA native
+      title: Natif IA
       path: ai-native
       children:
         - type: space
           key: space-ai-native
-          title: IA native
+          title: Natif IA
           path: ai-native
           default: true
           content:

@@ -1,23 +1,9 @@
-# Modèle de données — Santé
+# Modèle de données : Santé
 
-## Standard d'échange arrêté (`DA-01`)
+Par décision `DA-01` du 26 novembre 2026, `FHIR` (*Fast Healthcare Interoperability Resources*) est le format d'échange unique imposé à toute l'extension santé (`ESP-03`). La version (`FHIR R4` ou `FHIR R5`) et les profils nationaux restent à arrêter conjointement par le régulateur et le ministère chargé de la Santé (`DA-31`).
 
-Par décision `DA-01` du 26 novembre 2026, **`FHIR` (*Fast Healthcare Interoperability Resources*)** est le standard d'échange imposé à toute l'extension santé.
+## Synthèse minimale du dépôt central
 
-> **Décision ouverte `DA-31` :** la version de `FHIR` (`FHIR R4` ou `FHIR R5`) et les profils nationaux imposés restent à fixer conjointement par le régulateur et le ministère chargé de la Santé, après inventaire des logiciels médicaux en usage.
-
-## Socle minimal de synthèse du dépôt central
-
-Recommandation à valider pour le démarrage du dépôt central :
-- identité du patient ;
-- allergies ;
-- traitements en cours ;
-- antécédents ;
-- vaccinations ;
-- derniers comptes rendus.
-
-Aucun schéma détaillé ou profil FHIR n'est arrêté à ce stade (**À venir**).
-
-![Spécification détaillée en préparation](assets/coming-soon.svg)
+Le dépôt central commence par une synthèse minimale du patient réutilisable entre formations sanitaires : identité du patient, allergies, traitements en cours, antécédents, vaccinations et derniers comptes rendus.
 
 [Retour à l'extension Santé](README.md)

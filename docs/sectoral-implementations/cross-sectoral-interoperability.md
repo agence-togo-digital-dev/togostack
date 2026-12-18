@@ -1,15 +1,11 @@
 # Interopérabilité intersectorielle
 
-![Spécification en préparation](assets/coming-soon.svg)
+`togostack-interoperabilite` · `togostack-espaces-donnees` · État : `Projet` · Mise à jour : `18/12/2026`
 
-## À venir
+Les échanges entre deux espaces sectoriels différents (par exemple entre la Santé et la protection sociale ou l'Agriculture et le financement) réutilisent les mécanismes communs du socle TOGOSTACK.
 
-Les profils et conventions d'interopérabilité entre plusieurs espaces sectoriels (par exemple entre la Santé, la protection sociale, l'état civil et l'Agriculture) seront disponibles sur cette page.
-
-## Points d'ancrage transversaux
-
-- **Transport** : passage par le [Médiateur d'échange](../building-blocks/information-mediator/README.md) (`RSIA`) pour tout échange interadministrations (`ARC-03`) et par le point d'accès des tiers pour les acteurs privés (`DA-02`).
-- **Identifiants** : usage des identifiants nationaux (`e-ID`, numéro d'immatriculation) lorsque disponibles (`DAT-16`).
-- **Consentement et habilitation** : vérification du consentement ([Consentement](../building-blocks/consent/README.md)) et de l'habilitation ([Habilitation des tiers](../building-blocks/third-party-accreditation/README.md)) pour tout accès transversal à des données personnelles ou sectorielles protégées.
-
-[Retour aux implémentations sectorielles](README.md)
+| Mécanisme | Rôle entre secteurs | Références |
+|---|---|---|
+| Identifiants nationaux | Reconnaissance uniforme d'une personne (`e-ID`), d'une entreprise, d'une administration ou d'un lieu sur tout le territoire | `DAT-16`, `B10` |
+| Transport et preuves | Tout échange inter-administration traverse le Médiateur d'échange avec identité déléguée de l'usager final ; les organisations tierces entrent par le point d'accès des tiers après habilitation | `ARC-03`, `ARC-04`, `INT-05`, `ESP-10` |
+| Régimes et consentement | Aucune donnée obtenue pour une finalité déclarée dans un secteur ne peut être réutilisée sans base légale ou accord vérifié de la personne concernée | `DAT-08`, `ESP-05`, `ESP-06` |

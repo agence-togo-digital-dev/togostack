@@ -1,6 +1,7 @@
-# Local working sources and migration prompt (never tracked or published)
+# Local working sources, prompt and editorial directive (never tracked or published)
 _sources/
 PROMPT_TOGOSTACK_GitBook.md
+Directive.md
 
 # Python caches
 __pycache__/

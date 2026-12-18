@@ -1,10 +1,6 @@
 <!-- GENERATED:TEMPLATE -->
-# 4. Fonctions clés — Décisionnel et tableaux de bord
+# 4. Fonctions clés : Décisionnel et tableaux de bord
 
-`togostack-bb-decisionnel`
-
-## À venir
-
-Le chapitre **4. Fonctions clés** de la brique **Décisionnel et tableaux de bord** (`togostack-bb-decisionnel`) est en cours de préparation conformément au gabarit de spécification TOGOSTACK.
+Ce chapitre présentera la section « 4. Fonctions clés » de la brique Décisionnel et tableaux de bord (`togostack-bb-decisionnel`) selon le gabarit commun de spécification.
 
 [Retour à l'accueil de la brique](README.md)
