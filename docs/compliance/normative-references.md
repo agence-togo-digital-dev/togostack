@@ -20,9 +20,9 @@
 | ISO 8601 (UTC) et UTF-8 | Format commun des dates et encodage des caractères | `ARC-08`, `B10` |
 | ISO 3166, ISO 639, ISO 4217 et WGS 84 | Nomenclatures communes (pays, langues, devises) et coordonnées géographiques | `B10` |
 | DCAT, Dublin Core et SKOS | Métadonnées des données et documents, et publication de la taxonomie nationale | `B10` |
-| OAuth 2.0 (`RFC 6749`, `RFC 9700`) et OpenID Connect (`RFC 8414`, JWKS) | Authentification fédérée, PKCE obligatoire, découverte, fin de session | `SEC-02`, `Identité § 6` |
-| OAuth 2.0 Token Exchange (`RFC 8693`) et Resource Indicators (`RFC 8707`) | Délivrance de jetons délégués et chaîne de délégation (`act`) | `INT-12`, `Identité FR-13` à `FR-17` |
-| `RFC 9449` (DPoP), `RFC 8705` (mTLS), `RFC 7800` (`cnf`), `RFC 9728`, `RFC 7662`, `RFC 7009` | Preuve de possession, métadonnées MCP, introspection et révocation | `IA-01`, `IA-12`, `Identité § 6` et `§ 7` |
+| OAuth 2.0 (`RFC 6749`, `RFC 9700`) et OpenID Connect (`RFC 8414`, JWKS) | Authentification fédérée, PKCE obligatoire (`S256`), découverte, déconnexion | `SEC-02`, `IDN-EXT-03`, `Identité § 8.1` |
+| OAuth 2.0 Token Exchange (`RFC 8693`) et Resource Indicators (`RFC 8707`) | Délivrance de jetons délégués et revendication `act` (mandat et délégation) | `INT-12`, `IDN-AGT-02`, `Identité § 8.5` |
+| `RFC 9449` (DPoP), `RFC 8705` (mTLS), `RFC 7800` (`cnf`), `RFC 9728`, `RFC 7662`, `RFC 7009` | Preuve de possession, jetons liés au certificat client, métadonnées MCP et révocation | `IA-01`, `IA-12`, `IDN-EXT-01`, `Identité § 8` |
 | MCP (*Model Context Protocol*) et A2A (*Agent2Agent*) | Connecteurs d'outils et cartes signées d'agents IA (versions arrêtées par l'acte de publication) | `IA-01`, `IA-10`, `IA-13`, `INT-13` à `INT-16` |
 | WCAG 2.1 (niveau AA) | Accessibilité des interfaces destinées aux usagers | `QUA-09`, `B11` |
 | HL7 FHIR | Format d'échange imposé à l'extension Santé (version R4 ou R5 ouverte en `DA-31`) | `DA-01`, `DA-31`, `B13` |

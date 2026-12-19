@@ -8,15 +8,15 @@ Un agent IA n'agit jamais avec une autorité propre. Lorsqu'il sert un citoyen o
 
 ## Jeton délégué et chaîne de délégation
 
-La délégation d'identité suit le mécanisme d'échange de jeton standard décrit dans l'[Architecture d'interopérabilité](../architecture/interoperability.md) et la brique [Identité et délégation](../building-blocks/identity/README.md).
+La délégation d'identité suit le mécanisme d'échange de jeton standard décrit dans l'[Architecture d'interopérabilité](../architecture/interoperability.md) et la brique [Identité](../building-blocks/identity/README.md).
 
 | Mécanisme | Rôle dans la TOGOSTACK | Références |
 |---|---|---|
-| Échange de jeton délégué | La brique Identité et délégation émet, sur le protocole RFC 8693, un jeton à portée limitée nommant l'usager dans `sub` et l'agent IA dans `act`, pour une brique destinataire précise (RFC 8707) | `IA-03`, `INT-12`, `Identité FR-13` à `FR-16` |
-| Chaîne de délégation | En cas d'appel d'un sous-agent IA, la chaîne complète des identités est conservée dans le jeton ; les droits résultants forment l'intersection stricte des droits de chaque maillon | `AGT-03`, `Identité FR-17` |
-| Tâches sans usager présent | Une tâche planifiée sans usager interactif s'exécute sous un compte de tâche dédié, au périmètre nominal borné, sans pouvoir usurper l'identité d'un citoyen | `Identité FR-19` |
-| Preuve de possession | Le jeton présenté à une interface critique ou via un connecteur MCP est lié cryptographiquement à son détenteur par DPoP (RFC 9449) ou TLS mutuel (RFC 8705) | `IA-12`, `Identité FR-29` |
-| Révocation par l'usager | L'usager ou l'agent public peut consulter et révoquer ses délégations actives à tout moment depuis son espace personnel | `Identité FR-18`, `PAT` |
+| Échange de jeton délégué | La brique Identité émet, sur le protocole RFC 8693, un jeton à portée limitée nommant l'usager dans `sub` et l'agent IA dans `act`, pour une démarche et une durée bornées | `IA-03`, `INT-12`, `IDN-AGT-02`, `Identité § 8.5` |
+| Chaîne de délégation | En cas d'appel d'un sous-agent IA, la chaîne complète des identités est conservée dans le jeton ; les droits résultants ne dépassent jamais le niveau de garantie de la session de l'usager | `AGT-03`, `IDN-AGT-03` |
+| Mandat et représentation | Un mandat relie un mandant et un mandataire pour une démarche et une durée ; le jeton distingue la personne représentée et celle qui agit | `IDN-MAN-01`, `IDN-MAN-05` |
+| Preuve de possession | Le jeton présenté est lié cryptographiquement au certificat client de l'agent IA (TLS mutuel RFC 8705) ou par DPoP (RFC 9449) | `IA-12`, `IDN-EXT-01`, `IDN-AGT-01` |
+| Révocation par l'usager | Le mandant peut révoquer un mandat à tout moment et l'usager peut consulter l'historique de ses connexions | `IDN-MAN-04`, `IDN-EXT-22` |
 
 ## Métadonnées de provenance et séparation données/consignes
 

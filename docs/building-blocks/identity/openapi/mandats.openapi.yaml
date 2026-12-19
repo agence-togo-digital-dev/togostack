@@ -1,0 +1,106 @@
+openapi: 3.1.0
+info:
+  title: TOGOSTACK - Brique Identité - Registre des mandats
+  version: 0.3.0
+  description: >
+    Interface proposée, réservée aux services et aux guichets habilités.
+    Contrat cible, à rapprocher de l'existant TogoConnect avec l'ATD.
+servers:
+  - url: https://togoconnect.example/api/v1
+    description: Adresse indicative, à fixer par l'ATD
+security:
+  - mtls: []
+paths:
+  /mandats:
+    post:
+      operationId: creerMandat
+      summary: Créer un mandat
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '../schemas/mandat.schema.json'
+      responses:
+        '201':
+          description: Mandat créé
+          content:
+            application/json:
+              schema:
+                $ref: '../schemas/mandat.schema.json'
+        '400':
+          $ref: '#/components/responses/Erreur'
+        '403':
+          $ref: '#/components/responses/Erreur'
+    get:
+      operationId: listerMandats
+      summary: Lister les mandats d'un mandataire
+      parameters:
+        - name: mandataire
+          in: query
+          required: true
+          description: Identifiant dérivé du mandataire
+          schema:
+            type: string
+        - name: statut
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [actif, revoque, expire]
+      responses:
+        '200':
+          description: Liste des mandats
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '../schemas/mandat.schema.json'
+        '403':
+          $ref: '#/components/responses/Erreur'
+  /mandats/{id}:
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      operationId: consulterMandat
+      summary: Consulter un mandat
+      responses:
+        '200':
+          description: Mandat
+          content:
+            application/json:
+              schema:
+                $ref: '../schemas/mandat.schema.json'
+        '404':
+          $ref: '#/components/responses/Erreur'
+    delete:
+      operationId: revoquerMandat
+      summary: Révoquer un mandat
+      responses:
+        '204':
+          description: Mandat révoqué
+        '404':
+          $ref: '#/components/responses/Erreur'
+components:
+  securitySchemes:
+    mtls:
+      type: mutualTLS
+      description: Certificat de la PKI gouvernementale opérée par la CDA
+  responses:
+    Erreur:
+      description: Erreur
+      content:
+        application/json:
+          schema:
+            type: object
+            required: [error]
+            properties:
+              error:
+                type: string
+              error_description:
+                type: string

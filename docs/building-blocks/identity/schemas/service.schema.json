@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://togostack.gouv.tg/schemas/identite/service.schema.json",
+  "title": "Service raccordé à TogoConnect",
+  "type": "object",
+  "properties": {
+    "client_id": {
+      "type": "string",
+      "description": "Identifiant du service"
+    },
+    "nom": {
+      "type": "string",
+      "description": "Désignation"
+    },
+    "administration": {
+      "type": "string",
+      "description": "Organisme responsable"
+    },
+    "secteur": {
+      "type": "string",
+      "description": "Code du secteur de rattachement"
+    },
+    "finalite": {
+      "type": "string",
+      "description": "Finalité déclarée"
+    },
+    "attributs": {
+      "type": "array",
+      "description": "Attributs demandés",
+      "items": {
+        "type": "string"
+      }
+    },
+    "niveau_minimum": {
+      "type": "string",
+      "description": "Niveau de garantie exigé",
+      "enum": [
+        "tg:faible",
+        "tg:substantiel",
+        "tg:eleve"
+      ]
+    },
+    "redirect_uris": {
+      "type": "array",
+      "description": "Adresses de retour autorisées",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      },
+      "minItems": 1
+    },
+    "certificat": {
+      "type": "string",
+      "description": "Empreinte du certificat mTLS"
+    },
+    "convention": {
+      "type": "string",
+      "description": "Référence de la convention, si le NIU est demandé"
+    },
+    "statut": {
+      "type": "string",
+      "description": "Statut",
+      "enum": [
+        "test",
+        "production",
+        "suspendu",
+        "retire"
+      ]
+    }
+  },
+  "required": [
+    "client_id",
+    "nom",
+    "administration",
+    "secteur",
+    "finalite",
+    "attributs",
+    "niveau_minimum",
+    "redirect_uris",
+    "certificat",
+    "statut"
+  ]
+}

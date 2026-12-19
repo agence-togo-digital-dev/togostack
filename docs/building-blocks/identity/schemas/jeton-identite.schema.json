@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://togostack.gouv.tg/schemas/identite/jeton-identite.schema.json",
+  "title": "Jeton d'identité : identité pivot et contexte d'authentification",
+  "type": "object",
+  "properties": {
+    "iss": {
+      "type": "string",
+      "description": "Émetteur : TogoConnect"
+    },
+    "aud": {
+      "type": "string",
+      "description": "Service destinataire"
+    },
+    "sub": {
+      "type": "string",
+      "description": "Identifiant dérivé, propre au secteur du service"
+    },
+    "tg_secteur": {
+      "type": "string",
+      "description": "Secteur pour lequel l'identifiant a été calculé"
+    },
+    "family_name": {
+      "type": "string",
+      "description": "Nom"
+    },
+    "given_name": {
+      "type": "string",
+      "description": "Prénoms"
+    },
+    "birthdate": {
+      "type": "string",
+      "description": "Date de naissance",
+      "format": "date"
+    },
+    "birthplace": {
+      "type": "string",
+      "description": "Lieu de naissance"
+    },
+    "gender": {
+      "type": "string",
+      "description": "Sexe"
+    },
+    "tg_niu": {
+      "type": "string",
+      "description": "NIU, transmis chiffré, sous convention uniquement"
+    },
+    "acr": {
+      "type": "string",
+      "description": "Niveau de garantie atteint. Valeurs à confirmer.",
+      "enum": [
+        "tg:faible",
+        "tg:substantiel",
+        "tg:eleve"
+      ]
+    },
+    "amr": {
+      "type": "array",
+      "description": "Moyens d'authentification utilisés",
+      "items": {
+        "type": "string",
+        "enum": [
+          "otp",
+          "ussd",
+          "bio",
+          "app",
+          "cert",
+          "qr"
+        ]
+      },
+      "minItems": 1
+    },
+    "auth_time": {
+      "type": "integer",
+      "description": "Date de l'authentification, en secondes depuis 1970"
+    },
+    "tg_fournisseur": {
+      "type": "string",
+      "description": "Fournisseur d'identité utilisé"
+    },
+    "tg_type_fournisseur": {
+      "type": "string",
+      "description": "Type du fournisseur",
+      "enum": [
+        "fondationnel",
+        "derive",
+        "externe"
+      ]
+    },
+    "tg_assiste": {
+      "type": "boolean",
+      "description": "Authentification assistée par un agent habilité"
+    },
+    "act": {
+      "type": "object",
+      "description": "Personne ou agent qui agit pour la personne désignée par sub (RFC 8693)",
+      "properties": {
+        "sub": {
+          "type": "string",
+          "description": "Identifiant du mandataire ou de l'agent"
+        }
+      },
+      "required": [
+        "sub"
+      ]
+    }
+  },
+  "required": [
+    "iss",
+    "aud",
+    "sub",
+    "tg_secteur",
+    "family_name",
+    "given_name",
+    "birthdate",
+    "acr",
+    "amr",
+    "auth_time",
+    "tg_fournisseur",
+    "tg_type_fournisseur"
+  ]
+}

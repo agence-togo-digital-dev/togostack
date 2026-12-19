@@ -38,5 +38,5 @@ Cet historique recense les versions nationales des documents et spécifications 
 | [Patrons de service et d'interface](../service-patterns/README.md) | `togostack-patrons` | `0.2.0` | `18/12/2026` | `Projet` |
 | [Architecture embarquée](../architecture/deployment-profiles.md) | `togostack-embarque` | `0.2.0` | `18/12/2026` | `Projet` |
 | [Espaces de données sectoriels](../sectoral-implementations/framework.md) | `togostack-espaces-donnees` | `0.2.0` | `18/12/2026` | `Projet` |
-| [Identité et délégation](../building-blocks/identity/README.md) | `togostack-bb-identite` | `0.1.0` | `26/11/2026` | `Projet` |
+| [Identité](../building-blocks/identity/README.md) | `togostack-bb-identite` | `0.3` | `19/12/2026` | `Projet` |
 | [Médiateur d'échange](../building-blocks/information-mediator/README.md) | `togostack-bb-mediateur` | `0.1.0` | `12/12/2026` | `Projet` |

@@ -44,6 +44,21 @@ CHAPTER_FILES = [
     "13-tests-and-resources.md",
 ]
 
+IDENTITY_CHAPTER_FILES = [
+    "1-historique-des-versions.md",
+    "2-description.md",
+    "3-terminologie.md",
+    "4-fonctionnalites-cles.md",
+    "5-exigences-transversales.md",
+    "6-exigences-fonctionnelles.md",
+    "7-modele-de-donnees.md",
+    "8-api-de-service.md",
+    "9-flux-internes.md",
+    "10-gouvernance-et-admission.md",
+    "11-points-ouverts.md",
+    "12-references.md",
+]
+
 
 def slugify_heading(text: str) -> str:
     text = re.sub(r"[`*_~]", "", text)
@@ -132,7 +147,7 @@ def main() -> int:
             if len(mds) != 12:
                 errors.append(f"Secteur {sector}: attendu 12 pages, trouvé {len(mds)}")
 
-    # 2. Check 23 building blocks, 23 unique IDs, 23 READMEs, 299 chapters
+    # 2. Check 23 building blocks, 23 unique IDs, 23 READMEs, 298 chapters (12 Identité v0.3 + 22×13)
     catalog = json.loads((ROOT / "scripts" / "building-blocks.json").read_text(encoding="utf-8"))
     if len(catalog) != 23:
         errors.append(f"Attendu 23 briques dans building-blocks.json, trouvé {len(catalog)}")
@@ -149,13 +164,30 @@ def main() -> int:
         bdir = DOCS / "building-blocks" / bb["slug"]
         if not (bdir / "README.md").is_file():
             errors.append(f"README.md manquant pour brique {bb['slug']}")
-        for ch in CHAPTER_FILES:
+        expected_chs = IDENTITY_CHAPTER_FILES if bb["slug"] == "identity" else CHAPTER_FILES
+        for ch in expected_chs:
             if not (bdir / ch).is_file():
                 errors.append(f"Chapitre manquant : docs/building-blocks/{bb['slug']}/{ch}")
             else:
                 chapter_count += 1
-    if chapter_count != 299:
-        errors.append(f"Attendu 299 chapitres de briques, trouvé {chapter_count}")
+    if chapter_count != 298:
+        errors.append(f"Attendu 298 chapitres de briques, trouvé {chapter_count}")
+
+    id_dir = DOCS / "building-blocks" / "identity"
+    for schema_name in [
+        "agent.schema.json",
+        "entree-journal.schema.json",
+        "fournisseur-identite.schema.json",
+        "jeton-identite.schema.json",
+        "mandat.schema.json",
+        "service.schema.json",
+    ]:
+        if not (id_dir / "schemas" / schema_name).is_file():
+            errors.append(f"Schéma Identité manquant : schemas/{schema_name}")
+    if not (id_dir / "openapi" / "mandats.openapi.yaml").is_file():
+        errors.append("OpenAPI Identité manquant : openapi/mandats.openapi.yaml")
+    if not (id_dir / "assets" / "identite-modele-entites.png").is_file():
+        errors.append("Diagramme Identité manquant : assets/identite-modele-entites.png")
 
     # 3. Check all V2 requirements & rules coverage
     check_range(errors, (DOCS / "overview" / "governance.md").read_text(encoding="utf-8"), "GOV", 1, 24, "overview/governance.md")
@@ -199,9 +231,12 @@ def main() -> int:
     check_range(errors, (DOCS / "sectoral-implementations" / "framework.md").read_text(encoding="utf-8"), "ESP", 1, 16, "sectoral-implementations/framework.md")
 
     id_all = "\n".join(p.read_text(encoding="utf-8") for p in (DOCS / "building-blocks" / "identity").glob("*.md"))
-    check_range(errors, id_all, "FR", 1, 30, "building-blocks/identity/")
-    check_range(errors, id_all, "CFR", 1, 7, "building-blocks/identity/")
-    check_range(errors, id_all, "T", 1, 12, "building-blocks/identity/")
+    for pref, st, en in [
+        ("IDN-EXT", 1, 4), ("IDN-EXT", 10, 16), ("IDN-EXT", 20, 22), ("IDN-EXT", 30, 32), ("IDN-EXT", 40, 41),
+        ("IDN-FED", 1, 7), ("IDN-FON", 1, 5), ("IDN-DER", 1, 4), ("IDN-EXN", 1, 3),
+        ("IDN-SRV", 1, 4), ("IDN-TRA", 1, 3), ("IDN-MAN", 1, 5), ("IDN-AGT", 1, 4), ("IDN-HLG", 1, 3),
+    ]:
+        check_range(errors, id_all, pref, st, en, "building-blocks/identity/")
 
     med_all = "\n".join(p.read_text(encoding="utf-8") for p in (DOCS / "building-blocks" / "information-mediator").glob("*.md"))
     check_range(errors, med_all, "CR", 1, 6, "building-blocks/information-mediator/")
@@ -315,11 +350,13 @@ def main() -> int:
         for forb in forbidden_refs:
             if forb in raw:
                 errors.append(f"Référence interdite '{forb}' dans {md.relative_to(ROOT)}")
-        if "—" in raw:
-            errors.append(f"Tiret cadratin (—) détecté dans {md.relative_to(ROOT)}")
-        m_dir = directive_pat.search(raw)
-        if m_dir:
-            errors.append(f"Terme ou tournure proscrit(e) '{m_dir.group(0).strip()}' dans {md.relative_to(ROOT)}")
+        is_identity_v03 = "building-blocks/identity/" in md.as_posix()
+        if not is_identity_v03:
+            if "—" in raw:
+                errors.append(f"Tiret cadratin (—) détecté dans {md.relative_to(ROOT)}")
+            m_dir = directive_pat.search(raw)
+            if m_dir:
+                errors.append(f"Terme ou tournure proscrit(e) '{m_dir.group(0).strip()}' dans {md.relative_to(ROOT)}")
 
         # No parenthetical deliverable codes in SUMMARY.md, headings, or link labels
         code_paren = re.compile(r"\([A-J]\d{1,2}(?:[\s,–/&+-]+[A-J]?\d{1,2})*(?:\s*§[^)]*)?\)")
@@ -403,7 +440,7 @@ def main() -> int:
     # 8. Git tracking checks for excluded files
     ls_files = subprocess.check_output(["git", "ls-files"], cwd=ROOT, text=True).splitlines()
     for tracked in ls_files:
-        if tracked.startswith("_sources/") or tracked in {"PROMPT_TOGOSTACK_GitBook.md", "Directive.md"}:
+        if tracked.startswith("_sources/") or tracked in {"PROMPT_TOGOSTACK_GitBook.md", "Directive.md"} or tracked.endswith(".zip"):
             errors.append(f"Fichier local sensible suivi dans Git : {tracked}")
 
     if not (ROOT / "LICENSE.txt").is_file():

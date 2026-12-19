@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://togostack.gouv.tg/schemas/identite/mandat.schema.json",
+  "title": "Mandat",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Identifiant du mandat"
+    },
+    "mandant": {
+      "type": "string",
+      "description": "Identifiant dérivé de la personne représentée"
+    },
+    "mandataire": {
+      "type": "string",
+      "description": "Identifiant dérivé de la personne qui agit"
+    },
+    "objet": {
+      "type": "array",
+      "description": "Services ou démarches couverts",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "debut": {
+      "type": "string",
+      "description": "Début de validité",
+      "format": "date"
+    },
+    "fin": {
+      "type": "string",
+      "description": "Fin de validité",
+      "format": "date"
+    },
+    "mode": {
+      "type": "string",
+      "description": "Mode d'établissement",
+      "enum": [
+        "legal",
+        "guichet",
+        "en_ligne"
+      ]
+    },
+    "statut": {
+      "type": "string",
+      "description": "Statut",
+      "enum": [
+        "actif",
+        "revoque",
+        "expire"
+      ]
+    }
+  },
+  "required": [
+    "mandant",
+    "mandataire",
+    "objet",
+    "debut",
+    "fin",
+    "mode"
+  ]
+}

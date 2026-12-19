@@ -21,7 +21,7 @@ La place de marché électronique (*E-Marketplace*) de GovStack n'est pas repris
 
 | Brique | Identifiant | Disponibilité | Version et état | Équivalent GovStack |
 |---|---|---|---|---|
-| [Identité et délégation](identity/README.md) | `togostack-bb-identite` | `Documentée` | `0.1.0` · `Projet` | [Identity](https://specs.govstack.global/identity) |
+| [Identité](identity/README.md) | `togostack-bb-identite` | `Documentée` | `0.3` · `Projet` | [Identity](https://specs.govstack.global/identity) |
 | [Autorisations fines](authorization/README.md) | `togostack-bb-autorisations` | `À venir` | `Non renseigné` | Aucun |
 | [Consentement](consent/README.md) | `togostack-bb-consentement` | `À venir` | `Non renseigné` | [Consent](https://specs.govstack.global/consent) |
 | [Habilitation des tiers](third-party-accreditation/README.md) | `togostack-bb-habilitation` | `À venir` | `Non renseigné` | Aucun |
@@ -67,23 +67,24 @@ La place de marché électronique (*E-Marketplace*) de GovStack n'est pas repris
 
 ## Dépendances identifiées entre briques
 
-Les dépendances actuellement décrites par les spécifications `Identité et délégation` et `Médiateur d'échange` sont représentées ci-dessous.
+Les dépendances actuellement décrites par les spécifications `Identité` (`0.3`) et `Médiateur d'échange` (`0.1.0`) sont représentées ci-dessous.
 
 ```mermaid
 flowchart LR
-    ID["togostack-bb-identite<br/>Identité et délégation"] --> REG["togostack-bb-registre<br/>Registre des agents IA"]
-    ID --> HAB["togostack-bb-habilitation<br/>Habilitation des tiers"]
-    ID --> MED["togostack-bb-mediateur<br/>Médiateur d'échange"]
+    ID["togostack-bb-identite<br/>Identité"] --> MED["togostack-bb-mediateur<br/>Médiateur d'échange"]
+    ID --> REF["togostack-bb-referentiels<br/>Registres et référentiels"]
+    ID --> CON["togostack-bb-concepteur<br/>Concepteur d'agents IA et MCP"]
+    ID --> SIG["togostack-bb-signature<br/>Signature électronique"]
     MED --> ID
     MED --> AUT["togostack-bb-autorisations<br/>Autorisations fines"]
-    MED --> HAB
-    MED --> CON["togostack-bb-consentement<br/>Consentement"]
+    MED --> HAB["togostack-bb-habilitation<br/>Habilitation des tiers"]
+    MED --> CST["togostack-bb-consentement<br/>Consentement"]
     MED --> CAT["togostack-bb-catalogue<br/>Catalogue des données"]
-    MED --> REF["togostack-bb-referentiels<br/>Registres et référentiels"]
+    MED --> REF
     MED --> GUI["togostack-bb-guichet<br/>Guichet et workflow"]
 ```
 
 | Brique | Dépendances déclarées |
 |---|---|
-| `togostack-bb-identite` | Registre des agents IA (périmètre déclaré d'un agent IA), Habilitation des tiers (admission d'une organisation tierce), Médiateur d'échange (transport des jetons entre administrations), `e-ID` et annuaires sources |
-| `togostack-bb-mediateur` | Identité et délégation, Autorisations fines, Habilitation des tiers, Consentement, Catalogue et gouvernance des données, Registres et référentiels, Guichet et workflow |
+| `togostack-bb-identite` | Médiateur d'échange (`RSIA`), PKI gouvernementale (`CDA`), Registres et référentiels, Concepteur d'agents IA et de serveurs MCP ; fournit l'authentification et l'identité pivot aux autres briques dont Signature électronique |
+| `togostack-bb-mediateur` | Identité, Autorisations fines, Habilitation des tiers, Consentement, Catalogue et gouvernance des données, Registres et référentiels, Guichet et workflow |

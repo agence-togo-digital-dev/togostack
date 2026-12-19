@@ -1,33 +1,40 @@
-# Identité et délégation
+# Brique Identité
 
-`togostack-bb-identite` · Version 0.1.0 · État : Projet · Mise à jour : 26/11/2026
+> **Statut :** projet, version 0.3, 19 décembre 2026. Arbitrages d'architecture rendus, fiche mise en conformité avec le modèle de fiche et le socle commun ; reste soumise à la revue technique de l'ATD et de l'ANID et aux avis de l'ANCy et de l'IPDCP. Ne vaut pas spécification adoptée.
+> Les mentions entre crochets `[ ]` sont des valeurs à fixer. Les points restant à vérifier sont regroupés au chapitre 11.
 
-## En bref
+La brique Identité de la TOGOSTACK permet à tout service numérique de l'État d'authentifier une personne, de recevoir une identité fiable et de tracer le consentement, sans gérer lui-même de comptes ni de mots de passe.
 
-La brique Identité et délégation dit qui agit dans la TOGOSTACK, personne, système ou agent IA, et permet à un agent IA d'agir au nom d'un usager sans jamais dépasser ses droits.
+## Fiche d'identité
 
-| Rubrique | Valeur |
+| | |
 |---|---|
-| Identifiant | `togostack-bb-identite` |
-| Version | `0.1.0` |
-| État | `Projet` |
-| Classe de service | `Critique` (`CFR-01`) |
-| Spécifications héritées | `togostack-cfr` `0.1.0`, `togostack-cfr-ia` `0.1.0` |
-| Équivalent GovStack | [Identity](https://specs.govstack.global/identity) (authentification et fédération ; l'identité fondamentale relève de l'`e-ID`) |
-| Dépendances | [Registre des agents IA](../agent-registry/README.md), [Habilitation des tiers](../third-party-accreditation/README.md), [Médiateur d'échange](../information-mediator/README.md), annuaires des administrations et `e-ID` (ANID) |
+| **Code** | `IDN` |
+| **Opérateur** | ATD, opérateur de TogoConnect |
+| **Fournisseur d'identité fondationnel** | ANID |
+| **Autorités de contrôle** | Régulateur de la digitalisation de l'État, ANCy, IPDCP |
+| **Version** | 0.3 |
+| **Dépend de** | RSIA, PKI gouvernementale, registres et référentiels |
+| **Utilisée par** | Toutes les briques et tous les services qui authentifient un usager ou un agent |
 
-## Chapitres de la spécification
+## Choix d'architecture
 
-1. [Description](01-description.md)
-2. [Historique des versions](02-version-history.md)
-3. [Terminologie](03-terminology.md)
-4. [Fonctions clés (`KF1`–`KF8`)](04-key-functionalities.md)
-5. [Exigences fonctionnelles (`FR-01`–`FR-30`)](05-functional-requirements.md)
-6. [Interfaces de service](06-service-apis.md)
-7. [Interfaces pour les agents IA](07-agent-interfaces.md)
-8. [Exigences transversales spécifiques (`CFR-01`–`CFR-07`)](08-cross-cutting-requirements.md)
-9. [Structures de données](09-data-structures.md)
-10. [Enchaînements](10-workflows.md)
-11. [Variantes par profil de déploiement](11-deployment-profiles.md)
-12. [Implémentation de référence (informative)](12-reference-implementation.md)
-13. [Tests et ressources (`T-01`–`T-12`, points ouverts, sources)](13-tests-and-resources.md)
+La brique repose sur trois choix d'architecture.
+
+1. **Une fédération, TogoConnect, opérée par l'Agence Togo Digital (ATD).** Les services s'y raccordent une seule fois. TogoConnect ne crée pas d'identité : il relie les services aux fournisseurs d'identité.
+2. **Un fournisseur d'identité fondationnel, l'Agence Nationale d'Identification (ANID).** Elle crée l'identité (NIU) et la prouve au moyen de l'e-ID.
+3. **Des fournisseurs d'identité dérivés, ajoutables.** Ils authentifient des personnes dont l'identité a d'abord été établie auprès de l'ANID.
+
+## Comment lire cette spécification
+
+Le plan est celui du modèle de fiche de la TOGOSTACK, lui-même repris des fiches GovStack. Les exigences communes à toutes les briques figurent dans le socle commun et ne sont pas répétées ici. Chaque exigence propre porte un identifiant préfixé `IDN-` et un niveau :
+
+| Niveau | Sens |
+|---|---|
+| **OBLIGATOIRE** | Condition de conformité à la brique |
+| **RECOMMANDÉ** | Attendu, sauf justification documentée |
+| **OPTIONNEL** | Laissé au choix de l'implémenteur |
+
+## Ce que la brique n'impose pas
+
+La brique fixe un contrat, pas un produit. Chaque fournisseur d'identité choisit son outil (eSignet, Keycloak ou autre), pourvu qu'il respecte le profil décrit aux chapitres 5 à 8.

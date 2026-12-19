@@ -1,19 +1,19 @@
 [
   {
     "group": "Identité et confiance",
-    "name": "Identité et délégation",
+    "name": "Identité",
     "id": "togostack-bb-identite",
     "slug": "identity",
     "availability": "Documentée",
     "a3_state": "Projet",
-    "version": "v0.1 (0.1.0)",
-    "service_class": "Critique",
-    "ref_impl": "Keycloak, Active Directory, e-ID",
+    "version": "0.3",
+    "service_class": "À fixer",
+    "ref_impl": "TogoConnect (ATD), ANID (e-ID), fournisseurs dérivés et externes",
     "govstack_name": "Identity",
     "govstack_url": "https://specs.govstack.global/identity",
-    "govstack_note": "Pour l'authentification et la fédération ; l'identité fondamentale relève de l'e-ID",
-    "dependencies": ["togostack-bb-registre", "togostack-bb-habilitation", "togostack-bb-mediateur"],
-    "summary": "La brique Identité et délégation authentifie les personnes, les systèmes et les agents IA, et permet à un agent IA d'agir au nom d'un usager avec un jeton délégué borné."
+    "govstack_note": "Usage de l'identité, fédération TogoConnect, mandats et délégation ; enrôlement et cycle de vie assurés par l'ANID",
+    "dependencies": ["togostack-bb-mediateur", "togostack-bb-referentiels", "togostack-bb-concepteur", "togostack-bb-signature"],
+    "summary": "La brique Identité authentifie une personne via TogoConnect à un niveau de garantie connu, restitue une identité pivot avec identifiant dérivé par secteur, trace le consentement et encadre mandats et délégations aux agents IA."
   },
   {
     "group": "Identité et confiance",

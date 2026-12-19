@@ -1,0 +1,39 @@
+digraph G {
+graph [rankdir=TB, nodesep=0.55, ranksep=1.0, fontname="DejaVu Sans", bgcolor="white", pad=0.3];
+node [shape=plain, fontname="DejaVu Sans", fontsize=11];
+edge [fontname="DejaVu Sans", fontsize=9, color="#555555", fontcolor="#333333", arrowhead=none, labeldistance=1.6];
+PERSONNE [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#666666"><TR><TD BGCOLOR="#DCE9F7"><B>Personne</B></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">niu (absent si identité externe)</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">family_name</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">given_name</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">birthdate</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">birthplace</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">gender</TD></TR></TABLE>>];
+FI [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#666666"><TR><TD BGCOLOR="#FFF1CC"><B>Fournisseur d'identité</B></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">id_fournisseur</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">type : fondationnel | derive | externe</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">issuer</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">niveaux_couverts</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">moyens_proposes</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">statut</TD></TR></TABLE>>];
+SECTEUR [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#666666"><TR><TD BGCOLOR="#FFF1CC"><B>Secteur</B></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">code</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">libelle</TD></TR></TABLE>>];
+AGENT [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#666666"><TR><TD BGCOLOR="#FFF1CC"><B>Agent IA / serveur MCP</B></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">id_agent</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">responsable</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">demarches</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">statut</TD></TR></TABLE>>];
+MOYEN [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#666666"><TR><TD BGCOLOR="#E3F1DD"><B>Moyen d'authentification</B></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">type : otp | ussd | bio | app | cert | qr</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">niveau_initial</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">statut</TD></TR></TABLE>>];
+IDENT [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#666666"><TR><TD BGCOLOR="#FFF1CC"><B>Identifiant dérivé</B></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">sub</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">tg_secteur</TD></TR></TABLE>>];
+SERVICE [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#666666"><TR><TD BGCOLOR="#FFF1CC"><B>Service</B></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">client_id</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">administration</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">finalite</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">niveau_minimum</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">statut</TD></TR></TABLE>>];
+MANDAT [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#666666"><TR><TD BGCOLOR="#FFF1CC"><B>Mandat</B></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">id</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">objet</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">debut, fin</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">mode : legal | guichet | en_ligne</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">statut</TD></TR></TABLE>>];
+DELEG [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#666666"><TR><TD BGCOLOR="#FFF1CC"><B>Délégation</B></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">demarche</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">expiration</TD></TR></TABLE>>];
+AUTH [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#666666"><TR><TD BGCOLOR="#FFF1CC"><B>Authentification</B></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">auth_time</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">acr</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">amr</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">tg_assiste</TD></TR></TABLE>>];
+CONSENT [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#666666"><TR><TD BGCOLOR="#FFF1CC"><B>Consentement</B></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">date</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">attributs</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">statut</TD></TR></TABLE>>];
+CERT [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#666666"><TR><TD BGCOLOR="#F3DDE6"><B>Certificat</B></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">empreinte</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">expiration</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">statut</TD></TR></TABLE>>];
+JOURNAL [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#666666"><TR><TD BGCOLOR="#FFF1CC"><B>Entrée de journal</B></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">horodatage</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">evenement</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">acteur</TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white">resultat</TD></TR></TABLE>>];
+FI -> MOYEN [label=" délivre ", taillabel="1", headlabel="0..n"];
+PERSONNE -> MOYEN [label=" détient ", taillabel="1", headlabel="0..n"];
+PERSONNE -> IDENT [label=" est désignée par ", taillabel="1", headlabel="0..n"];
+SECTEUR -> IDENT [label=" délimite ", taillabel="1", headlabel="0..n"];
+SECTEUR -> SERVICE [label=" regroupe ", taillabel="1", headlabel="1..n"];
+PERSONNE -> MANDAT [label=" mandant ", taillabel="1", headlabel="0..n"];
+PERSONNE -> MANDAT [label=" mandataire ", taillabel="1", headlabel="0..n"];
+PERSONNE -> DELEG [label=" accorde ", taillabel="1", headlabel="0..n"];
+AGENT -> DELEG [label=" reçoit ", taillabel="1", headlabel="0..n"];
+PERSONNE -> AUTH [label=" réalise ", taillabel="1", headlabel="0..n"];
+FI -> AUTH [label=" atteste ", taillabel="1", headlabel="0..n"];
+SERVICE -> AUTH [label=" demande ", taillabel="1", headlabel="0..n"];
+PERSONNE -> CONSENT [label=" donne ", taillabel="1", headlabel="0..n"];
+SERVICE -> CONSENT [label=" reçoit ", taillabel="1", headlabel="0..n"];
+FI -> CERT [label=" présente ", taillabel="1", headlabel="1..n"];
+SERVICE -> CERT [label=" présente ", taillabel="1", headlabel="1..n"];
+AGENT -> CERT [label=" présente ", taillabel="1", headlabel="1..n"];
+AUTH -> JOURNAL [label=" est tracée par ", taillabel="1", headlabel="1"];
+{rank=same; FI; PERSONNE; SECTEUR; AGENT;}
+LEG [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="3" CELLPADDING="3"><TR><TD COLSPAN="2" ALIGN="LEFT"><B>Légende</B></TD></TR><TR><TD BGCOLOR="#DCE9F7" WIDTH="22"> </TD><TD ALIGN="LEFT">Détenue par l'ANID</TD></TR><TR><TD BGCOLOR="#E3F1DD" WIDTH="22"> </TD><TD ALIGN="LEFT">Détenue par le fournisseur d'identité</TD></TR><TR><TD BGCOLOR="#FFF1CC" WIDTH="22"> </TD><TD ALIGN="LEFT">Détenue par TogoConnect (ATD)</TD></TR><TR><TD BGCOLOR="#F3DDE6" WIDTH="22"> </TD><TD ALIGN="LEFT">Détenue par la PKI gouvernementale (CDA)</TD></TR><TR><TD COLSPAN="2" ALIGN="LEFT">1, 0..n, 1..n : cardinalités</TD></TR></TABLE>>];
+{rank=sink; LEG; JOURNAL;}
+}

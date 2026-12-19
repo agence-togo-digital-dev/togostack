@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://togostack.gouv.tg/schemas/identite/entree-journal.schema.json",
+  "title": "Entrée de journal",
+  "type": "object",
+  "properties": {
+    "horodatage": {
+      "type": "string",
+      "description": "Date et heure, en temps universel",
+      "format": "date-time"
+    },
+    "evenement": {
+      "type": "string",
+      "description": "Type d'événement",
+      "enum": [
+        "authentification",
+        "consentement",
+        "mandat",
+        "delegation",
+        "deconnexion"
+      ]
+    },
+    "sub": {
+      "type": "string",
+      "description": "Identifiant dérivé de la personne"
+    },
+    "client_id": {
+      "type": "string",
+      "description": "Service concerné"
+    },
+    "tg_fournisseur": {
+      "type": "string",
+      "description": "Fournisseur d'identité utilisé"
+    },
+    "acr": {
+      "type": "string",
+      "description": "Niveau de garantie",
+      "enum": [
+        "tg:faible",
+        "tg:substantiel",
+        "tg:eleve"
+      ]
+    },
+    "amr": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "otp",
+          "ussd",
+          "bio",
+          "app",
+          "cert",
+          "qr"
+        ]
+      }
+    },
+    "acteur": {
+      "type": "string",
+      "description": "Mandataire ou agent, le cas échéant"
+    },
+    "resultat": {
+      "type": "string",
+      "description": "Résultat",
+      "enum": [
+        "succes",
+        "echec"
+      ]
+    },
+    "motif": {
+      "type": "string",
+      "description": "Motif de l'échec"
+    }
+  },
+  "required": [
+    "horodatage",
+    "evenement",
+    "sub",
+    "resultat"
+  ]
+}

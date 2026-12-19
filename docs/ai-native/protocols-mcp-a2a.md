@@ -28,8 +28,8 @@ Lorsqu'une brique héberge un agent IA susceptible d'être sollicité par un aut
 |---|---|---|
 | Carte signée et publiée | La carte d'agent IA A2A est publiée à un emplacement connu et signée par le détenteur de la brique, sauf pour les briques sans agent IA interne | `IA-10`, `INT-15` |
 | Inscription préalable au registre | Un agent IA externe ou interne n'est reconnu que s'il est inscrit au Registre des agents IA avec son propriétaire, son périmètre et ses outils | `AGT-01`, `INT-16` |
-| Enregistrement des tâches longues | Les appels déclenchant une tâche asynchrone renvoient un identifiant de tâche et respectent la conservation des droits du demandeur | `B3`, `Identité FR-28` |
-| Sous-agents IA encadrés | Un sous-agent IA lancé par un autre agent IA ne reçoit jamais plus de droits que l'agent IA qui le délègue et conserve l'intégralité de la chaîne de délégation | `AGT-03`, `Identité FR-17` |
+| Enregistrement des tâches longues | Les appels déclenchant une tâche asynchrone renvoient un identifiant de tâche et respectent la conservation des droits du demandeur | `B3`, `IDN-AGT-02` |
+| Sous-agents IA encadrés | Un sous-agent IA lancé par un autre agent IA ne reçoit jamais plus de droits que l'agent IA qui le délègue ni au-delà du niveau de garantie de la session | `AGT-03`, `IDN-AGT-03` |
 
 ## Recensement des acteurs tiers
 

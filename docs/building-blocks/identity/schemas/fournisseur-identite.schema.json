@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://togostack.gouv.tg/schemas/identite/fournisseur-identite.schema.json",
+  "title": "Fournisseur d'identité",
+  "type": "object",
+  "properties": {
+    "id_fournisseur": {
+      "type": "string",
+      "description": "Identifiant du fournisseur"
+    },
+    "nom": {
+      "type": "string",
+      "description": "Désignation"
+    },
+    "type": {
+      "type": "string",
+      "description": "Type",
+      "enum": [
+        "fondationnel",
+        "derive",
+        "externe"
+      ]
+    },
+    "issuer": {
+      "type": "string",
+      "description": "Adresse de l'émetteur OpenID Connect",
+      "format": "uri"
+    },
+    "niveaux_couverts": {
+      "type": "array",
+      "description": "Niveaux de garantie admis après audit",
+      "items": {
+        "type": "string",
+        "enum": [
+          "tg:faible",
+          "tg:substantiel",
+          "tg:eleve"
+        ]
+      },
+      "minItems": 1
+    },
+    "moyens_proposes": {
+      "type": "array",
+      "description": "Moyens d'authentification proposés",
+      "items": {
+        "type": "string",
+        "enum": [
+          "otp",
+          "ussd",
+          "bio",
+          "app",
+          "cert",
+          "qr"
+        ]
+      },
+      "minItems": 1
+    },
+    "certificat": {
+      "type": "string",
+      "description": "Empreinte du certificat mTLS"
+    },
+    "statut": {
+      "type": "string",
+      "description": "Statut",
+      "enum": [
+        "test",
+        "production",
+        "suspendu",
+        "retire"
+      ]
+    }
+  },
+  "required": [
+    "id_fournisseur",
+    "nom",
+    "type",
+    "issuer",
+    "niveaux_couverts",
+    "moyens_proposes",
+    "certificat",
+    "statut"
+  ]
+}

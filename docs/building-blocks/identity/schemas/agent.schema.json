@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://togostack.gouv.tg/schemas/identite/agent.schema.json",
+  "title": "Agent IA ou serveur MCP",
+  "type": "object",
+  "properties": {
+    "id_agent": {
+      "type": "string",
+      "description": "Identifiant de l'agent"
+    },
+    "nom": {
+      "type": "string",
+      "description": "Désignation"
+    },
+    "responsable": {
+      "type": "string",
+      "description": "Administration responsable"
+    },
+    "demarches": {
+      "type": "array",
+      "description": "Démarches autorisées",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "certificat": {
+      "type": "string",
+      "description": "Empreinte du certificat mTLS"
+    },
+    "statut": {
+      "type": "string",
+      "description": "Statut",
+      "enum": [
+        "test",
+        "production",
+        "suspendu",
+        "retire"
+      ]
+    }
+  },
+  "required": [
+    "id_agent",
+    "nom",
+    "responsable",
+    "demarches",
+    "certificat",
+    "statut"
+  ]
+}

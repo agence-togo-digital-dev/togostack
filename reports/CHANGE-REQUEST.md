@@ -9,7 +9,7 @@
 | Référence | `DM-togostack-global-0002` *(numéro proposé pour enregistrement par le secrétariat)* |
 | Titre | Intégration du corpus V2 (`A1 v0.4`, `A10`, `A2` à `A8`, `B1` à `B13 v0.2`) et mise en conformité éditoriale selon `Directive.md` |
 | Demandeur | Équipe éditoriale / Gouvernance digitale de l'ATD ; aucun intérêt à déclarer |
-| Spécifications visées | Ensemble des 21 livrables V2 (`togostack-vision` `0.4.0`, `togostack-presentation`, `togostack-gouvernance`, `togostack-processus`, `togostack-contribuer`, `togostack-glossaire`, `togostack-decisions`, `togostack-existant`, `togostack-architecture`, `togostack-principes`, `togostack-interoperabilite`, `togostack-cadre`, `togostack-cfr`, `togostack-cfr-ia`, `togostack-profils`, `togostack-surete-ia`, `togostack-resilience`, `togostack-modele-donnees`, `togostack-patrons`, `togostack-embarque`, `togostack-espaces-donnees` en `0.2.0`) |
+| Spécifications visées | Ensemble des 21 livrables V2 (`0.4.0` / `0.2.0`) et brique `Identité` (`0.3`, plan 12 chapitres, schémas JSON et OpenAPI mandats) |
 | Éléments touchés | `docs/`, `_templates/`, `gitbook-docs.yaml`, `scripts/`, `reports/`, `.gitignore` |
 | Type de changement | Mise à jour documentaire V2 et harmonisation éditoriale |
 | Motif | Publication des 8 nouveaux textes normatifs V2 (`B3`, `B7` à `B13`), intégration des versions révisées (`A1` à `A10`, `B1`, `B2`, `B4` à `B6`), retrait des illustrations « coming soon » et mise en conformité avec `Directive.md`. |
