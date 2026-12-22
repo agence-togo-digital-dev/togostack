@@ -77,8 +77,8 @@ def main() -> int:
     stats = {"created": 0, "updated": 0, "unchanged": 0, "preserved": 0}
     for bb in catalog:
         bb_dir = DOCS_BB_DIR / bb["slug"]
-        if bb["availability"] == "Documentée" and bb["slug"] == "identity":
-            # La brique Identité v0.3 utilise son propre plan à 12 chapitres (hors gabarit 13 chapitres).
+        if bb["availability"] == "Documentée":
+            # Les 13 briques validées utilisent le plan à 12 chapitres du modèle de fiche.
             stats["preserved"] += 1
             continue
         bb_dir.mkdir(parents=True, exist_ok=True)

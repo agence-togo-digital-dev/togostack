@@ -1,33 +1,23 @@
-# Médiateur d'échange
+# Brique Échange de données
 
-`togostack-bb-mediateur` · Version 0.1.0 · État : Projet · Mise à jour : 12/12/2026
+> **Statut :** projet, version 0.2, 22 décembre 2026. Établie à partir du dossier de gouvernance du RSIA, puis complétée par la convention exigée pour tout accès, l'interface des événements et le lien avec la brique Identité. Schémas JSON et fichier OpenAPI fournis. Reste soumise à la revue technique de la cellule RSIA et de la CDA, et aux avis de l'ANCy et de l'IPDCP. Ne vaut pas spécification adoptée.
+> Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
-## En bref
+La brique Échange de données permet à une administration d'obtenir une donnée auprès de celle qui la détient, de machine à machine, avec la preuve de l'échange.
 
-Le Médiateur d'échange permet aux applications et aux briques de différents organismes de communiquer par des interfaces publiées, sous contrôle des participants et avec des preuves d'échange. Il fournit un mécanisme commun de transport, d'adressage, de découverte, d'autorisation technique, de journalisation et de supervision. Il peut également assurer la distribution asynchrone d'événements.
+## Fiche d'identité
 
-| Rubrique | Valeur |
+| | |
 |---|---|
-| Identifiant | `togostack-bb-mediateur` |
-| Version | `0.1.0` |
-| État | `Projet` |
-| Classe de service proposée | `Critique` (à confirmer) |
-| Référentiels hérités | `togostack-cfr`, `togostack-cfr-ia` |
-| Équivalent GovStack | [Information Mediator](https://specs.govstack.global/information-mediator) (alignement `1.1.1` et extensions nationales) |
-| Implémentation de référence (informative) | `RSIA` (modèle X-Road et PKI nationale) |
+| **Code** | `ECH` |
+| **Opérateur** | ATD (cellule RSIA), avec l'appui technique de la CDA |
+| **Autorités de contrôle** | ATD, régulateur de la digitalisation de l'État ; Comité de pilotage du RSIA ; ANCy ; IPDCP |
+| **Version** | 0.2 |
+| **Dépend de** | Identité, PKI gouvernementale, Signature électronique (horodatage), Registres et référentiels |
+| **Utilisée par** | Toutes les briques qui échangent des données entre organismes |
 
-## Chapitres de la spécification
+## Choix d'architecture
 
-1. [Description](01-description.md)
-2. [Historique des versions](02-version-history.md)
-3. [Terminologie](03-terminology.md)
-4. [Fonctions clés (`KF-01`–`KF-06`)](04-key-functionalities.md)
-5. [Exigences fonctionnelles (`FR-01`–`FR-40`)](05-functional-requirements.md)
-6. [Interfaces de service](06-service-apis.md)
-7. [Interfaces pour les agents IA](07-agent-interfaces.md)
-8. [Exigences transversales spécifiques (`CR-01`–`CR-06`)](08-cross-cutting-requirements.md)
-9. [Structures de données](09-data-structures.md)
-10. [Enchaînements](10-workflows.md)
-11. [Variantes par profil de déploiement](11-deployment-profiles.md)
-12. [Implémentation de référence (informative)](12-reference-implementation.md)
-13. [Tests et ressources (`T-01`–`T-18`, alignement, points ouverts, sources)](13-tests-and-resources.md)
+1. **Un réseau décentralisé, le RSIA, fondé sur X-Road.** La donnée reste chez son détenteur ; elle circule de serveur de sécurité à serveur de sécurité, sans transiter par un point central.
+2. **Chaque échange est signé, horodaté et journalisé** chez les deux parties : il vaut preuve.
+3. **L'accès s'ouvre service par service et consommateur par consommateur**, toujours par une convention de partage de données. Être membre du RSIA ne donne accès à aucun service.

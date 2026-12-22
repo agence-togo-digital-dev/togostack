@@ -7,8 +7,10 @@
 | Exploitation de TogoConnect | ATD |
 | Identité fondationnelle, registre du NIU | ANID |
 | Certificats des machines | CDA |
-| Référentiel des niveaux de garantie | Régulateur de la digitalisation de l'État, avec l'ANCy pour la sécurité |
+| Référentiel des niveaux de garantie | ATD, régulateur de la digitalisation de l'État, avec l'ANCy pour la sécurité |
 | Nomenclature des secteurs | ATD, après avis de l'IPDCP |
+| Autorisation des correspondances entre secteurs | ATD, par convention transmise à l'IPDCP |
+| Agent IA sans usager : tâche, données, supervision | Administration responsable de l'agent |
 | Contrôle de la protection des données | IPDCP |
 | Admission, suspension et retrait | ATD, sur le référentiel fixé par le régulateur |
 
@@ -16,7 +18,7 @@ Un fournisseur d'identité ne fixe pas le référentiel auquel il est soumis.
 
 ## 10.2 Admission d'un fournisseur d'identité
 
-La procédure reprend les étapes de l'onboarding du RSIA (document 6).
+La procédure reprend les étapes de l'onboarding du RSIA (document 6) et la procédure d'inscription existante de TogoConnect : demande adressée à l'ATD, avec le nom et le titre du fournisseur, ses points d'accès, son adresse d'état, le niveau de garantie visé et ses logos. Les éléments secrets ne sont pas joints à la demande ; ils sont échangés par un canal sécurisé (SOC-SEC-07).
 
 | Étape | Contenu |
 |---|---|
@@ -32,8 +34,8 @@ La procédure reprend les étapes de l'onboarding du RSIA (document 6).
 
 | Étape | Contenu |
 |---|---|
-| 1. Déclaration | Finalité, attributs demandés, niveau de garantie exigé |
-| 2. Convention | Requise si le service demande le NIU ; transmise à l'IPDCP |
+| 1. Déclaration | Finalité, attributs demandés, niveau de garantie exigé, correspondances entre secteurs souhaitées |
+| 2. Convention | Requise si le service demande le NIU ou une correspondance entre secteurs ; transmise à l'IPDCP |
 | 3. Test | Raccordement à l'environnement de test |
 | 4. Production | Délivrance du certificat, inscription au catalogue |
 

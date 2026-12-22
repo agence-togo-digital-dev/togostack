@@ -57,3 +57,50 @@
 2. Elle passe le statut à `suspendu` et demande à la CDA la révocation du certificat.
 3. TogoConnect retire le fournisseur de l'écran de choix, ou refuse les demandes du service.
 4. L'incident est traité selon la procédure de gestion des incidents du RSIA (document 7).
+
+## 9.8 Élévation du niveau en cours de session
+
+1. L'usager, connecté au niveau faible, demande un acte qui exige le niveau substantiel.
+2. Le service renvoie vers TogoConnect en indiquant le niveau exigé.
+3. TogoConnect constate que la session est au niveau faible et renvoie vers le fournisseur d'identité.
+4. Le fournisseur ne demande que le second facteur.
+5. Le fournisseur atteste le nouveau niveau, les facteurs utilisés et la date.
+6. TogoConnect remet au service un nouveau jeton au niveau substantiel.
+
+## 9.9 Récupération d'accès
+
+1. L'usager déclare avoir perdu son moyen d'authentification.
+2. Le fournisseur d'identité révoque ce moyen et ferme les sessions ouvertes.
+3. Au niveau faible ou substantiel, l'usager prouve son identité par un autre moyen de niveau au moins égal.
+4. Au niveau élevé, ou à défaut d'autre moyen, l'usager se présente à un guichet avec sa carte e-ID.
+5. Un nouveau moyen est délivré ; l'usager en est averti sur ses autres canaux.
+
+## 9.10 Correspondance entre secteurs
+
+1. Le service d'un hôpital demande à Notification d'envoyer un rappel à une patiente, désignée par son identifiant du secteur santé.
+2. Notification présente cet identifiant à TogoConnect, avec la finalité et la référence du message.
+3. TogoConnect vérifie le certificat de Notification, puis sa convention : secteurs, finalité, plafond.
+4. TogoConnect remet l'identifiant de la patiente dans le secteur de Notification et inscrit la demande au journal.
+5. Notification retrouve les préférences de contact et envoie le message.
+6. Notification rend compte à l'hôpital avec la référence du message, sans lui transmettre l'identifiant obtenu.
+
+Si la convention ne couvre pas la demande, TogoConnect répond `tg_correspondance_non_autorisee` et journalise le refus ; le message n'est pas envoyé et l'hôpital en est informé.
+
+## 9.11 Tâche d'un agent IA sans usager
+
+1. L'administration enregistre l'agent IA auprès de TogoConnect avec sa tâche, les données accessibles et son superviseur.
+2. À l'heure prévue, l'agent IA présente son certificat et demande un jeton propre pour cette tâche.
+3. TogoConnect vérifie que l'agent IA est en production et que la tâche est déclarée.
+4. TogoConnect délivre un jeton court, lié au certificat, et journalise la délivrance.
+5. L'agent IA lit les dossiers que sa tâche autorise et dresse la liste des dossiers incomplets.
+6. Au matin, un agent public examine la liste et décide des suites.
+
+Si l'agent IA est suspendu, TogoConnect ne délivre plus de jeton ; les jetons déjà délivrés cessent de valoir au plus tard à leur expiration.
+
+## 9.12 Démarche pour une personne morale
+
+1. La personne se connecte avec sa propre identité et demande à agir pour une entreprise.
+2. TogoConnect cherche un mandat en cours ; à défaut, il interroge le registre des entreprises par le RSIA.
+3. Le registre confirme ou non la qualité de représentant légal.
+4. TogoConnect remet au service un jeton qui désigne la personne (`sub`) et l'entreprise (`tg_organisation`).
+5. Le service vérifie que le mandat couvre la démarche, puis journalise la personne et l'entreprise.

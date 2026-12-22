@@ -4,30 +4,26 @@ Référentiel national d'architecture numérique de l'État togolais, porté par
 
 ![Architecture en couches de la TOGOSTACK](assets/introduction-togostack.jpg)
 
-La TOGOSTACK est le référentiel national d'architecture numérique de l'État togolais : des règles publiques, des briques fonctionnelles réutilisables et des tests de conformité qui encadrent la conception, l'intégration et l'acquisition des services numériques publics.
+La TOGOSTACK est le référentiel national d'architecture numérique de l'État togolais : des règles publiques, des briques fonctionnelles réutilisables et des contrats d'interface ouverts encadrant la conception et l'interopérabilité des services numériques publics.
 
-## Apports principaux
+## Briques validées et documents transversaux
 
-| Dimension | Ce que fixe la TOGOSTACK |
-|---|---|
-| Relation à [GovStack](https://specs.govstack.global/) | Reprise de la méthode modulaire, du gabarit commun, des niveaux d'exigence gradués et de la GovTech Sandbox, avec ancrage dans les plateformes togolaises, force opposable visée par décret et prise en compte du terrain (langues nationales, faible débit, mode hors connexion) |
-| Modularité | Chaque brique décrit une capacité fonctionnelle et ses interfaces, indépendamment du produit qui la réalise (`ARC-06`, principe `P8`) |
-| Interopérabilité | Tout échange entre administrations traverse la brique [Médiateur d'échange](building-blocks/information-mediator/README.md) (`togostack-bb-mediateur`), et les acteurs tiers accèdent par un point d'accès dédié (`ARC-04`, `ARC-11`) |
-| Gouvernement natif IA | Le [Contrat natif IA](ai-native/ai-native-contract.md) (`togostack-cfr-ia`) et quatre briques d'intelligence artificielle encadrent l'action des agents IA avec identité déléguée, traces immuables et validation humaine des actions irréversibles (`IA-04`, `AGT-12`) |
-
-## Accès directs aux rubriques
-
-| Rubrique | Objet principal | Accès |
+| Document ou groupe | Contenu | Accès |
 |---|---|---|
-| 01. Vue d'ensemble | Doctrine, principes directeurs, gouvernance, glossaire, processus de spécification, contribution, décisions d'architecture, état des lieux de l'existant | [Accéder à la vue d'ensemble](overview/README.md) |
-| 02. Architecture | Architecture de référence, interopérabilité, cadre de spécification, exigences transversales, profils de déploiement, modèle commun de données, résilience | [Accéder à l'architecture](architecture/README.md) |
-| 03. Briques | Notion de brique, modularité et catalogue des 23 briques en cinq groupes fonctionnels | [Accéder au catalogue des briques](building-blocks/README.md) |
-| 04. Natif IA | Contrat natif IA, protocoles MCP et A2A, délégation, sécurité et sûreté de l'IA, observabilité et évaluation | [Accéder à la rubrique Natif IA](ai-native/README.md) |
-| 05. Patrons de services | Six règles de conception, dix parcours types, interfaces conversationnelles, canaux et langues nationales | [Accéder aux patrons de services](service-patterns/README.md) |
-| 06. Cas d'usage | Méthode commune et six cas d'usage de référence | [Accéder aux cas d'usage](use-cases/README.md) |
-| 07. Implémentations sectorielles | Principes d'extension, espaces de données sectoriels, Santé et Agriculture | [Accéder aux implémentations sectorielles](sectoral-implementations/README.md) |
-| 08. Conformité | Cadre et niveaux de conformité, tests, interopérabilité, traçabilité et références normatives | [Accéder à la conformité](compliance/README.md) |
+| Catalogue des briques | Liste des 13 briques (`IDN`, `ECH`, `SIG`, `REG`, `DEM`, `PAI`, `NOT`, `ARC`, `CAT`, `LAC`, `DEC`, `ESP`, `CAG`), dépendances et ordre de rédaction | [Catalogue des briques](building-blocks/README.md) |
+| Socle commun | Exigences transversales communes à toutes les briques (`SOC-SEC`, `SOC-AUT`, `SOC-DON`, `SOC-JRN`, `SOC-DSP`, `SOC-INC`, `SOC-STD`, `SOC-NOM`, `SOC-IA`, `SOC-CTR`) | [Socle commun](building-blocks/common-foundation.md) |
+| Règles de rédaction et modèle de fiche | Plan obligatoire en 12 chapitres et gabarit vierge des fiches de briques | [Modèle de fiche](building-blocks/sheet-template.md) |
+| Fondations | Identité (`IDN`), Échange de données (`ECH`), Signature électronique (`SIG`), Registres et référentiels (`REG`), Archivage (`ARC`) | [Identité](building-blocks/identity/README.md) · [Échange](building-blocks/information-mediator/README.md) · [Signature](building-blocks/electronic-signature/README.md) · [Registres](building-blocks/digital-registries/README.md) · [Archivage](building-blocks/electronic-archiving/README.md) |
+| Parcours | Démarches et workflow (`DEM`), Paiement (`PAI`), Notification et messagerie (`NOT`) | [Démarches](building-blocks/registration-and-workflow/README.md) · [Paiement](building-blocks/payments/README.md) · [Notification](building-blocks/messaging/README.md) |
+| Données et espaces | Catalogue (`CAT`), Lac (`LAC`), Décisionnel (`DEC`), Espaces sécurisés sectoriels (`ESP`) | [Catalogue](building-blocks/data-catalog/README.md) · [Lac](building-blocks/data-platform/README.md) · [Décisionnel](building-blocks/business-intelligence/README.md) · [Espaces sectoriels](building-blocks/sectoral-spaces/README.md) |
+| Intelligence artificielle | Concepteur d'agents IA et de serveurs MCP (`CAG`) | [Concepteur d'agents et de MCP](building-blocks/agent-builder/README.md) |
 
-## Contribuer aux spécifications
-
-Les administrations, opérateurs, éditeurs, intégrateurs et contributeurs peuvent commenter les textes, signaler une erreur ou proposer une modification selon les règles du [Guide de contribution](overview/contributing.md).
+<!-- Autres rubriques du référentiel commentées dans la table des matières :
+- overview/README.md (01. Vue d'ensemble)
+- architecture/README.md (02. Architecture)
+- ai-native/README.md (04. Natif IA)
+- service-patterns/README.md (05. Patrons de services)
+- use-cases/README.md (06. Cas d'usage)
+- sectoral-implementations/README.md (07. Implémentations sectorielles)
+- compliance/README.md (08. Conformité)
+-->

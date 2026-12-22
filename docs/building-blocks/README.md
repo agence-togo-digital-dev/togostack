@@ -1,90 +1,97 @@
-# Briques TOGOSTACK
+# Catalogue des briques
 
-Catalogue des 23 briques fonctionnelles du socle TOGOSTACK.
+> **Statut :** projet, version 0.1, 20 décembre 2026. Proposition à arbitrer ; ne vaut pas liste adoptée.
+> Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
-## Notion de brique et modularité
+Le catalogue donne la liste des briques de la TOGOSTACK, leur code, leur opérateur pressenti et l'ordre dans lequel leurs fiches sont rédigées. Chaque brique dispose d'une fiche conforme au modèle de fiche ; la brique Identité (`IDN`, version 0.4) sert de référence.
 
-Une brique (`togostack-bb-[nom]`) est une capacité fonctionnelle réutilisable de la TOGOSTACK, définie par ses fonctions clés, ses exigences fonctionnelles, ses interfaces de service (OpenAPI ou norme publique) et son connecteur MCP pour les agents IA.
+## 1. Liste des briques
 
-| Règle structurante | Application dans chaque brique |
-|---|---|
-| Séparation règle et produit | Les sections 1 à 11 d'une spécification décrivent des fonctions et interfaces, sans nommer aucun produit (`ARC-06`, principe `P8`). |
-| Implémentation de référence | La section 12 désigne à titre informatif le produit retenu, remplaçable sans modifier les briques voisines (`DA-14`). |
-| Dossier en sept pièces | Chaque brique publie sa spécification, son contrat d'interface, son descripteur pour les agents IA, ses schémas de données, ses tests, son implémentation de référence et son guide d'intégration (`B4`). |
-| Héritage du socle | Toute brique hérite des [Exigences transversales](../architecture/cross-cutting-requirements.md) (`togostack-cfr`) et du [Contrat natif IA](../ai-native/ai-native-contract.md) (`togostack-cfr-ia`). |
+| Code | Brique | Ce qu'elle permet | Opérateur pressenti | Équivalent GovStack | Existant |
+|---|---|---|---|---|---|
+| `IDN` | [Identité](identity/README.md) | Authentifier une personne, restituer une identité fiable | ATD (TogoConnect), ANID | Identity | TogoConnect, e-ID |
+| `ECH` | [Échange de données](information-mediator/README.md) | Échanger des données entre administrations, avec preuve | ATD (cellule RSIA), appui CDA | Information Mediator | RSIA |
+| `SIG` | [Signature électronique](electronic-signature/README.md) | Signer, cacheter, horodater, vérifier | CDA | e-Signature | PKI gouvernementale |
+| `REG` | [Registres et référentiels](digital-registries/README.md) | Disposer d'une source unique par donnée de référence | Chaque administration teneuse ; coordination [ATD] | Digital Registries | Registre de l'ANID ; autres [à recenser] |
+| `DEM` | [Démarches et workflow](registration-and-workflow/README.md) | Décrire, déposer, instruire et suivre une démarche | ATD | Registration, Workflow | Plateforme des services publics |
+| `PAI` | [Paiement](payments/README.md) | Encaisser et verser, sur tous les moyens de paiement | [Trésor public ou ATD] | Payments | [à recenser] |
+| `NOT` | [Notification et messagerie](messaging/README.md) | Prévenir l'usager sur le canal qu'il utilise | ATD | Messaging | [à recenser] |
+| `ARC` | [Archivage](electronic-archiving/README.md) | Conserver les documents et les preuves dans le temps | [à désigner], avec l'autorité nationale des archives | Aucun | [à recenser] |
+| `CAT` | [Catalogue et gouvernance des données](data-catalog/README.md) | Savoir quelles données existent, qui en répond, qui y accède | [ATD] | Aucun | Aucun |
+| `LAC` | [Lac et produits de données](data-platform/README.md) | Mettre à disposition des données préparées et documentées | [ATD] | Aucun | Aucun |
+| `DEC` | [Décisionnel et tableaux de bord](business-intelligence/README.md) | Piloter par des indicateurs définis une seule fois | [ATD], avec l'INSEED | Aucun | [à recenser] |
+| `ESP` | [Espaces sécurisés sectoriels](sectoral-spaces/README.md) | Partager les données d'un secteur entre acteurs certifiés | Ministère sectoriel, opérateur technique [ATD] | Aucun | Aucun |
+| `CAG` | [Concepteur d'agents et de MCP](agent-builder/README.md) | Construire, enregistrer et superviser les agents IA | [ATD], avec le Togo AI Lab [à confirmer] | Aucun | Marché Bayes Impact en préparation |
 
-La place de marché électronique (*E-Marketplace*) de GovStack n'est pas reprise dans le périmètre TOGOSTACK (`DA-20`). Les aspects d'infrastructure relèvent des [Profils de déploiement](../architecture/deployment-profiles.md) (`togostack-profils`) et la planification est rattachée à la brique [Guichet et workflow](registration-and-workflow/README.md).
+## 2. Vue d'ensemble
 
-## Catalogue des 23 briques par groupe fonctionnel
-
-### 1. Identité et confiance
-
-| Brique | Identifiant | Disponibilité | Version et état | Équivalent GovStack |
-|---|---|---|---|---|
-| [Identité](identity/README.md) | `togostack-bb-identite` | `Documentée` | `0.3` · `Projet` | [Identity](https://specs.govstack.global/identity) |
-| [Autorisations fines](authorization/README.md) | `togostack-bb-autorisations` | `À venir` | `Non renseigné` | Aucun |
-| [Consentement](consent/README.md) | `togostack-bb-consentement` | `À venir` | `Non renseigné` | [Consent](https://specs.govstack.global/consent) |
-| [Habilitation des tiers](third-party-accreditation/README.md) | `togostack-bb-habilitation` | `À venir` | `Non renseigné` | Aucun |
-| [Signature électronique](electronic-signature/README.md) | `togostack-bb-signature` | `À venir` | `Non renseigné` | [E-Signature](https://specs.govstack.global/esignature) |
-| [Portefeuille et attestations vérifiables](wallet/README.md) | `togostack-bb-portefeuille` | `À venir` | `Non renseigné` | [Wallet](https://specs.govstack.global/wallet) |
-
-### 2. Interopérabilité et échanges
-
-| Brique | Identifiant | Disponibilité | Version et état | Équivalent GovStack |
-|---|---|---|---|---|
-| [Médiateur d'échange](information-mediator/README.md) | `togostack-bb-mediateur` | `Documentée` | `0.1.0` · `Projet` | [Information Mediator](https://specs.govstack.global/information-mediator) |
-| [Messagerie et notifications](messaging/README.md) | `togostack-bb-messagerie` | `À venir` | `Non renseigné` | [Messaging](https://specs.govstack.global/messaging) |
-
-### 3. Services numériques
-
-| Brique | Identifiant | Disponibilité | Version et état | Équivalent GovStack |
-|---|---|---|---|---|
-| [Guichet et workflow](registration-and-workflow/README.md) | `togostack-bb-guichet` | `À venir` | `Non renseigné` | [Workflow](https://specs.govstack.global/workflow) et Registration |
-| [Paiements](payments/README.md) | `togostack-bb-paiement` | `À venir` | `Non renseigné` | [Payments](https://specs.govstack.global/payments) |
-| [Bureau de travail et GED](digital-workplace/README.md) | `togostack-bb-bureau` | `À venir` | `Non renseigné` | Aucun |
-| [Backend métier](business-backend/README.md) | `togostack-bb-backend` | `À venir` | `Non renseigné` | Aucun |
-| [Archivage électronique](electronic-archiving/README.md) | `togostack-bb-archivage` | `À venir` | `Non renseigné` | Aucun |
-
-### 4. Données et décisionnel
-
-| Brique | Identifiant | Disponibilité | Version et état | Équivalent GovStack |
-|---|---|---|---|---|
-| [Catalogue et gouvernance des données](data-catalog/README.md) | `togostack-bb-catalogue` | `À venir` | `Non renseigné` | Aucun |
-| [Registres et référentiels](digital-registries/README.md) | `togostack-bb-referentiels` | `À venir` | `Non renseigné` | [Digital Registries](https://specs.govstack.global/registries) |
-| [Lac et produits de données](data-platform/README.md) | `togostack-bb-donnees` | `À venir` | `Non renseigné` | Aucun |
-| [Décisionnel et tableaux de bord](business-intelligence/README.md) | `togostack-bb-decisionnel` | `À venir` | `Non renseigné` | Aucun |
-| [Information géographique](gis/README.md) | `togostack-bb-sig` | `À venir` | `Non renseigné` | [GIS](https://specs.govstack.global/gis) |
-
-### 5. Intelligence artificielle
-
-| Brique | Identifiant | Disponibilité | Version et état | Équivalent GovStack |
-|---|---|---|---|---|
-| [Base de connaissance fédérée](knowledge-base/README.md) | `togostack-bb-connaissance` | `À venir` | `Non renseigné` | Aucun |
-| [Passerelle de modèles et d'outils](ai-gateway/README.md) | `togostack-bb-passerelle` | `À venir` | `Non renseigné` | Aucun |
-| [Registre des agents IA](agent-registry/README.md) | `togostack-bb-registre` | `À venir` | `Non renseigné` | Aucun |
-| [Concepteur d'agents IA et de serveurs MCP](agent-builder/README.md) | `togostack-bb-concepteur` | `À venir` | `Non renseigné` | Aucun |
-| [Observabilité et sûreté de l'IA](ai-observability/README.md) | `togostack-bb-surete` | `À venir` | `Non renseigné` | Aucun |
-
-## Dépendances identifiées entre briques
-
-Les dépendances actuellement décrites par les spécifications `Identité` (`0.3`) et `Médiateur d'échange` (`0.1.0`) sont représentées ci-dessous.
-
-```mermaid
-flowchart LR
-    ID["togostack-bb-identite<br/>Identité"] --> MED["togostack-bb-mediateur<br/>Médiateur d'échange"]
-    ID --> REF["togostack-bb-referentiels<br/>Registres et référentiels"]
-    ID --> CON["togostack-bb-concepteur<br/>Concepteur d'agents IA et MCP"]
-    ID --> SIG["togostack-bb-signature<br/>Signature électronique"]
-    MED --> ID
-    MED --> AUT["togostack-bb-autorisations<br/>Autorisations fines"]
-    MED --> HAB["togostack-bb-habilitation<br/>Habilitation des tiers"]
-    MED --> CST["togostack-bb-consentement<br/>Consentement"]
-    MED --> CAT["togostack-bb-catalogue<br/>Catalogue des données"]
-    MED --> REF
-    MED --> GUI["togostack-bb-guichet<br/>Guichet et workflow"]
+```
+ Canaux        Web · mobile · USSD et SMS · guichet · agents IA
+               ────────────────────────────────────────────────
+ Parcours      DEM démarches     PAI paiement    NOT notification
+               ────────────────────────────────────────────────
+ IA            CAG agents et serveurs MCP
+               ────────────────────────────────────────────────
+ Données       CAT catalogue   LAC produits   DEC indicateurs
+               ESP espaces sectoriels (santé en premier)
+               ────────────────────────────────────────────────
+ Fondations    IDN identité   ECH échange   SIG signature
+               REG registres  ARC archivage
+               ────────────────────────────────────────────────
+ Infrastructure  RSIA · PKI gouvernementale · hébergement
 ```
 
-| Brique | Dépendances déclarées |
+## 3. Ordre de rédaction proposé
+
+L'ordre suit les dépendances : une fiche n'est finalisée qu'après celles dont elle dépend.
+
+| Vague | Briques | Raison |
+|---|---|---|
+| 1. Fondations | `ECH`, `SIG`, `REG` | Toutes les autres briques en dépendent ; l'existant (RSIA, PKI) est documenté |
+| 2. Parcours | `DEM`, `PAI`, `NOT`, `ARC` | Nécessaires aux trois services du marché Bayes Impact |
+| 3. Données | `CAT`, `LAC`, `DEC`, `ESP` | À caler sur la mission Keyrus (politique nationale de la donnée) |
+| 4. IA | `CAG` | S'appuie sur toutes les autres : chaque brique est exposée aux agents |
+
+## 4. Tableau des dépendances
+
+Lecture : la brique en ligne dépend des briques cochées.
+
+| | IDN | ECH | SIG | REG | DEM | PAI | NOT | ARC | CAT | LAC |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `ECH` | | | ● | ● | | | | | | |
+| `SIG` | ● | | | | | | | | | |
+| `REG` | ● | ● | | | | | | | | |
+| `DEM` | ● | ● | ● | ● | | ● | ● | ● | | |
+| `PAI` | ● | ● | | ● | | | ● | | | |
+| `NOT` | ● | | | | | | | | | |
+| `ARC` | ● | | ● | ● | | | | | | |
+| `CAT` | ● | ● | | ● | | | | | | |
+| `LAC` | | ● | | ● | | | | | ● | |
+| `DEC` | ● | | | | | | | | ● | ● |
+| `ESP` | ● | ● | ● | ● | | | | ● | ● | |
+| `CAG` | ● | ● | | | ● | | ● | ● | ● | ● |
+
+## 5. Ce qui n'est pas une brique
+
+| Sujet | Traitement proposé | Raison |
+|---|---|---|
+| RSIA, PKI gouvernementale, hébergement | Infrastructures, citées en dépendance | Elles portent les briques ; `ECH` et `SIG` en fixent le contrat d'usage |
+| Consentement | Traité dans `IDN` (connexion) et `ESP` (données sectorielles) | Une brique séparée doublerait TogoConnect |
+| Architecture embarquée | Profil transversal « nœud embarqué », rédigé à partir des sections « mode contraint » des fiches | Elle traverse toutes les briques ; à transformer en brique si un matériel commun est retenu |
+| Guide « Se connecter à la TOGOSTACK » | Document séparé | Étapes pratiques, hors fiche |
+
+## 6. Points à arbitrer
+
+| Point | Proposition |
 |---|---|
-| `togostack-bb-identite` | Médiateur d'échange (`RSIA`), PKI gouvernementale (`CDA`), Registres et référentiels, Concepteur d'agents IA et de serveurs MCP ; fournit l'authentification et l'identité pivot aux autres briques dont Signature électronique |
-| `togostack-bb-mediateur` | Identité, Autorisations fines, Habilitation des tiers, Consentement, Catalogue et gouvernance des données, Registres et référentiels, Guichet et workflow |
+| Liste et découpage | Douze briques en plus de l'Identité |
+| Codes | Ceux du tableau 1 ; ils seront inscrits au socle commun après validation |
+| Démarches et workflow | Une seule brique `DEM` ; GovStack en compte deux |
+| Passerelle de modèles | Incluse dans `CAG` ; à détacher si elle sert d'autres usages que les agents |
+| Opérateurs entre crochets | À désigner : paiement, archivage, briques de données |
+| Architecture embarquée | Profil transversal, et non brique |
+
+## Documents transversaux des briques
+
+- [Socle commun (`v0.2`)](common-foundation.md)
+- [Règles de rédaction et modèle de fiche (`v0.1`)](sheet-template.md)

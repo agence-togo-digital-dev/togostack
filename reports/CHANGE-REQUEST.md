@@ -6,20 +6,14 @@
 
 | Rubrique | Contenu |
 |---|---|
-| Référence | `DM-togostack-global-0002` *(numéro proposé pour enregistrement par le secrétariat)* |
-| Titre | Intégration du corpus V2 (`A1 v0.4`, `A10`, `A2` à `A8`, `B1` à `B13 v0.2`) et mise en conformité éditoriale selon `Directive.md` |
-| Demandeur | Équipe éditoriale / Gouvernance digitale de l'ATD ; aucun intérêt à déclarer |
-| Spécifications visées | Ensemble des 21 livrables V2 (`0.4.0` / `0.2.0`) et brique `Identité` (`0.3`, plan 12 chapitres, schémas JSON et OpenAPI mandats) |
-| Éléments touchés | `docs/`, `_templates/`, `gitbook-docs.yaml`, `scripts/`, `reports/`, `.gitignore` |
-| Type de changement | Mise à jour documentaire V2 et harmonisation éditoriale |
-| Motif | Publication des 8 nouveaux textes normatifs V2 (`B3`, `B7` à `B13`), intégration des versions révisées (`A1` à `A10`, `B1`, `B2`, `B4` à `B6`), retrait des illustrations « coming soon » et mise en conformité avec `Directive.md`. |
-| Effet sur la version | Tous les livrables V2 sont publiés en version de travail (`0.4.0` / `0.2.0`) à l'état `Projet`. |
-| Effet sur la conformité | Couverture automatique de validation étendue aux préfixes `REF`, `PRI`, `INT`, `CAD`, `PRF`, `SUR`, `RES`, `MOD`, `PAT`, `EMB`, `ESP`, `GOV`, `PRO`, `CTB`, `GLO`, `REG`, `EXI`. |
-| Effet sur l'existant | Mise à jour de l'état des lieux (`togostack-existant` `0.2.0`). |
-| Liens et décisions associées | `DA-01` à `DA-38` (`togostack-decisions` `0.2.0`). |
+| Référence | `DM-togostack-global-0003` *(numéro proposé pour enregistrement par le secrétariat)* |
+| Titre | Mise à jour des 13 briques validées (`TOGOSTACK-20261222T105013Z-1-001.zip`), publication du Socle commun `v0.2` et mise en commentaire du reste |
+| Demandeur | Équipe éditoriale / Gouvernance digitale de l'ATD |
+| Spécifications visées | `IDN` (`0.5`), `ECH` (`0.2`), `SIG` (`0.1`), `REG` (`0.2`), `DEM` (`0.2`), `PAI` (`0.1`), `NOT` (`0.2`), `ARC` (`0.1`), `CAT` (`0.1`), `LAC` (`0.1`), `DEC` (`0.1`), `ESP` (`0.1`), `CAG` (`0.1`), `Socle commun` (`0.2`), `Modèle de fiche` (`0.1`), `Catalogue` (`0.1`) |
+| Éléments touchés | `docs/building-blocks/`, `docs/SUMMARY.md`, `gitbook-docs.yaml`, `scripts/`, `reports/`, `.gitignore` |
+| Effet sur la navigation | Seules les 13 briques validées, le catalogue, le socle commun et le modèle de fiche restent exposés dans `docs/SUMMARY.md` et `gitbook-docs.yaml` ; le reste est commenté. |
 
-## 2. Points à arbitrer séparément
+## 2. Points restant à compléter
 
-1. Statuer sur l'écart entre le périmètre à 21 briques (`DA-19`, `B1`, `A10`) et le catalogue maintenu à 23 briques (`A8`).
-2. Planifier la mise à niveau V2 des spécifications de briques `Identité et délégation` (`v0.1.0`) et `Médiateur d'échange` (`v0.1.0`) pour aligner `KF-01`/`CR-01`, les mots-clés normatifs en capitales et la règle « agent public / agent IA ».
-3. Arrêter les valeurs ouvertes (`DA-23` à `DA-37`) avant passage des spécifications à l'état `Candidate`.
+1. Joindre les schémas JSON et fichiers OpenAPI manquants pour `IDN` (`v0.5`), `ECH`, `REG`, `DEM` et `NOT` (`41` références).
+2. Vérifier l'harmonisation de version entre `TOGOSTACK_Brique_Echange_de_donnees_Specification_v0.1.md` (nom de fichier `v0.1`, en-tête `0.2`) et `TOGOSTACK_Catalogue_des_briques_v0.1.md` (qui cite `Identité` en `0.4` alors que le zip contient `0.5`).

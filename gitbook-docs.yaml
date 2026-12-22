@@ -4,39 +4,39 @@ version: 1
 site:
   title: TOGOSTACK Specifications
   structure:
-    - type: section
-      key: section-overview
-      title: Vue d'ensemble
-      path: overview
-      default: true
-      children:
-        - type: space
-          key: space-overview
-          title: Vue d'ensemble
-          path: overview
-          default: true
-          content:
-            directory: ./docs/overview
-            language: fr
+    # - type: section
+    #   key: section-overview
+    #   title: Vue d'ensemble
+    #   path: overview
+    #   children:
+    #     - type: space
+    #       key: space-overview
+    #       title: Vue d'ensemble
+    #       path: overview
+    #       default: true
+    #       content:
+    #         directory: ./docs/overview
+    #         language: fr
 
-    - type: section
-      key: section-architecture
-      title: Architecture
-      path: architecture
-      children:
-        - type: space
-          key: space-architecture
-          title: Architecture
-          path: architecture
-          default: true
-          content:
-            directory: ./docs/architecture
-            language: fr
+    # - type: section
+    #   key: section-architecture
+    #   title: Architecture
+    #   path: architecture
+    #   children:
+    #     - type: space
+    #       key: space-architecture
+    #       title: Architecture
+    #       path: architecture
+    #       default: true
+    #       content:
+    #         directory: ./docs/architecture
+    #         language: fr
 
     - type: section
       key: section-building-blocks
       title: Briques
       path: building-blocks
+      default: true
       children:
         - type: space
           key: space-building-blocks
@@ -47,72 +47,72 @@ site:
             directory: ./docs/building-blocks
             language: fr
 
-    - type: section
-      key: section-ai-native
-      title: Natif IA
-      path: ai-native
-      children:
-        - type: space
-          key: space-ai-native
-          title: Natif IA
-          path: ai-native
-          default: true
-          content:
-            directory: ./docs/ai-native
-            language: fr
+    # - type: section
+    #   key: section-ai-native
+    #   title: Natif IA
+    #   path: ai-native
+    #   children:
+    #     - type: space
+    #       key: space-ai-native
+    #       title: Natif IA
+    #       path: ai-native
+    #       default: true
+    #       content:
+    #         directory: ./docs/ai-native
+    #         language: fr
 
-    - type: section
-      key: section-service-patterns
-      title: Patrons de services
-      path: service-patterns
-      children:
-        - type: space
-          key: space-service-patterns
-          title: Patrons de services
-          path: service-patterns
-          default: true
-          content:
-            directory: ./docs/service-patterns
-            language: fr
+    # - type: section
+    #   key: section-service-patterns
+    #   title: Patrons de services
+    #   path: service-patterns
+    #   children:
+    #     - type: space
+    #       key: space-service-patterns
+    #       title: Patrons de services
+    #       path: service-patterns
+    #       default: true
+    #       content:
+    #         directory: ./docs/service-patterns
+    #         language: fr
 
-    - type: section
-      key: section-use-cases
-      title: Cas d'usage
-      path: use-cases
-      children:
-        - type: space
-          key: space-use-cases
-          title: Cas d'usage
-          path: use-cases
-          default: true
-          content:
-            directory: ./docs/use-cases
-            language: fr
+    # - type: section
+    #   key: section-use-cases
+    #   title: Cas d'usage
+    #   path: use-cases
+    #   children:
+    #     - type: space
+    #       key: space-use-cases
+    #       title: Cas d'usage
+    #       path: use-cases
+    #       default: true
+    #       content:
+    #         directory: ./docs/use-cases
+    #         language: fr
 
-    - type: section
-      key: section-sectoral-implementations
-      title: Implémentations sectorielles
-      path: sectoral-implementations
-      children:
-        - type: space
-          key: space-sectoral-implementations
-          title: Implémentations sectorielles
-          path: sectoral-implementations
-          default: true
-          content:
-            directory: ./docs/sectoral-implementations
-            language: fr
+    # - type: section
+    #   key: section-sectoral-implementations
+    #   title: Implémentations sectorielles
+    #   path: sectoral-implementations
+    #   children:
+    #     - type: space
+    #       key: space-sectoral-implementations
+    #       title: Implémentations sectorielles
+    #       path: sectoral-implementations
+    #       default: true
+    #       content:
+    #         directory: ./docs/sectoral-implementations
+    #         language: fr
 
-    - type: section
-      key: section-compliance
-      title: Conformité
-      path: compliance
-      children:
-        - type: space
-          key: space-compliance
-          title: Conformité
-          path: compliance
-          default: true
-          content:
-            directory: ./docs/compliance
-            language: fr
+    # - type: section
+    #   key: section-compliance
+    #   title: Conformité
+    #   path: compliance
+    #   children:
+    #     - type: space
+    #       key: space-compliance
+    #       title: Conformité
+    #       path: compliance
+    #       default: true
+    #       content:
+    #         directory: ./docs/compliance
+    #         language: fr

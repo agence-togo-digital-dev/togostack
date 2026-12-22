@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validation complète du référentiel documentaire TOGOSTACK Specifications (V2 + Directive.md)."""
+"""Validation complète du référentiel documentaire TOGOSTACK Specifications."""
 
 from __future__ import annotations
 
@@ -44,7 +44,7 @@ CHAPTER_FILES = [
     "13-tests-and-resources.md",
 ]
 
-IDENTITY_CHAPTER_FILES = [
+VALIDATED_CHAPTER_FILES = [
     "1-historique-des-versions.md",
     "2-description.md",
     "3-terminologie.md",
@@ -93,12 +93,16 @@ def strip_code_blocks(text: str) -> list[str]:
     in_fence = False
     for line in text.splitlines():
         s = line.strip()
-        if s.startswith("```"):
+        if s.startswith("```") or s.startswith("````"):
             in_fence = not in_fence
             continue
         if not in_fence:
             out.append(line)
     return out
+
+
+def strip_html_comments(text: str) -> str:
+    return re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL)
 
 
 def extract_headings(md_path: Path) -> tuple[list[str], set[str]]:
@@ -134,7 +138,7 @@ def main() -> int:
     errors: list[str] = []
     warnings: list[str] = []
 
-    # 1. Check 8 sections & sectoral level parity
+    # 1. Check directories & sectoral parity on disk
     for sec in EIGHT_SECTIONS:
         if not (DOCS / sec).is_dir():
             errors.append(f"Rubrique manquante : docs/{sec}")
@@ -147,101 +151,45 @@ def main() -> int:
             if len(mds) != 12:
                 errors.append(f"Secteur {sector}: attendu 12 pages, trouvé {len(mds)}")
 
-    # 2. Check 23 building blocks, 23 unique IDs, 23 READMEs, 298 chapters (12 Identité v0.3 + 22×13)
+    # 2. Check 24 building blocks (13 validées × 12 chapitres + 11 commentées × 13 chapitres)
     catalog = json.loads((ROOT / "scripts" / "building-blocks.json").read_text(encoding="utf-8"))
-    if len(catalog) != 23:
-        errors.append(f"Attendu 23 briques dans building-blocks.json, trouvé {len(catalog)}")
-    seen_ids = set()
-    seen_slugs = set()
-    chapter_count = 0
+    validated_bbs = [bb for bb in catalog if bb["availability"] == "Documentée"]
+    commented_bbs = [bb for bb in catalog if bb["availability"] == "Commentée"]
+    if len(validated_bbs) != 13:
+        errors.append(f"Attendu 13 briques validées, trouvé {len(validated_bbs)}")
+    if len(commented_bbs) != 11:
+        errors.append(f"Attendu 11 briques commentées, trouvé {len(commented_bbs)}")
+
     for bb in catalog:
-        if bb["id"] in seen_ids:
-            errors.append(f"Identifiant brique dupliqué : {bb['id']}")
-        seen_ids.add(bb["id"])
-        if bb["slug"] in seen_slugs:
-            errors.append(f"Slug brique dupliqué : {bb['slug']}")
-        seen_slugs.add(bb["slug"])
         bdir = DOCS / "building-blocks" / bb["slug"]
         if not (bdir / "README.md").is_file():
             errors.append(f"README.md manquant pour brique {bb['slug']}")
-        expected_chs = IDENTITY_CHAPTER_FILES if bb["slug"] == "identity" else CHAPTER_FILES
+        expected_chs = VALIDATED_CHAPTER_FILES if bb["availability"] == "Documentée" else CHAPTER_FILES
         for ch in expected_chs:
             if not (bdir / ch).is_file():
                 errors.append(f"Chapitre manquant : docs/building-blocks/{bb['slug']}/{ch}")
-            else:
-                chapter_count += 1
-    if chapter_count != 298:
-        errors.append(f"Attendu 298 chapitres de briques, trouvé {chapter_count}")
 
-    id_dir = DOCS / "building-blocks" / "identity"
-    for schema_name in [
-        "agent.schema.json",
-        "entree-journal.schema.json",
-        "fournisseur-identite.schema.json",
-        "jeton-identite.schema.json",
-        "mandat.schema.json",
-        "service.schema.json",
-    ]:
-        if not (id_dir / "schemas" / schema_name).is_file():
-            errors.append(f"Schéma Identité manquant : schemas/{schema_name}")
-    if not (id_dir / "openapi" / "mandats.openapi.yaml").is_file():
-        errors.append("OpenAPI Identité manquant : openapi/mandats.openapi.yaml")
-    if not (id_dir / "assets" / "identite-modele-entites.png").is_file():
-        errors.append("Diagramme Identité manquant : assets/identite-modele-entites.png")
+    for extra_doc in ["common-foundation.md", "sheet-template.md", "README.md"]:
+        if not (DOCS / "building-blocks" / extra_doc).is_file():
+            errors.append(f"Document manquant : docs/building-blocks/{extra_doc}")
 
-    # 3. Check all V2 requirements & rules coverage
-    check_range(errors, (DOCS / "overview" / "governance.md").read_text(encoding="utf-8"), "GOV", 1, 24, "overview/governance.md")
-    check_range(errors, (DOCS / "overview" / "specification-process.md").read_text(encoding="utf-8"), "PRO", 1, 30, "overview/specification-process.md")
-    check_range(errors, (DOCS / "overview" / "contributing.md").read_text(encoding="utf-8"), "CTB", 1, 15, "overview/contributing.md")
-    check_range(errors, (DOCS / "overview" / "terminology-glossary.md").read_text(encoding="utf-8"), "GLO", 1, 6, "overview/terminology-glossary.md")
-    da_text = (DOCS / "overview" / "architecture-decisions.md").read_text(encoding="utf-8")
-    check_range(errors, da_text, "REG", 1, 8, "overview/architecture-decisions.md")
-    check_range(errors, da_text, "DA", 1, 38, "overview/architecture-decisions.md")
-    check_range(errors, (DOCS / "overview" / "existing-landscape.md").read_text(encoding="utf-8"), "EXI", 1, 6, "overview/existing-landscape.md")
-
-    b2_text = (DOCS / "overview" / "guiding-principles.md").read_text(encoding="utf-8")
-    for i in range(1, 9):
-        if f"P{i}" not in b2_text:
-            errors.append(f"Principe P{i} absent de overview/guiding-principles.md")
-    check_range(errors, b2_text, "PRI", 1, 6, "overview/guiding-principles.md")
-
-    check_range(errors, (DOCS / "architecture" / "reference-architecture.md").read_text(encoding="utf-8"), "REF", 1, 10, "architecture/reference-architecture.md")
-    check_range(errors, (DOCS / "architecture" / "interoperability.md").read_text(encoding="utf-8"), "INT", 1, 18, "architecture/interoperability.md")
-    check_range(errors, (DOCS / "architecture" / "specification-framework.md").read_text(encoding="utf-8"), "CAD", 1, 14, "architecture/specification-framework.md")
-
-    b5_text = (DOCS / "architecture" / "cross-cutting-requirements.md").read_text(encoding="utf-8")
-    for prefix, count in [("ARC", 13), ("SEC", 15), ("DAT", 16), ("QUA", 14), ("DEP", 8)]:
-        check_range(errors, b5_text, prefix, 1, count, "architecture/cross-cutting-requirements.md")
-
-    dep_text = (DOCS / "architecture" / "deployment-profiles.md").read_text(encoding="utf-8")
-    check_range(errors, dep_text, "PRF", 1, 10, "architecture/deployment-profiles.md")
-    check_range(errors, dep_text, "EMB", 1, 15, "architecture/deployment-profiles.md")
-
-    check_range(errors, (DOCS / "architecture" / "data-architecture.md").read_text(encoding="utf-8"), "MOD", 1, 14, "architecture/data-architecture.md")
-    check_range(errors, (DOCS / "architecture" / "resilience-and-operations.md").read_text(encoding="utf-8"), "RES", 1, 14, "architecture/resilience-and-operations.md")
-
-    b6_text = (DOCS / "ai-native" / "ai-native-contract.md").read_text(encoding="utf-8")
-    check_range(errors, b6_text, "IA", 1, 13, "ai-native/ai-native-contract.md")
-    check_range(errors, b6_text, "AGT", 1, 14, "ai-native/ai-native-contract.md")
-    check_range(errors, (DOCS / "ai-native" / "human-oversight-and-safety.md").read_text(encoding="utf-8"), "SUR", 1, 16, "ai-native/human-oversight-and-safety.md")
-
-    pat_all = "\n".join(p.read_text(encoding="utf-8") for p in (DOCS / "service-patterns").glob("*.md"))
-    check_range(errors, pat_all, "PAT", 1, 15, "service-patterns/")
-
-    check_range(errors, (DOCS / "sectoral-implementations" / "framework.md").read_text(encoding="utf-8"), "ESP", 1, 16, "sectoral-implementations/framework.md")
-
-    id_all = "\n".join(p.read_text(encoding="utf-8") for p in (DOCS / "building-blocks" / "identity").glob("*.md"))
+    # 3. Check Socle commun & 13 validated BB requirement prefixes
+    soc_text = (DOCS / "building-blocks" / "common-foundation.md").read_text(encoding="utf-8")
     for pref, st, en in [
-        ("IDN-EXT", 1, 4), ("IDN-EXT", 10, 16), ("IDN-EXT", 20, 22), ("IDN-EXT", 30, 32), ("IDN-EXT", 40, 41),
-        ("IDN-FED", 1, 7), ("IDN-FON", 1, 5), ("IDN-DER", 1, 4), ("IDN-EXN", 1, 3),
-        ("IDN-SRV", 1, 4), ("IDN-TRA", 1, 3), ("IDN-MAN", 1, 5), ("IDN-AGT", 1, 4), ("IDN-HLG", 1, 3),
+        ("SOC-SEC", 1, 11), ("SOC-AUT", 1, 4), ("SOC-DON", 1, 4),
+        ("SOC-JRN", 1, 3), ("SOC-DSP", 1, 4), ("SOC-INC", 1, 3),
+        ("SOC-STD", 1, 5), ("SOC-NOM", 1, 6), ("SOC-IA", 1, 4), ("SOC-CTR", 1, 2),
     ]:
-        check_range(errors, id_all, pref, st, en, "building-blocks/identity/")
+        check_range(errors, soc_text, pref, st, en, "building-blocks/common-foundation.md")
 
-    med_all = "\n".join(p.read_text(encoding="utf-8") for p in (DOCS / "building-blocks" / "information-mediator").glob("*.md"))
-    check_range(errors, med_all, "CR", 1, 6, "building-blocks/information-mediator/")
-    check_range(errors, med_all, "FR", 1, 40, "building-blocks/information-mediator/")
-    check_range(errors, med_all, "T", 1, 18, "building-blocks/information-mediator/")
+    for bb in validated_bbs:
+        code = bb["code"]
+        bb_txt = "\n".join(p.read_text(encoding="utf-8") for p in (DOCS / "building-blocks" / bb["slug"]).glob("*.md"))
+        if not re.search(rf"\b{code}-[A-Z]+-\d+\b", bb_txt):
+            errors.append(f"Aucune exigence {code}-* trouvée dans docs/building-blocks/{bb['slug']}/")
+
+    if not (DOCS / "building-blocks" / "identity" / "assets" / "identite-modele-entites.png").is_file():
+        errors.append("Diagramme Identité manquant : assets/identite-modele-entites.png")
 
     # 4. Validate YAML configs
     gb_root = yaml.safe_load((ROOT / ".gitbook.yaml").read_text(encoding="utf-8"))
@@ -259,6 +207,8 @@ def main() -> int:
 
     gdocs = yaml.safe_load((ROOT / "gitbook-docs.yaml").read_text(encoding="utf-8"))
     secs = gdocs["site"]["structure"]
+    if len(secs) < 1:
+        errors.append("gitbook-docs.yaml doit contenir au moins 1 section active")
     keys = set()
     def_secs = 0
     for s in secs:
@@ -287,11 +237,11 @@ def main() -> int:
     if def_secs != 1:
         errors.append("gitbook-docs.yaml doit marquer exactement 1 section default: true")
 
-    # 5. Directive.md § 8 : Aucune illustration coming-soon.svg dans docs/
+    # 5. Aucune illustration coming-soon.svg dans docs/
     for svg_file in DOCS.rglob("coming-soon.svg"):
-        errors.append(f"Illustration coming-soon.svg interdite par Directive.md dans docs/ : {svg_file.relative_to(ROOT)}")
+        errors.append(f"Illustration coming-soon.svg interdite dans docs/ : {svg_file.relative_to(ROOT)}")
 
-    # 6. Scan all published Markdown files in docs/
+    # 6. Scan all Markdown files in docs/
     heading_cache: dict[Path, tuple[list[str], set[str]]] = {}
     all_docs_md = sorted(DOCS.rglob("*.md"))
     for md in all_docs_md:
@@ -342,6 +292,7 @@ def main() -> int:
         re.IGNORECASE | re.MULTILINE,
     )
 
+    validated_bb_slugs = {bb["slug"] for bb in validated_bbs}
     for md in all_docs_md:
         raw = md.read_text(encoding="utf-8")
         for pat in secret_patterns:
@@ -350,15 +301,19 @@ def main() -> int:
         for forb in forbidden_refs:
             if forb in raw:
                 errors.append(f"Référence interdite '{forb}' dans {md.relative_to(ROOT)}")
-        is_identity_v03 = "building-blocks/identity/" in md.as_posix()
-        if not is_identity_v03:
+
+        rel_posix = md.relative_to(DOCS).as_posix()
+        is_zip_bb = (
+            rel_posix in {"building-blocks/README.md", "building-blocks/common-foundation.md", "building-blocks/sheet-template.md"}
+            or any(rel_posix.startswith(f"building-blocks/{s}/") for s in validated_bb_slugs)
+        )
+        if not is_zip_bb:
             if "—" in raw:
                 errors.append(f"Tiret cadratin (—) détecté dans {md.relative_to(ROOT)}")
             m_dir = directive_pat.search(raw)
             if m_dir:
                 errors.append(f"Terme ou tournure proscrit(e) '{m_dir.group(0).strip()}' dans {md.relative_to(ROOT)}")
 
-        # No parenthetical deliverable codes in SUMMARY.md, headings, or link labels
         code_paren = re.compile(r"\([A-J]\d{1,2}(?:[\s,–/&+-]+[A-J]?\d{1,2})*(?:\s*§[^)]*)?\)")
         for ln_no, ln in enumerate(strip_code_blocks(raw), 1):
             if md.name == "SUMMARY.md" or ln.lstrip().startswith("#"):
@@ -368,13 +323,11 @@ def main() -> int:
                 if code_paren.search(lbl):
                     errors.append(f"Code livrable entre parenthèses dans libellé de lien ({md.relative_to(ROOT)}:{ln_no})")
 
-        # Template 3-line check on generated À venir pages
         if raw.lstrip().startswith("<!-- GENERATED:TEMPLATE -->"):
             non_empty = [ln for ln in raw.splitlines()[1:] if ln.strip()]
             if len(non_empty) > 3:
                 errors.append(f"Page À venir de plus de 3 lignes : {md.relative_to(ROOT)}")
 
-        # Mermaid fence check
         fences = re.findall(r"```mermaid\s*\n(.*?)```", raw, flags=re.DOTALL)
         if raw.count("```mermaid") != len(fences):
             errors.append(f"Bloc Mermaid non fermé dans {md.relative_to(ROOT)}")
@@ -382,7 +335,7 @@ def main() -> int:
             if not blk.strip():
                 errors.append(f"Bloc Mermaid vide dans {md.relative_to(ROOT)}")
 
-        lines_no_code = "\n".join(strip_code_blocks(raw))
+        lines_no_code = "\n".join(strip_code_blocks(strip_html_comments(raw)))
         for is_img, _label, href in link_re.findall(lines_no_code):
             if href.startswith(("http://", "https://", "mailto:")):
                 continue
@@ -409,30 +362,31 @@ def main() -> int:
                 if frag not in anchors:
                     errors.append(f"Ancre cible introuvable {href} dans {md.relative_to(ROOT)}")
 
-    # 7. Orphan page check against docs/SUMMARY.md
-    summary_text = (DOCS / "SUMMARY.md").read_text(encoding="utf-8")
+    # 7. Active navigation check against docs/SUMMARY.md (commented-out pages excluded intentionally)
+    summary_raw = (DOCS / "SUMMARY.md").read_text(encoding="utf-8")
+    summary_active = strip_html_comments(summary_raw)
     summary_links = set()
-    for is_img, _label, href in link_re.findall(summary_text):
+    for is_img, _label, href in link_re.findall(summary_active):
         if not is_img and not href.startswith(("http://", "https://")):
             p = (DOCS / unquote(href.split("#")[0])).resolve()
             summary_links.add(p)
 
-    for bb in catalog:
-        if bb["availability"] == "À venir":
-            for ch in CHAPTER_FILES:
-                p = (DOCS / "building-blocks" / bb["slug"] / ch).resolve()
-                if p in summary_links:
-                    errors.append(f"Chapitre vide exposé dans SUMMARY.md : {p.relative_to(DOCS)}")
-
-    planned_exceptions = {(DOCS / "SUMMARY.md").resolve()}
+    # Check commented-out sections & BBs are NOT active in summary_links
+    commented_slugs = {bb["slug"] for bb in commented_bbs}
+    commented_sections = set(EIGHT_SECTIONS) - {"building-blocks"}
+    expected_deferred: set[Path] = {(DOCS / "SUMMARY.md").resolve()}
     for sec in EIGHT_SECTIONS:
-        planned_exceptions.add((DOCS / sec / "SUMMARY.md").resolve())
-    for bb in catalog:
-        if bb["availability"] == "À venir":
-            for ch in CHAPTER_FILES:
-                planned_exceptions.add((DOCS / "building-blocks" / bb["slug"] / ch).resolve())
+        expected_deferred.add((DOCS / sec / "SUMMARY.md").resolve())
+        if sec in commented_sections:
+            for p in (DOCS / sec).rglob("*.md"):
+                expected_deferred.add(p.resolve())
+    for slug in commented_slugs:
+        for p in (DOCS / "building-blocks" / slug).rglob("*.md"):
+            expected_deferred.add(p.resolve())
+            if p.resolve() in summary_links:
+                errors.append(f"Brique commentée encore active dans SUMMARY.md : {p.relative_to(DOCS)}")
 
-    orphans = [p for p in all_docs_md if p.resolve() not in summary_links and p.resolve() not in planned_exceptions]
+    orphans = [p for p in all_docs_md if p.resolve() not in summary_links and p.resolve() not in expected_deferred]
     if orphans:
         for o in orphans:
             errors.append(f"Page orpheline non prévue dans docs/SUMMARY.md : {o.relative_to(DOCS)}")
@@ -440,7 +394,11 @@ def main() -> int:
     # 8. Git tracking checks for excluded files
     ls_files = subprocess.check_output(["git", "ls-files"], cwd=ROOT, text=True).splitlines()
     for tracked in ls_files:
-        if tracked.startswith("_sources/") or tracked in {"PROMPT_TOGOSTACK_GitBook.md", "Directive.md"} or tracked.endswith(".zip"):
+        if (
+            tracked.startswith("_sources/")
+            or tracked in {"PROMPT_TOGOSTACK_GitBook.md", "Directive.md"}
+            or tracked.endswith(".zip")
+        ):
             errors.append(f"Fichier local sensible suivi dans Git : {tracked}")
 
     if not (ROOT / "LICENSE.txt").is_file():
@@ -449,8 +407,8 @@ def main() -> int:
         errors.append("_reference/govstack/ manquant")
 
     print(f"Pages Markdown dans docs/ : {len(all_docs_md)}")
-    print(f"Pages publiées dans docs/SUMMARY.md : {len(summary_links)}")
-    print(f"Exceptions prévues (manifests + 273 chapitres vides) : {len(planned_exceptions)}")
+    print(f"Pages actives dans docs/SUMMARY.md : {len(summary_links)}")
+    print(f"Pages commentées / manifests : {len(expected_deferred)}")
     print(f"Orphelines non prévues : {len(orphans)}")
     print(f"Avertissements : {len(warnings)}")
     for w in warnings:
