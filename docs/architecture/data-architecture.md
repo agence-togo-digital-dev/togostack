@@ -1,6 +1,6 @@
 # Modèle commun de données et de connaissance
 
-`togostack-modele-donnees` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-modele-donnees` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -24,10 +24,10 @@ Ce document fixe le modèle commun de description, de classement et de classific
 |---|---|
 | Identifiant proposé | `togostack-modele-donnees` |
 | Livrable | B10 du catalogue, Modèle commun de données et de connaissance |
-| Version | 0.2.0 |
-| État | Projet |
+| Version | 1.0.0 |
+| État | Publiée |
 | S'appuie sur | Exigences transversales (B5, `togostack-cfr`), thème DAT ; principes directeurs (B2, `togostack-principes`), P2 et P6 ; briques Catalogue et gouvernance des données, Base de connaissance fédérée, Registres et référentiels ; loi n° 2019-014 du 29 octobre 2019 relative à la protection des données à caractère personnel |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Les obligations propres à ce document portent le préfixe MOD ; leur niveau s'écrit en capitales, dans la colonne Niveau et dans l'énoncé. Elles précisent les exigences DAT-01 à DAT-16 des exigences transversales (B5).
 

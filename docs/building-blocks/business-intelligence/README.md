@@ -1,6 +1,6 @@
 # Brique Décisionnel et tableaux de bord
 
-> **Statut :** projet, version 0.1, 20 décembre 2026. Premier jet ; ne vaut pas spécification adoptée.
+> **Statut :** validée, version 1.0, 22 décembre 2026. Version V1 adoptée.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
 La brique Décisionnel et tableaux de bord permet aux décideurs, aux agents publics et aux citoyens de suivre l'action publique à partir d'indicateurs définis une seule fois.
@@ -12,7 +12,7 @@ La brique Décisionnel et tableaux de bord permet aux décideurs, aux agents pub
 | **Code** | `DEC` |
 | **Opérateur** | [ATD — à confirmer], avec l'INSEED pour la statistique officielle |
 | **Autorités de contrôle** | [Instance nationale de gouvernance de la donnée], IPDCP |
-| **Version** | 0.1 |
+| **Version** | 1.0 |
 | **Dépend de** | Lac et produits de données, Catalogue des données, Identité |
 | **Utilisée par** | Cabinets, directions, collectivités, public, Concepteur d'agents |
 

@@ -1,16 +1,12 @@
 # Configuration GitBook et procédure d'exploitation (`GITBOOK-SETUP.md`)
 
-> **État :** Configuration locale prête pour revue (aucune modification distante effectuée)
+> **État :** Version V1 prête (`01`, `02`, `03` Briques validées, `04`)
 
 ## 1. Configuration active dans le dépôt
 
 1. **Mode mono-espace (`.gitbook.yaml` à la racine)** :
    - `root: ./docs/` avec `docs/README.md` et `docs/SUMMARY.md`.
-   - `docs/SUMMARY.md` expose uniquement `Catalogue des briques`, `Socle commun`, `Modèle de fiche` et les 13 briques validées (12 chapitres chacune) ; les 11 briques non validées et les rubriques `01`, `02`, `04`–`08` sont commentées (`<!-- ... -->`).
+   - `docs/SUMMARY.md` expose les rubriques `01. Vue d'ensemble`, `02. Architecture`, `03. Briques` (13 briques validées, Catalogue, Socle commun, Modèle de fiche) et `04. Natif IA`. Les 11 briques non validées et les rubriques `05` à `08` restent commentées (`<!-- ... -->`).
 2. **Mode multi-espaces (`gitbook-docs.yaml`)** :
-   - Seule la section `section-building-blocks` (`./docs/building-blocks`, `default: true`) est active ; les 7 autres sections sont commentées.
-
-## 2. Exclusions Git maintenues
-
-- `togostack-ui-ux-guidelines/` intact et exclu.
-- `.gitignore` exclut `_sources/`, `PROMPT_TOGOSTACK_GitBook.md`, `Directive.md`, `TOGOSTACK_export_*.zip` et `TOGOSTACK-*.zip`.
+   - Sections actives : `section-overview` (`default: true`), `section-architecture`, `section-building-blocks` et `section-ai-native`.
+   - Sections commentées : `section-service-patterns`, `section-use-cases`, `section-sectoral-implementations` et `section-compliance`.

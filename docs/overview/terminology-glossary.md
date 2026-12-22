@@ -1,6 +1,6 @@
 # Terminologie, conventions, glossaire et acronymes
 
-`togostack-glossaire` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-glossaire` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -31,10 +31,10 @@ Ce document fixe le vocabulaire commun de la TOGOSTACK : la définition des term
 |---|---|
 | Identifiant proposé | `togostack-glossaire` |
 | Livrable | A5 du catalogue, Glossaire |
-| Version | 0.2.0 |
-| État | Projet |
+| Version | 1.0.0 |
+| État | Publiée |
 | S'appuie sur | `togostack-cadre` (identifiants, exigences, versions), `togostack-gouvernance` (instances), `togostack-processus` (états et revues), `togostack-contribuer` (conventions de rédaction), `togostack-decisions` et `togostack-existant`, `togostack-vision` (gouvernement natif IA), `togostack-presentation` (volets de la TOGOSTACK) |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Une définition du glossaire fixe le sens d'un mot ; elle ne crée aucune obligation. Les obligations restent dans les spécifications, et la colonne « Référence » renvoie au document qui fonde ou développe chaque terme : le cadre de spécification (Cadre), un livrable du catalogue (A2, B7, F9…), ou une brique (Identité et délégation, Médiateur d'échange).
 

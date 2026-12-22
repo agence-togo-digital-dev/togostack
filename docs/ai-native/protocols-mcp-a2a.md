@@ -1,6 +1,6 @@
 # Protocoles MCP et A2A
 
-`togostack-interoperabilite` · `togostack-cfr-ia` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-interoperabilite` · `togostack-cfr-ia` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 

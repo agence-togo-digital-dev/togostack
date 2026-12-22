@@ -1,6 +1,6 @@
 # Règles de rédaction d'une fiche de brique
 
-> **Statut :** projet, version 0.1, 19 décembre 2026. Validé sur la brique Identité.
+> **Statut :** validé, version 1.0, 22 décembre 2026. Modèle applicable à l'ensemble des fiches de briques.
 
 Toutes les fiches de la TOGOSTACK suivent le même plan et les mêmes conventions. Le plan reprend celui des fiches GovStack et lui ajoute ce que le contexte togolais exige.
 

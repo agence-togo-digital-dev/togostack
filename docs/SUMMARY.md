@@ -2,7 +2,32 @@
 
 * [TOGOSTACK Specifications](README.md)
 
-## Briques
+## 01. Vue d'ensemble
+
+* [Présentation, objet et périmètre](overview/README.md)
+* [Principes directeurs](overview/guiding-principles.md)
+* [Organisation et mode de lecture](overview/reading-guide.md)
+* [État des lieux de l'existant](overview/existing-landscape.md)
+* [Charte de gouvernance](overview/governance.md)
+* [Terminologie, conventions, glossaire et acronymes](overview/terminology-glossary.md)
+* [Processus de spécification](overview/specification-process.md)
+* [Guide de contribution](overview/contributing.md)
+* [Registre des décisions d'architecture](overview/architecture-decisions.md)
+* [Historique des versions nationales](overview/version-history.md)
+
+## 02. Architecture
+
+* [Architecture : introduction](architecture/README.md)
+* [Architecture de référence](architecture/reference-architecture.md)
+* [Architecture d'interopérabilité](architecture/interoperability.md)
+* [Cadre de spécification](architecture/specification-framework.md)
+* [Exigences transversales](architecture/cross-cutting-requirements.md)
+* [Profils de déploiement et architecture embarquée](architecture/deployment-profiles.md)
+* [Modèle commun de données et de connaissance](architecture/data-architecture.md)
+* [Résilience, exploitation et support](architecture/resilience-and-operations.md)
+* [Références externes GovStack et Cloud souverain](architecture/govstack-references.md)
+
+## 03. Briques
 
 * [Catalogue des briques](building-blocks/README.md)
 * [Socle commun](building-blocks/common-foundation.md)
@@ -181,8 +206,7 @@
     * [11. Points ouverts](building-blocks/agent-builder/11-points-ouverts.md)
     * [12. Références](building-blocks/agent-builder/12-references.md)
 
-<!-- Briques et rubriques commentées (hors briques validées) :
-
+<!-- Briques hors périmètre validé (commentées) :
 * [Autorisations fines](building-blocks/authorization/README.md)
 * [Consentement](building-blocks/consent/README.md)
 * [Habilitation des tiers](building-blocks/third-party-accreditation/README.md)
@@ -194,31 +218,7 @@
 * [Passerelle de modèles et d'outils](building-blocks/ai-gateway/README.md)
 * [Registre des agents IA](building-blocks/agent-registry/README.md)
 * [Observabilité et sûreté de l'IA](building-blocks/ai-observability/README.md)
-
-## 01. Vue d'ensemble
-
-* [Présentation, objet et périmètre](overview/README.md)
-* [Principes directeurs](overview/guiding-principles.md)
-* [Organisation et mode de lecture](overview/reading-guide.md)
-* [État des lieux de l'existant](overview/existing-landscape.md)
-* [Charte de gouvernance](overview/governance.md)
-* [Terminologie, conventions, glossaire et acronymes](overview/terminology-glossary.md)
-* [Processus de spécification](overview/specification-process.md)
-* [Guide de contribution](overview/contributing.md)
-* [Registre des décisions d'architecture](overview/architecture-decisions.md)
-* [Historique des versions nationales](overview/version-history.md)
-
-## 02. Architecture
-
-* [Architecture : introduction](architecture/README.md)
-* [Architecture de référence](architecture/reference-architecture.md)
-* [Architecture d'interopérabilité](architecture/interoperability.md)
-* [Cadre de spécification](architecture/specification-framework.md)
-* [Exigences transversales](architecture/cross-cutting-requirements.md)
-* [Profils de déploiement et architecture embarquée](architecture/deployment-profiles.md)
-* [Modèle commun de données et de connaissance](architecture/data-architecture.md)
-* [Résilience, exploitation et support](architecture/resilience-and-operations.md)
-* [Références externes GovStack et Cloud souverain](architecture/govstack-references.md)
+-->
 
 ## 04. Natif IA
 
@@ -228,6 +228,8 @@
 * [Gestion du contexte, délégation et contrôle des actions](ai-native/context-and-delegation.md)
 * [Sécurité, sûreté et supervision humaine de l'IA](ai-native/human-oversight-and-safety.md)
 * [Observabilité, traçabilité et évaluation](ai-native/observability-and-evaluation.md)
+
+<!-- Rubriques commentées (hors périmètre actif) :
 
 ## 05. Patrons de services
 

@@ -1,6 +1,6 @@
 # Brique Signature électronique
 
-> **Statut :** projet, version 0.1, 20 décembre 2026. Premier jet ; ne vaut pas spécification adoptée.
+> **Statut :** validée, version 1.0, 22 décembre 2026. Version V1 adoptée.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
 La brique Signature électronique permet à une personne de signer, à une administration de cacheter un document, et à quiconque de vérifier qu'un document est authentique et n'a pas été modifié.
@@ -12,7 +12,7 @@ La brique Signature électronique permet à une personne de signer, à une admin
 | **Code** | `SIG` |
 | **Opérateur** | CDA, opérateur de la PKI gouvernementale |
 | **Autorités de contrôle** | ANCy, régulateur de la digitalisation de l'État |
-| **Version** | 0.1 |
+| **Version** | 1.0 |
 | **Dépend de** | PKI gouvernementale, Identité |
 | **Utilisée par** | Démarches, Archivage, Échange de données, Espaces sectoriels, tout service qui délivre un acte |
 

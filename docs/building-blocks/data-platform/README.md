@@ -1,6 +1,6 @@
 # Brique Lac et produits de données
 
-> **Statut :** projet, version 0.1, 20 décembre 2026. Premier jet, à caler sur la mission de politique nationale de la donnée ; ne vaut pas spécification adoptée.
+> **Statut :** validée, version 1.0, 22 décembre 2026. Version V1 adoptée.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
 La brique Lac et produits de données permet de rassembler des données venues de plusieurs administrations et de les mettre à disposition sous forme de produits préparés, documentés et tenus dans le temps.
@@ -12,7 +12,7 @@ La brique Lac et produits de données permet de rassembler des données venues d
 | **Code** | `LAC` |
 | **Opérateur** | [ATD — à confirmer] |
 | **Autorités de contrôle** | [Instance nationale de gouvernance de la donnée], IPDCP, ANCy |
-| **Version** | 0.1 |
+| **Version** | 1.0 |
 | **Dépend de** | Catalogue des données, Échange de données, Registres et référentiels |
 | **Utilisée par** | Décisionnel, Concepteur d'agents, Espaces sectoriels, administrations et chercheurs |
 

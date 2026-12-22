@@ -1,6 +1,6 @@
 # Charte de gouvernance
 
-`togostack-gouvernance` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-gouvernance` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -27,9 +27,9 @@ Ce document fixe les rôles, les instances et les règles de décision de la TOG
 |---|---|
 | Identifiant proposé | `togostack-gouvernance` |
 | Livrable | A2 du catalogue, Charte de gouvernance |
-| Version | 0.2.0 |
-| État | Projet |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Version | 1.0.0 |
+| État | Publiée |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Les obligations que pose la charte sont numérotées GOV et écrites comme les exigences du cadre de spécification (B4) : un niveau (DOIT, NE DOIT PAS, DEVRAIT, PEUT), un énoncé en une phrase qui reprend ce mot-clé en capitales, un mode de vérification (Revue ou Audit) et une origine (GovStack, cadre de spécification, catalogue des livrables, ou « Nouveau » pour une règle propre à la TOGOSTACK). Chaque section se termine par ses règles.
 

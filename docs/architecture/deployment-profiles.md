@@ -1,6 +1,6 @@
 # Profils de déploiement et architecture embarquée
 
-`togostack-profils` · Version `0.2.0` · `togostack-embarque` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-profils` · Version `1.0.0` · `togostack-embarque` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 Cette page réunit les [Profils de déploiement](#premiere-partie-profils-de-deploiement) (`togostack-profils`) et l'[Architecture embarquée pour les environnements contraints](#seconde-partie-architecture-embarquee-pour-les-environnements-contraints) (`togostack-embarque`).
 
@@ -27,10 +27,10 @@ Ce document définit les quatre profils de déploiement, les règles d'affectati
 |---|---|
 | Identifiant proposé | `togostack-profils` |
 | Livrable | B7 du catalogue, Profils de déploiement |
-| Version | 0.2.0 |
-| État | Projet |
+| Version | 1.0.0 |
+| État | Publiée |
 | S'appuie sur | Architecture de référence (B1, `togostack-architecture`) ; exigences transversales (B5, `togostack-cfr`), thème DEP ; architecture embarquée (B12, `togostack-embarque`) ; résilience, exploitation et support (B9, `togostack-resilience`) |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Les obligations propres à ce document portent le préfixe PRF ; leur niveau s'écrit en capitales, dans la colonne Niveau et dans l'énoncé. Elles complètent les exigences DEP-01 à DEP-08 des exigences transversales (B5) sans les répéter.
 
@@ -199,10 +199,10 @@ Ce document définit le sous-ensemble embarqué de la TOGOSTACK, son fonctionnem
 |---|---|
 | Identifiant proposé | `togostack-embarque` |
 | Livrable | B12 du catalogue, Architecture embarquée pour les environnements contraints |
-| Version | 0.2.0 |
-| État | Projet |
+| Version | 1.0.0 |
+| État | Publiée |
 | S'appuie sur | Profils de déploiement (B7, `togostack-profils`) ; exigences transversales (B5, `togostack-cfr`), exigences QUA-05, DEP-05 et DEP-08 ; principes directeurs (B2, `togostack-principes`), P7 ; sécurité et sûreté de l'IA (B8, `togostack-surete-ia`) |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Les obligations propres à ce document portent le préfixe EMB ; leur niveau s'écrit en capitales, dans la colonne Niveau et dans l'énoncé.
 

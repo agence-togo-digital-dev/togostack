@@ -1,6 +1,6 @@
 # Registre des décisions d'architecture
 
-`togostack-decisions` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-decisions` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -24,9 +24,9 @@ Ce document tient le registre des décisions d'architecture de la TOGOSTACK. Il 
 |---|---|
 | Identifiant proposé | `togostack-decisions` |
 | Livrable | A7 du catalogue, Registre des décisions d'architecture |
-| Version | 0.2.0 |
-| État | Projet |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Version | 1.0.0 |
+| État | Publiée |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 | Tenu par | Le secrétariat de la TOGOSTACK, à la Gouvernance digitale de l'Agence Togo Digital (ATD) |
 | S'appuie sur | `togostack-gouvernance` (instances et matrice de décision), `togostack-processus` (états et délais), `togostack-cadre` (exigences et valeurs à fixer), catalogue des livrables |
 

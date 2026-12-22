@@ -1,6 +1,6 @@
 # Brique Notification et messagerie
 
-> **Statut :** projet, version 0.2, 22 décembre 2026. Fiche complétée par la séparation entre le système d'envoi, qui efface, et la boîte de réception, que l'usager conserve ; par la correspondance entre secteurs ; et par les messages aux entreprises. Schémas JSON et fichier OpenAPI fournis. Reste soumise à la revue technique de l'ATD et des opérateurs, et aux avis de l'ANCy et de l'IPDCP. Ne vaut pas spécification adoptée.
+> **Statut :** validée, version 1.0, 22 décembre 2026. Version V1 adoptée.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
 La brique Notification et messagerie permet à tout service de l'État de prévenir un usager et d'échanger avec lui, sur le canal que celui-ci utilise réellement.
@@ -12,7 +12,7 @@ La brique Notification et messagerie permet à tout service de l'État de préve
 | **Code** | `NOT` |
 | **Opérateur** | ATD |
 | **Autorités de contrôle** | ATD, régulateur de la digitalisation de l'État ; ANCy ; IPDCP ; ARCEP, pour les communications électroniques |
-| **Version** | 0.2 |
+| **Version** | 1.0 |
 | **Dépend de** | Identité, Échange de données (RSIA), Signature électronique |
 | **Utilisée par** | Démarches, Paiement, Identité, Décisionnel, Espaces sectoriels, Concepteur d'agents et de MCP |
 

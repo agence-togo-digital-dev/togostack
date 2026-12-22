@@ -1,6 +1,6 @@
 # Contrat natif IA
 
-`togostack-cfr-ia` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-cfr-ia` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -21,10 +21,10 @@ Ce document fixe les exigences du contrat natif IA, communes à toutes les briqu
 |---|---|
 | Identifiant proposé | `togostack-cfr-ia` |
 | Livrable | B6 du catalogue, Contrat natif IA |
-| Version | 0.2.0 ; reprend la partie 3 du cadre de spécification et exigences transversales du 26 novembre 2026 |
-| État | Projet |
+| Version | 1.0.0 ; reprend la partie 3 du cadre de spécification et exigences transversales du 26 novembre 2026 |
+| État | Publiée |
 | S'appuie sur | Cadre de spécification (B4, `togostack-cadre`) ; exigences transversales (B5, `togostack-cfr`) ; vision et doctrine du gouvernement natif IA (A1, `togostack-vision`), dont il traduit les engagements ; architecture d'interopérabilité (B3, `togostack-interoperabilite`) pour MCP et A2A (Agent2Agent) |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Les exigences se lisent comme les exigences transversales (B5) : référence, niveau, énoncé, mode de vérification, vague et origine. Le niveau s'écrit en capitales, dans la colonne Niveau et dans l'énoncé. Toutes les exigences de ce contrat sont en vague V0 : elles visent des systèmes nouveaux, puisqu'aucun système en service n'ouvre encore de connecteur aux agents IA.
 

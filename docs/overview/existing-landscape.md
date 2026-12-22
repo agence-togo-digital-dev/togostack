@@ -1,6 +1,6 @@
 # État des lieux de l'existant
 
-`togostack-existant` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-existant` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -30,9 +30,9 @@ Ce document décrit les systèmes d'information publics déjà en production qui
 |---|---|
 | Identifiant proposé | `togostack-existant` |
 | Livrable | A8 du catalogue, État des lieux de l'existant |
-| Version | 0.2.0 |
-| État | Projet |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Version | 1.0.0 |
+| État | Publiée |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 | Documents liés | Cadre de spécification (B4) et exigences transversales (B5) ; briques Identité et délégation et Médiateur d'échange ; Présentation de la TOGOSTACK (A10) ; politique de mise en conformité de l'existant (F11) |
 
 Cet état des lieux ne remplace pas un audit : un écart y est relevé à partir de ce que l'on sait du système, et ne vaut ni constat de non-conformité, ni avis conforme. Il ne fixe pas non plus les délais de mise en conformité, qui relèvent de la politique de mise en conformité de l'existant (F11).

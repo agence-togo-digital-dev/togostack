@@ -7,6 +7,7 @@
 | 0.3 | 19 décembre 2026 | ATD, régulateur de la digitalisation de l'État | Mise en conformité avec le modèle de fiche : exigences communes déplacées vers le socle commun, identifiants préfixés `IDN-`, section « dépendances », diagramme des entités, convention de nommage, JSON Schema et fichier OpenAPI |
 | 0.4 | 19 décembre 2026 | ATD, régulateur de la digitalisation de l'État | Alignement sur la documentation de TogoConnect transmise par l'ATD : niveaux `eidas1` à `eidas3`, points d'accès existants, tableau des écarts et trajectoire. Ajout des bonnes pratiques : facteurs d'authentification et deux facteurs, sessions et élévation du niveau, lutte contre la fraude, récupération d'accès, durcissement des jetons |
 | 0.5 | 22 décembre 2026 | ATD, régulateur de la digitalisation de l'État | Ajout de la correspondance entre secteurs, des personnes morales et des agents IA sans usager. Secret partagé interdit pour tous, avec une date limite de migration. Longueur du mot de passe selon le nombre de facteurs. Disponibilité cible portée à [99,9 %]. Dépendances complétées, liste des outils MCP, schémas et fichier OpenAPI mis à jour. Exigences retirées car déjà portées par le socle commun ou par une autre exigence : IDN-FED-06, IDN-SRV-02, IDN-SRV-03, IDN-HLG-02, IDN-DER-04 ; leurs numéros ne sont pas réattribués |
+| 1.0 | 22 décembre 2026 | ATD, régulateur de la digitalisation de l'État | Passage en version 1.0 validée |
 
 ## Circuit de validation prévu
 

@@ -1,6 +1,6 @@
 # Principes directeurs
 
-`togostack-principes` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-principes` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -27,10 +27,10 @@ Ce document énonce les huit principes directeurs de la TOGOSTACK, leur justific
 |---|---|
 | Identifiant proposé | `togostack-principes` |
 | Livrable | B2 du catalogue, Principes directeurs |
-| Version | 0.2.0 |
-| État | Projet |
+| Version | 1.0.0 |
+| État | Publiée |
 | S'appuie sur | Cadre de référence des spécifications du 20 novembre 2026 ; exigences transversales (B5, `togostack-cfr`) et contrat natif IA (B6, `togostack-cfr-ia`), dont la colonne « Origine » renvoie aux principes sous la forme P1 à P8 ; vision et doctrine du gouvernement natif IA (A1, `togostack-vision`) |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Un principe oriente l'écriture des exigences, l'interprétation d'un texte ambigu et l'examen d'une demande de dérogation. Il ne se vérifie pas directement et ne fonde pas à lui seul un refus d'avis conforme : seules les exigences ont cet effet.
 

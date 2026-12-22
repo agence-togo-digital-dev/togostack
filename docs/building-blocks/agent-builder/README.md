@@ -1,6 +1,6 @@
 # Brique Concepteur d'agents et de MCP
 
-> **Statut :** projet, version 0.1, 20 décembre 2026. Premier jet, à caler sur le cadrage du marché de la suite d'agents IA ; ne vaut pas spécification adoptée.
+> **Statut :** validée, version 1.0, 22 décembre 2026. Version V1 adoptée.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
 La brique Concepteur d'agents et de MCP permet à une administration de construire un agent IA, de le relier aux autres briques par des serveurs MCP, de l'évaluer, de le mettre en service et de le superviser.
@@ -12,7 +12,7 @@ La brique Concepteur d'agents et de MCP permet à une administration de construi
 | **Code** | `CAG` |
 | **Opérateur** | [ATD — à confirmer], avec le Togo AI Lab [rôle à préciser] |
 | **Autorités de contrôle** | Régulateur de la digitalisation de l'État, IPDCP, ANCy |
-| **Version** | 0.1 |
+| **Version** | 1.0 |
 | **Dépend de** | Identité, Échange de données, Démarches, Notification, Archivage, Catalogue, Lac et produits de données |
 | **Utilisée par** | Administrations qui offrent un agent ; usagers et agents publics, par tous les canaux |
 

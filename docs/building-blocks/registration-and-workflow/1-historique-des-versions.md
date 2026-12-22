@@ -4,6 +4,7 @@
 |---|---|---|---|
 | 0.1 | 20 décembre 2026 | ATD, régulateur de la digitalisation de l'État | Première rédaction |
 | 0.2 | 22 décembre 2026 | ATD, régulateur de la digitalisation de l'État | Ajout de l'annulation d'une demande par l'usager et du recours contre une décision. Toute décision, favorable ou non, est prise par un agent public (DEM-INS-06, DEM-AGT-05). Demandes des personnes morales, agents IA sans usager et liste des outils MCP. Statuts du dossier complétés, schémas JSON et fichier OpenAPI produits |
+| 1.0 | 22 décembre 2026 | ATD, régulateur de la digitalisation de l'État | Passage en version 1.0 validée |
 
 ## Circuit de validation prévu
 

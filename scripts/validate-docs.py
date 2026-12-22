@@ -373,7 +373,7 @@ def main() -> int:
 
     # Check commented-out sections & BBs are NOT active in summary_links
     commented_slugs = {bb["slug"] for bb in commented_bbs}
-    commented_sections = set(EIGHT_SECTIONS) - {"building-blocks"}
+    commented_sections = {"service-patterns", "use-cases", "sectoral-implementations", "compliance"}
     expected_deferred: set[Path] = {(DOCS / "SUMMARY.md").resolve()}
     for sec in EIGHT_SECTIONS:
         expected_deferred.add((DOCS / sec / "SUMMARY.md").resolve())

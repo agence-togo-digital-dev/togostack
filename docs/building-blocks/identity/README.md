@@ -1,6 +1,6 @@
 # Brique Identité
 
-> **Statut :** projet, version 0.5, 22 décembre 2026. Arbitrages d'architecture rendus, fiche conforme au modèle de fiche et au socle commun, alignée sur la documentation de TogoConnect et enrichie des bonnes pratiques d'authentification, de la correspondance entre secteurs, des personnes morales et des agents IA sans usager ; reste soumise à la revue technique de l'ATD et de l'ANID et aux avis de l'ANCy et de l'IPDCP. Ne vaut pas spécification adoptée.
+> **Statut :** validée, version 1.0, 22 décembre 2026. Version V1 adoptée.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer. Les points restant à vérifier sont regroupés au chapitre 11.
 
 La brique Identité de la TOGOSTACK permet à tout service numérique de l'État d'authentifier une personne, de recevoir une identité fiable et de tracer le consentement, sans gérer lui-même de comptes ni de mots de passe.
@@ -13,7 +13,7 @@ La brique Identité de la TOGOSTACK permet à tout service numérique de l'État
 | **Opérateur** | ATD, opérateur de TogoConnect |
 | **Fournisseur d'identité fondationnel** | ANID |
 | **Autorités de contrôle** | ATD, régulateur de la digitalisation de l'État ; ANCy ; IPDCP |
-| **Version** | 0.5 |
+| **Version** | 1.0 |
 | **Dépend de** | Échange de données (RSIA), PKI gouvernementale, Registres et référentiels, Notification et messagerie |
 | **Utilisée par** | Toutes les briques et tous les services qui authentifient un usager ou un agent |
 

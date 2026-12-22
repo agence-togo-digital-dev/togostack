@@ -4,39 +4,39 @@ version: 1
 site:
   title: TOGOSTACK Specifications
   structure:
-    # - type: section
-    #   key: section-overview
-    #   title: Vue d'ensemble
-    #   path: overview
-    #   children:
-    #     - type: space
-    #       key: space-overview
-    #       title: Vue d'ensemble
-    #       path: overview
-    #       default: true
-    #       content:
-    #         directory: ./docs/overview
-    #         language: fr
+    - type: section
+      key: section-overview
+      title: Vue d'ensemble
+      path: overview
+      default: true
+      children:
+        - type: space
+          key: space-overview
+          title: Vue d'ensemble
+          path: overview
+          default: true
+          content:
+            directory: ./docs/overview
+            language: fr
 
-    # - type: section
-    #   key: section-architecture
-    #   title: Architecture
-    #   path: architecture
-    #   children:
-    #     - type: space
-    #       key: space-architecture
-    #       title: Architecture
-    #       path: architecture
-    #       default: true
-    #       content:
-    #         directory: ./docs/architecture
-    #         language: fr
+    - type: section
+      key: section-architecture
+      title: Architecture
+      path: architecture
+      children:
+        - type: space
+          key: space-architecture
+          title: Architecture
+          path: architecture
+          default: true
+          content:
+            directory: ./docs/architecture
+            language: fr
 
     - type: section
       key: section-building-blocks
       title: Briques
       path: building-blocks
-      default: true
       children:
         - type: space
           key: space-building-blocks
@@ -47,19 +47,19 @@ site:
             directory: ./docs/building-blocks
             language: fr
 
-    # - type: section
-    #   key: section-ai-native
-    #   title: Natif IA
-    #   path: ai-native
-    #   children:
-    #     - type: space
-    #       key: space-ai-native
-    #       title: Natif IA
-    #       path: ai-native
-    #       default: true
-    #       content:
-    #         directory: ./docs/ai-native
-    #         language: fr
+    - type: section
+      key: section-ai-native
+      title: Natif IA
+      path: ai-native
+      children:
+        - type: space
+          key: space-ai-native
+          title: Natif IA
+          path: ai-native
+          default: true
+          content:
+            directory: ./docs/ai-native
+            language: fr
 
     # - type: section
     #   key: section-service-patterns

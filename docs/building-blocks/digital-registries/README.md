@@ -1,6 +1,6 @@
 # Brique Registres et référentiels
 
-> **Statut :** projet, version 0.2, 22 décembre 2026. Fiche complétée par la découverte des registres, les réponses graduées, les droits d'accès et, à titre facultatif, les attestations vérifiables ; schémas JSON et fichier OpenAPI fournis. Reste soumise à la revue technique de l'ATD et des teneurs, et aux avis de l'ANCy et de l'IPDCP. Ne vaut pas spécification adoptée.
+> **Statut :** validée, version 1.0, 22 décembre 2026. Version V1 adoptée.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
 La brique Registres et référentiels donne à chaque donnée de référence de l'État une source unique, tenue par l'administration compétente et interrogeable par les autres.
@@ -12,7 +12,7 @@ La brique Registres et référentiels donne à chaque donnée de référence de 
 | **Code** | `REG` |
 | **Opérateur** | Chaque administration teneuse de registre ; coordination par l'ATD |
 | **Autorités de contrôle** | ATD, régulateur de la digitalisation de l'État ; ANCy ; IPDCP |
-| **Version** | 0.2 |
+| **Version** | 1.0 |
 | **Dépend de** | Échange de données (RSIA), Identité, Signature électronique |
 | **Utilisée par** | Identité, Démarches, Paiement, Archivage, briques de données, Espaces sectoriels, Concepteur d'agents et de MCP |
 

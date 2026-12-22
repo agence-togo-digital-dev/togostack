@@ -1,6 +1,6 @@
 # Architecture de référence
 
-`togostack-architecture` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-architecture` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -26,10 +26,10 @@ Ce document décrit l'architecture d'ensemble de la TOGOSTACK : ses couches, la 
 |---|---|
 | Identifiant proposé | `togostack-architecture` |
 | Livrable | B1 du catalogue, Architecture de référence |
-| Version | 0.2.0 |
-| État | Projet |
+| Version | 1.0.0 |
+| État | Publiée |
 | S'appuie sur | Principes directeurs (B2, `togostack-principes`) ; cadre de spécification (B4, `togostack-cadre`) ; exigences transversales (B5, `togostack-cfr`) ; contrat natif IA (B6, `togostack-cfr-ia`) ; profils de déploiement (B7, `togostack-profils`) ; état des lieux de l'existant (A8, `togostack-existant`) ; registre des décisions d'architecture (A7, `togostack-decisions`) |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Une fois publiée, l'architecture de référence s'impose à tout projet numérique de l'État soumis à la revue d'architecture. Elle ne décrit aucune brique en détail : chaque brique a son dossier de spécification (famille C), et l'interopérabilité fait l'objet du livrable Architecture d'interopérabilité (B3).
 

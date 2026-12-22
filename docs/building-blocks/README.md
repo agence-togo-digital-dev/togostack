@@ -1,9 +1,9 @@
 # Catalogue des briques
 
-> **Statut :** projet, version 0.1, 20 décembre 2026. Proposition à arbitrer ; ne vaut pas liste adoptée.
+> **Statut :** validé, version 1.0, 22 décembre 2026.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
-Le catalogue donne la liste des briques de la TOGOSTACK, leur code, leur opérateur pressenti et l'ordre dans lequel leurs fiches sont rédigées. Chaque brique dispose d'une fiche conforme au modèle de fiche ; la brique Identité (`IDN`, version 0.4) sert de référence.
+Le catalogue donne la liste des briques de la TOGOSTACK, leur code, leur opérateur pressenti et l'ordre dans lequel leurs fiches sont rédigées. Chaque brique dispose d'une fiche conforme au modèle de fiche ; la brique Identité (`IDN`, version 1.0) sert de référence.
 
 ## 1. Liste des briques
 
@@ -93,5 +93,5 @@ Lecture : la brique en ligne dépend des briques cochées.
 
 ## Documents transversaux des briques
 
-- [Socle commun (`v0.2`)](common-foundation.md)
-- [Règles de rédaction et modèle de fiche (`v0.1`)](sheet-template.md)
+- [Socle commun (`v1.0`)](common-foundation.md)
+- [Règles de rédaction et modèle de fiche (`v1.0`)](sheet-template.md)

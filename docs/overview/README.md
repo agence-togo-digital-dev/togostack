@@ -1,6 +1,6 @@
 # Présentation, objet et périmètre
 
-`togostack-vision` · Version `0.4.0` · `togostack-presentation` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-vision` · Version `1.0.0` · `togostack-presentation` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -28,9 +28,9 @@ Ce document dit ce qu'est le gouvernement natif IA, ce que l'État en attend et 
 |---|---|
 | Identifiant proposé | `togostack-vision` |
 | Livrable | A1 du catalogue, Vision et doctrine du gouvernement natif IA |
-| Version | 0.4.0 |
-| État | Projet |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Version | 1.0.0 |
+| État | Publiée |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 | Documents liés | Présentation de la TOGOSTACK (A10, `togostack-presentation`), qui décrit l'outil ; exigences transversales (B5) et contrat natif IA (B6), qui traduisent la doctrine en exigences |
 
 Ce texte de doctrine ne contient aucune exigence numérotée et ne crée aucune obligation par lui-même. Ses engagements sont traduits en exigences vérifiables dans les exigences transversales (B5) et le contrat natif IA (B6) ; chacun renvoie aux exigences qui l'appliquent.

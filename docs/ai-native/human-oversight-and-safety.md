@@ -1,6 +1,6 @@
 # Sécurité, sûreté et supervision humaine de l'IA
 
-`togostack-surete-ia` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-surete-ia` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -24,10 +24,10 @@ Ce document fixe les règles de sécurité et de sûreté propres aux systèmes 
 |---|---|
 | Identifiant proposé | `togostack-surete-ia` |
 | Livrable | B8 du catalogue, Sécurité et sûreté de l'IA |
-| Version | 0.2.0 |
-| État | Projet |
+| Version | 1.0.0 |
+| État | Publiée |
 | S'appuie sur | Exigences transversales (B5, `togostack-cfr`), thème SEC ; contrat natif IA (B6, `togostack-cfr-ia`) ; vision et doctrine du gouvernement natif IA (A1, `togostack-vision`) ; briques Passerelle de modèles, Registre des agents IA, Observabilité et sûreté de l'IA |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Les obligations propres à ce document portent le préfixe SUR ; leur niveau s'écrit en capitales, dans la colonne Niveau et dans l'énoncé. Il est proposé que, comme les exigences du contrat natif IA, les règles SUR de niveau DOIT et NE DOIT PAS soient intangibles (DA-13).
 

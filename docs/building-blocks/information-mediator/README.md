@@ -1,6 +1,6 @@
 # Brique Échange de données
 
-> **Statut :** projet, version 0.2, 22 décembre 2026. Établie à partir du dossier de gouvernance du RSIA, puis complétée par la convention exigée pour tout accès, l'interface des événements et le lien avec la brique Identité. Schémas JSON et fichier OpenAPI fournis. Reste soumise à la revue technique de la cellule RSIA et de la CDA, et aux avis de l'ANCy et de l'IPDCP. Ne vaut pas spécification adoptée.
+> **Statut :** validée, version 1.0, 22 décembre 2026. Version V1 adoptée.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
 La brique Échange de données permet à une administration d'obtenir une donnée auprès de celle qui la détient, de machine à machine, avec la preuve de l'échange.
@@ -12,7 +12,7 @@ La brique Échange de données permet à une administration d'obtenir une donné
 | **Code** | `ECH` |
 | **Opérateur** | ATD (cellule RSIA), avec l'appui technique de la CDA |
 | **Autorités de contrôle** | ATD, régulateur de la digitalisation de l'État ; Comité de pilotage du RSIA ; ANCy ; IPDCP |
-| **Version** | 0.2 |
+| **Version** | 1.0 |
 | **Dépend de** | Identité, PKI gouvernementale, Signature électronique (horodatage), Registres et référentiels |
 | **Utilisée par** | Toutes les briques qui échangent des données entre organismes |
 

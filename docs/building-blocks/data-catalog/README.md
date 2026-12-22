@@ -1,6 +1,6 @@
 # Brique Catalogue et gouvernance des données
 
-> **Statut :** projet, version 0.1, 20 décembre 2026. Premier jet, à caler sur la mission de politique nationale de la donnée ; ne vaut pas spécification adoptée.
+> **Statut :** validée, version 1.0, 22 décembre 2026. Version V1 adoptée.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
 La brique Catalogue et gouvernance des données permet de savoir quelles données l'État détient, qui en répond, à quel niveau elles sont protégées et comment y accéder.
@@ -12,7 +12,7 @@ La brique Catalogue et gouvernance des données permet de savoir quelles donnée
 | **Code** | `CAT` |
 | **Opérateur** | [ATD — à confirmer] |
 | **Autorités de contrôle** | Régulateur de la digitalisation de l'État, IPDCP, [instance nationale de gouvernance de la donnée] |
-| **Version** | 0.1 |
+| **Version** | 1.0 |
 | **Dépend de** | Identité, Échange de données, Registres et référentiels |
 | **Utilisée par** | Lac et produits de données, Décisionnel, Espaces sectoriels, Archivage, Concepteur d'agents |
 

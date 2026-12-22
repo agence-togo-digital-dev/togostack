@@ -1,6 +1,6 @@
 # Exigences transversales
 
-`togostack-cfr` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-cfr` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -26,10 +26,10 @@ Ce document fixe les exigences communes à toutes les briques de la TOGOSTACK.
 |---|---|
 | Identifiant proposé | `togostack-cfr` |
 | Livrable | B5 du catalogue, Exigences transversales |
-| Version | 0.2.0 ; reprend la partie 2 du cadre de spécification et exigences transversales du 26 novembre 2026 |
-| État | Projet |
+| Version | 1.0.0 ; reprend la partie 2 du cadre de spécification et exigences transversales du 26 novembre 2026 |
+| État | Publiée |
 | S'appuie sur | Cadre de spécification (B4, `togostack-cadre`) pour la forme des exigences ; principes directeurs (B2, `togostack-principes`) ; registre des décisions d'architecture (A7, `togostack-decisions`) |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Chaque ligne donne la référence, le niveau, l'énoncé, le mode de vérification (Test, Revue, Audit), la vague d'application aux systèmes existants (V0, V1, V2) et l'origine : P pour un principe directeur, R pour une règle commune du cadre de référence du 20 novembre 2026, § pour une section de ce cadre, DA pour une décision du registre, « Nouveau » pour une exigence propre à la TOGOSTACK. Le niveau s'écrit en capitales (DOIT, NE DOIT PAS, DEVRAIT, PEUT), dans la colonne Niveau et dans l'énoncé ; son sens est défini dans le cadre de spécification (B4).
 

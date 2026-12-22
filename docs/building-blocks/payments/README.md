@@ -1,6 +1,6 @@
 # Brique Paiement
 
-> **Statut :** projet, version 0.1, 20 décembre 2026. Premier jet ; ne vaut pas spécification adoptée.
+> **Statut :** validée, version 1.0, 22 décembre 2026. Version V1 adoptée.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
 La brique Paiement permet à tout service de l'État d'encaisser un paiement ou de verser une somme à une personne, par le moyen de paiement que celle-ci utilise.
@@ -12,7 +12,7 @@ La brique Paiement permet à tout service de l'État d'encaisser un paiement ou 
 | **Code** | `PAI` |
 | **Opérateur** | [Trésor public ou ATD — à désigner] |
 | **Autorités de contrôle** | [Ministère chargé des finances], BCEAO pour les prestataires de paiement, IPDCP |
-| **Version** | 0.1 |
+| **Version** | 1.0 |
 | **Dépend de** | Identité, Registres, Notification, Échange de données |
 | **Utilisée par** | Démarches, programmes de transferts, Espaces sectoriels |
 

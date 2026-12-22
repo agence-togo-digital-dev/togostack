@@ -1,6 +1,6 @@
 # Résilience, exploitation et support
 
-`togostack-resilience` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-resilience` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -24,10 +24,10 @@ Ce document fixe les classes de service, les objectifs de reprise, les règles d
 |---|---|
 | Identifiant proposé | `togostack-resilience` |
 | Livrable | B9 du catalogue, Résilience, exploitation et support |
-| Version | 0.2.0 |
-| État | Projet |
+| Version | 1.0.0 |
+| État | Publiée |
 | S'appuie sur | Exigences transversales (B5, `togostack-cfr`), exigences QUA et SEC-10 ; profils de déploiement (B7, `togostack-profils`) ; sécurité et sûreté de l'IA (B8, `togostack-surete-ia`) |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Les obligations propres à ce document portent le préfixe RES ; leur niveau s'écrit en capitales, dans la colonne Niveau et dans l'énoncé. Elles précisent les exigences QUA-01 à QUA-06 et QUA-10 des exigences transversales (B5).
 

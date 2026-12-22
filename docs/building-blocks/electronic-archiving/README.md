@@ -1,6 +1,6 @@
 # Brique Archivage
 
-> **Statut :** projet, version 0.1, 20 décembre 2026. Premier jet ; ne vaut pas spécification adoptée.
+> **Statut :** validée, version 1.0, 22 décembre 2026. Version V1 adoptée.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
 La brique Archivage permet à toute administration de conserver ses documents et ses preuves numériques aussi longtemps que la loi l'exige, et de démontrer qu'ils n'ont pas été modifiés.
@@ -12,7 +12,7 @@ La brique Archivage permet à toute administration de conserver ses documents et
 | **Code** | `ARC` |
 | **Opérateur** | [Opérateur technique à désigner] |
 | **Autorités de contrôle** | Autorité nationale des archives, IPDCP, ANCy |
-| **Version** | 0.1 |
+| **Version** | 1.0 |
 | **Dépend de** | Signature électronique, Identité, Registres et référentiels |
 | **Utilisée par** | Démarches, Signature, Échange de données, Espaces sectoriels, Concepteur d'agents |
 

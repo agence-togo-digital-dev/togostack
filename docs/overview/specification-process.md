@@ -1,6 +1,6 @@
 # Processus de spécification
 
-`togostack-processus` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-processus` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -27,9 +27,9 @@ Ce document fixe le cycle de vie des spécifications de la TOGOSTACK : les état
 |---|---|
 | Identifiant proposé | `togostack-processus` |
 | Livrable | A3 du catalogue, Processus de spécification |
-| Version | 0.2.0 |
-| État | Projet |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Version | 1.0.0 |
+| État | Publiée |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Le processus s'applique à tous les types de spécification définis par le cadre de spécification (B4, § 1.1) : cadre, exigences transversales, briques, extensions sectorielles et cas d'usage. Les autres livrables du catalogue qui créent des obligations, comme la charte de gouvernance (A2), le suivent aussi. Les guides et supports qui n'en créent aucune sont validés par l'instance que désigne la charte.
 

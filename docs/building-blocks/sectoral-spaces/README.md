@@ -1,6 +1,6 @@
 # Brique Espaces sécurisés sectoriels
 
-> **Statut :** projet, version 0.1, 20 décembre 2026. Premier jet, illustré par l'espace santé ; ne vaut pas spécification adoptée.
+> **Statut :** validée, version 1.0, 22 décembre 2026. Version V1 adoptée.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
 La brique Espaces sécurisés sectoriels permet aux acteurs d'un secteur, publics et privés, de partager des données sensibles dans un cadre commun, autour des registres de référence du secteur.
@@ -12,7 +12,7 @@ La brique Espaces sécurisés sectoriels permet aux acteurs d'un secteur, public
 | **Code** | `ESP` |
 | **Opérateur** | Ministère sectoriel pour la gouvernance ; opérateur technique [ATD — à confirmer] |
 | **Autorités de contrôle** | Régulateur de la digitalisation de l'État, IPDCP, ANCy |
-| **Version** | 0.1 |
+| **Version** | 1.0 |
 | **Dépend de** | Identité, Échange de données, Signature, Registres, Catalogue des données, Archivage |
 | **Utilisée par** | Acteurs du secteur, Démarches, Lac et produits de données, Concepteur d'agents |
 

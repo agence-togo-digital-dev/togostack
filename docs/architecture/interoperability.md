@@ -1,6 +1,6 @@
 # Architecture d'interopérabilité
 
-`togostack-interoperabilite` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-interoperabilite` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -23,10 +23,10 @@ Ce document décrit les canaux, les protocoles et les règles d'échange de la T
 |---|---|
 | Identifiant proposé | `togostack-interoperabilite` |
 | Livrable | B3 du catalogue, Architecture d'interopérabilité |
-| Version | 0.2.0 |
-| État | Projet |
+| Version | 1.0.0 |
+| État | Publiée |
 | S'appuie sur | Architecture de référence (B1, `togostack-architecture`) ; exigences transversales (B5, `togostack-cfr`) ; contrat natif IA (B6, `togostack-cfr-ia`) ; spécification de la brique Médiateur d'échange (`togostack-bb-mediateur` 0.1.0) ; spécification de la brique Identité et délégation (`togostack-bb-identite` 0.1.0) ; registre des décisions d'architecture (A7, `togostack-decisions` : DA-01, DA-02) |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Le document s'applique à tout échange qui franchit la frontière d'une administration ou qui implique un agent IA. Les échanges internes à une administration suivent les conventions d'API de la section 2, sans être tenus de passer par le médiateur.
 

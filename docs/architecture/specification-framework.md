@@ -1,6 +1,6 @@
 # Cadre de spécification
 
-`togostack-cadre` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-cadre` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -25,10 +25,10 @@ Ce document fixe les règles d'écriture des spécifications de la TOGOSTACK et 
 |---|---|
 | Identifiant proposé | `togostack-cadre` |
 | Livrable | B4 du catalogue, Cadre de spécification |
-| Version | 0.2.0 ; reprend la partie 1 du cadre de spécification et exigences transversales du 26 novembre 2026 |
-| État | Projet |
+| Version | 1.0.0 ; reprend la partie 1 du cadre de spécification et exigences transversales du 26 novembre 2026 |
+| État | Publiée |
 | S'appuie sur | Modèle et gabarit de spécification de GovStack ; processus de spécification (A3, `togostack-processus`) ; glossaire (A5, `togostack-glossaire`) ; registre des décisions d'architecture (A7, `togostack-decisions` : DA-11 à DA-14) |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Les exigences transversales forment le livrable B5 (`togostack-cfr`), et le contrat natif IA le livrable B6 (`togostack-cfr-ia`). Les trois documents se lisent ensemble : le cadre dit comment écrire une exigence, B5 et B6 disent ce que toute brique respecte.
 

@@ -7,11 +7,11 @@
 | Rubrique | Contenu |
 |---|---|
 | Référence | `DM-togostack-global-0003` *(numéro proposé pour enregistrement par le secrétariat)* |
-| Titre | Mise à jour des 13 briques validées (`TOGOSTACK-20261222T105013Z-1-001.zip`), publication du Socle commun `v0.2` et mise en commentaire du reste |
+| Titre | Passage en V1 (`1.0.0` / `1.0`) des rubriques `01`, `02`, `03` (13 briques validées) et `04`, avec maintien en commentaire de `05`–`08` et des 11 autres briques |
 | Demandeur | Équipe éditoriale / Gouvernance digitale de l'ATD |
-| Spécifications visées | `IDN` (`0.5`), `ECH` (`0.2`), `SIG` (`0.1`), `REG` (`0.2`), `DEM` (`0.2`), `PAI` (`0.1`), `NOT` (`0.2`), `ARC` (`0.1`), `CAT` (`0.1`), `LAC` (`0.1`), `DEC` (`0.1`), `ESP` (`0.1`), `CAG` (`0.1`), `Socle commun` (`0.2`), `Modèle de fiche` (`0.1`), `Catalogue` (`0.1`) |
-| Éléments touchés | `docs/building-blocks/`, `docs/SUMMARY.md`, `gitbook-docs.yaml`, `scripts/`, `reports/`, `.gitignore` |
-| Effet sur la navigation | Seules les 13 briques validées, le catalogue, le socle commun et le modèle de fiche restent exposés dans `docs/SUMMARY.md` et `gitbook-docs.yaml` ; le reste est commenté. |
+| Spécifications visées | Documents `01` (`overview/`), `02` (`architecture/`), `04` (`ai-native/`) en `1.0.0` (`Publiée`), et `13` briques validées (`IDN`, `ECH`, `SIG`, `REG`, `DEM`, `PAI`, `NOT`, `ARC`, `CAT`, `LAC`, `DEC`, `ESP`, `CAG`), `Socle commun`, `Modèle de fiche`, `Catalogue` en `1.0` (`Validée`) |
+| Éléments touchés | `docs/SUMMARY.md`, `docs/README.md`, `docs/overview/`, `docs/architecture/`, `docs/building-blocks/`, `docs/ai-native/`, `gitbook-docs.yaml`, `scripts/`, `reports/` |
+| Effet sur la navigation | `01`, `02`, `03` (13 briques validées + transversaux) et `04` sont actifs ; les 11 briques non validées et `05`–`08` sont commentés. |
 
 ## 2. Points restant à compléter
 

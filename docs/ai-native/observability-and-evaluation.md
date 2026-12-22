@@ -1,6 +1,6 @@
 # Observabilité, traçabilité et évaluation
 
-`togostack-surete-ia` · `togostack-cfr-ia` · `togostack-resilience` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-surete-ia` · `togostack-cfr-ia` · `togostack-resilience` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 

@@ -1,6 +1,6 @@
 # Socle commun
 
-> **Statut :** projet, version 0.2, 19 décembre 2026. Tiré de la brique Identité ; à soumettre à l'ANCy et à l'IPDCP. Ne vaut pas référentiel adopté.
+> **Statut :** validé, version 1.0, 22 décembre 2026.
 > Les mentions entre crochets `[ ]` sont des valeurs à fixer.
 
 Le socle commun regroupe les exigences qui s'appliquent à toutes les briques de la TOGOSTACK. Une fiche de brique ne les répète pas : elle y renvoie et n'énonce que ses exigences propres.

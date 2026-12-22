@@ -1,6 +1,6 @@
 # Guide de contribution
 
-`togostack-contribuer` · Version `0.2.0` · État : `Projet` · Mise à jour : `18/12/2026`
+`togostack-contribuer` · Version `1.0.0` · État : `Publiée` · Mise à jour : `22/12/2026`
 
 ## En bref
 
@@ -24,10 +24,10 @@ Ce document est le mode d'emploi de la contribution à la TOGOSTACK. Il traduit 
 | Rubrique | Valeur |
 |---|---|
 | Identifiant proposé | `togostack-contribuer` |
-| Version | 0.2.0 |
-| État | Projet |
+| Version | 1.0.0 |
+| État | Publiée |
 | S'appuie sur | Cadre de spécification (B4) pour les règles d'écriture ; charte de gouvernance (A2) pour les instances ; processus de spécification (A3) pour les états et les décisions |
-| Mise à jour | 18 décembre 2026 ; non validé |
+| Mise à jour | 22 décembre 2026 ; validé (V1) |
 
 Les règles propres à la contribution portent le préfixe CTB. Elles s'écrivent comme les exigences du cadre : un niveau (DOIT, NE DOIT PAS, DEVRAIT, PEUT), un énoncé qui reprend ce mot-clé en capitales, un mode de vérification et une origine.
 
